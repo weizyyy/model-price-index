@@ -1,0 +1,61 @@
+import { readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { collectSnapshot, throughputPercentiles } from './openrouter.mjs';
+
+const destination = new URL('../dist/models.js', import.meta.url);
+const pending = new URL(`./models.js.${process.pid}.tmp`, destination);
+const scriptPrefix = 'window.OPEN_MODEL_DATA = ';
+const datePattern = /^\d{4}-\d{2}-\d{2}$/;
+
+async function readSnapshot() {
+  let script;
+  try {
+    script = (await readFile(destination, 'utf8')).trimEnd();
+  } catch (error) {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  }
+  if (!script.startsWith(scriptPrefix) || !script.endsWith(';')) {
+    throw new Error('Unexpected format in dist/models.js.');
+  }
+  return JSON.parse(script.slice(scriptPrefix.length, -1));
+}
+
+function verify(snapshot) {
+  if (!snapshot || !datePattern.test(snapshot.weekThrough) || !datePattern.test(snapshot.pricingDate) ||
+      !Number.isFinite(Date.parse(snapshot.refreshedAt)) || snapshot.pricingDate !== snapshot.refreshedAt.slice(0, 10) ||
+      snapshot.weekThrough > snapshot.pricingDate || snapshot.models?.length !== 20 ||
+      new Set(snapshot.models.map(({ id }) => id)).size !== 20 ||
+      snapshot.models.some((model, index) => model.rank !== index + 1 || !model.endpoints?.length)) {
+    throw new Error('The snapshot must contain a weekly ranking date and 20 distinct models with endpoint data.');
+  }
+  const endpoints = snapshot.models.flatMap(({ endpoints }) => endpoints).filter(({ status }) => status !== -5);
+  const coverage = Object.fromEntries(throughputPercentiles.map((key) => [
+    key, endpoints.filter(({ throughput }) => Number.isFinite(throughput?.[key])).length,
+  ]));
+  if (Object.values(coverage).includes(0)) throw new Error('OpenRouter did not report all five throughput percentiles.');
+  return { rankingThrough: snapshot.weekThrough, refreshedAt: snapshot.refreshedAt, models: snapshot.models.length, endpoints: endpoints.length, throughputCoverage: coverage };
+}
+
+async function update() {
+  const flags = process.argv.slice(2);
+  if (flags.length && (flags.length !== 1 || flags[0] !== '--check')) throw new Error('Usage: node scripts/refresh.mjs [--check]');
+  const previous = await readSnapshot();
+  if (flags.length) return verify(previous);
+  const snapshot = await collectSnapshot(previous?.weekThrough);
+  const summary = verify(snapshot);
+  const script = `${scriptPrefix}${JSON.stringify(snapshot, null, 2)};\n`;
+  try {
+    await writeFile(pending, script, { encoding: 'utf8', flag: 'wx' });
+    await rename(pending, destination);
+  } finally {
+    await rm(pending, { force: true });
+  }
+  return summary;
+}
+
+try {
+  console.log(JSON.stringify(await update()));
+} catch (error) {
+  console.error(error.message);
+  process.exitCode = 1;
+}

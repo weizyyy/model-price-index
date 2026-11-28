@@ -1,0 +1,637 @@
+'use strict';
+
+(() => {
+  const copy = {
+    en: {
+      skip: 'Skip to calculator', brand: 'Open-Weight Model Price Index', language: 'Language', kicker: 'OPENROUTER WEEKLY TOP 20', title: 'Find the lowest-cost provider.',
+      intro: 'Compare the most-used open-weight models using your output ratio and cache hit rate.', usageThrough: 'Usage through', ranking: 'OpenRouter leaderboard',
+      models: 'Open-weight models', search: 'Find a model', noModels: 'No models match your search.', modelSource: 'Source prices', workload: 'Workload',
+      output: 'Output / total input', cache: 'Cached / total input', outputPct: 'Output / total input (%)', cachePct: 'Cached / total input (%)',
+      includeTiers: 'Include non-standard endpoints', pricingPeriod: 'Pricing period', utcOffset: 'UTC offset', daily: 'Every day', dayRange: (a, b) => `${a}–${b}`,
+      weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], inputError: 'Enter a non-negative output ratio and a cache ratio between 0% and 100%.',
+      quantization: 'Quantization', quantAny: 'Any', quant8: '8-bit', quant4: '4-bit', quantNot4: 'Exclude 4-bit', quantOther: 'Exclude 8-bit and 4-bit', quantUnknown: 'Not listed',
+      dataPolicy: 'Data policy', policyPrivate: 'No prompt retention or training.', policyLogs: 'May retain prompts. Does not train on prompts.', policyTrain: 'May use prompts for training.',
+      policySafety: 'May retain prompts and responses for abuse prevention. Does not use them for training.', policyUnreported: 'Unreported',
+      throughput: 'Throughput', throughputPercentile: 'Throughput percentile', throughputMinimum: 'Throughput must exceed this many output tokens per second', throughputAny: 'No minimum',
+      throughputHint: 'From the OpenRouter snapshot. Setting a threshold excludes endpoints with missing speed data.', throughputError: 'Enter a non-negative throughput.',
+      theme: 'Appearance', themeSystem: 'System', themeLight: 'Light', themeDark: 'Dark',
+      noEligible: 'No eligible endpoints match these filters.',
+      cheapest: 'Lowest-cost provider', tied: 'Tied for lowest cost', unit: 'Total cost / 1M tokens', chartTitle: 'Where the cheapest provider changes',
+      secondLowest: 'Second-lowest-cost provider', thirdLowest: 'Third-lowest-cost provider',
+      yourMix: 'Your mix', chartAria: 'Lowest-cost provider by output and cache ratio', legend: 'Chart legend', outside: 'Output / total input · your mix is beyond this range',
+      atOutput: (r) => `At ${r} output, by cache share`, across: 'All cache shares', formulaTitle: 'Cost formulas', formulaUnit: 'USD per 1M total input',
+      formulaKey: 'Use decimal ratios: r = output / total input, c = cached / total input. The lowest formula wins.',
+      allRates: 'All eligible endpoint rates', provider: 'Endpoint', input: 'Input', cacheRead: 'Cache read', outputRate: 'Output', estimated: 'Est. cost',
+      free: 'Free', fixed: 'Fixed rates', fixedUnit: 'USD / 1M tokens', fixedCash: 'Free per 1M tokens',
+      write: (price) => `Cache write ${price} / 1M`, costTime: (date) => `OpenRouter pricing snapshot · ${date}`,
+      method: 'Text-token estimates compare the same cache share across providers, assume requests meet endpoint limits, and exclude cache-write fees. Unpriced cache reads use the ordinary input rate. Endpoints whose snapshot status is −5 are omitted.',
+      methodology: 'Ranking methodology', volume: (rank, volume) => `#${rank} THIS WEEK · ${volume} TOKENS`,
+    },
+    zh: {
+      skip: '跳至计算器', brand: '开放权重模型价格指数', language: '语言', kicker: 'OPENROUTER 开放权重模型周榜前 20', title: '找到最便宜的供应商',
+      intro: '用输出比例和缓存命中率，比较 OpenRouter 热门开放权重模型的调用成本。', usageThrough: '用量统计截至', ranking: 'OpenRouter 排行榜',
+      models: '开放权重模型', search: '查找模型', noModels: '没有匹配的模型。', modelSource: '报价来源', workload: '用量参数',
+      output: '输出 / 总输入', cache: '缓存读取 / 总输入', outputPct: '输出 / 总输入（%）', cachePct: '缓存读取 / 总输入（%）',
+      includeTiers: '包含非标准服务档位', pricingPeriod: '报价时段', utcOffset: 'UTC 偏移', daily: '每天', dayRange: (a, b) => `${a}至${b}`,
+      weekdays: ['周日', '周一', '周二', '周三', '周四', '周五', '周六'], inputError: '请输入非负的输出比例和 0% 至 100% 的缓存比例。',
+      quantization: '量化精度', quantAny: '不限', quant8: '8 位', quant4: '4 位', quantNot4: '排除 4 位', quantOther: '排除 8 位和 4 位', quantUnknown: '未注明',
+      dataPolicy: '数据政策', policyPrivate: '不留存提示词，也不用于训练。', policyLogs: '可能留存提示词，但不用于训练。', policyTrain: '可能使用提示词训练。',
+      policySafety: '可能为防止滥用而留存提示词和回复，留存内容不用于训练。', policyUnreported: '未标注',
+      throughput: '吞吐量', throughputPercentile: '吞吐量百分位', throughputMinimum: '每秒输出 token 数必须高于此值', throughputAny: '不限',
+      throughputHint: '来自 OpenRouter 数据快照。设置门槛后，缺少吞吐数据的端点将被排除。', throughputError: '请输入非负的吞吐量。',
+      theme: '外观', themeSystem: '跟随系统', themeLight: '浅色', themeDark: '深色',
+      noEligible: '当前筛选条件下没有可比较的端点。',
+      cheapest: '最低价供应商', tied: '并列最低价', unit: '每百万 token 总价', chartTitle: '最低价供应商如何切换',
+      secondLowest: '次低价供应商', thirdLowest: '第三低价供应商',
+      yourMix: '当前用量', chartAria: '按输出比例和缓存比例显示最低价供应商', legend: '图例', outside: '输出 / 总输入 · 当前比例超出图示范围',
+      atOutput: (r) => `输出比例为 ${r} 时，按缓存占比分段`, across: '任意缓存占比', formulaTitle: '费用公式', formulaUnit: '美元 / 百万总输入 token',
+      formulaKey: '比例用小数代入。r = 输出 / 总输入，c = 缓存读取 / 总输入。取所有公式中的最低值。',
+      allRates: '查看所有纳入比较的端点报价', provider: '端点', input: '普通输入', cacheRead: '缓存读取', outputRate: '输出', estimated: '估算费用',
+      free: '免费', fixed: '固定单价', fixedUnit: '美元 / 百万 token', fixedCash: '每百万 token 免费',
+      write: (price) => `缓存写入 ${price} / 百万 token`, costTime: (date) => `OpenRouter 报价快照 · ${date}`,
+      method: '文本费用按各供应商缓存占比相同、请求满足端点限制估算。缓存写入费另计。未列缓存读取价的端点按普通输入价计算。报价快照中状态为 −5 的端点不参与比较。',
+      methodology: '排行榜计算口径', volume: (rank, volume) => `本周第 ${rank} 名 · ${volume} TOKEN`,
+    },
+  };
+
+  const lightRegions = [
+    ['#c9e9d5', '#549c74'], ['#d7e5fa', '#7899c6'], ['#f6e7bd', '#b19547'], ['#eddbf0', '#a67caa'],
+    ['#f8dcd3', '#bc8478'], ['#d0efed', '#5c9f9c'], ['#e8eaca', '#9a9f65'], ['#e3e0f6', '#8d81b6'],
+  ];
+  const darkRegions = [
+    ['#28533d', '#79c397'], ['#314a6c', '#91b9ef'], ['#594b23', '#d8bd65'], ['#523758', '#d8a3dc'],
+    ['#603d35', '#e3a190'], ['#244e51', '#7bc6c3'], ['#4b512d', '#b3bc72'], ['#454064', '#afa0ed'],
+  ];
+  const chartThemes = {
+    light: { regions: lightRegions, axis: '#53665b', grid: '#385a4a27', label: '#263b30', marker: '#14231e', outline: '#fff' },
+    dark: { regions: darkRegions, axis: '#afc3b5', grid: '#d9ece34a', label: '#f1f8f3', marker: '#f1f8f3', outline: '#18241e' },
+  };
+  const { models, weekThrough, pricingDate } = window.OPEN_MODEL_DATA;
+  const pricing = window.PriceIndex;
+  const fixedTypes = new Map(models.map((model) => [model.id, pricing.fixedType(model)]));
+  const byId = (id) => document.getElementById(id);
+  const output = byId('output');
+  const cache = byId('cache');
+  const outputRange = byId('output-range');
+  const cacheRange = byId('cache-range');
+  const tiers = byId('tiers');
+  const quantization = byId('quantization');
+  const policyFilter = byId('policy-filter');
+  const throughputPercentile = byId('throughput-percentile');
+  const throughputMinimum = byId('throughput-minimum');
+  const themePicker = byId('theme');
+  const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+  const utcOffset = byId('utc-offset');
+  const periodButtons = byId('period-buttons');
+  const chart = byId('chart');
+  const boundaryTooltip = byId('boundary-tooltip');
+  const boundaryDot = byId('boundary-dot');
+  const rateTable = byId('rates-details');
+  const rateHeaders = rateTable.querySelector('thead');
+  const rateSort = { column: 'estimated', ascending: true };
+  const compareText = new Intl.Collator('en', { numeric: true }).compare;
+  let activeModel = models[0];
+  let calculation;
+  let chartGeometry;
+  let chartTheme = chartThemes.light;
+  let eligible = [];
+  let periods = [];
+  let selectedPeriod;
+  const selections = new Map();
+  let lang = 'en';
+  try { if (localStorage.getItem('open-model-index-language') === 'zh') lang = 'zh'; } catch { /* Preferences are optional. */ }
+  try {
+    const theme = localStorage.getItem('open-model-index-theme');
+    if (theme === 'light' || theme === 'dark') themePicker.value = theme;
+  } catch { /* Preferences are optional. */ }
+
+  const t = (key) => copy[lang][key];
+  const fmt = (value, digits = 8) => new Intl.NumberFormat('en-US', { maximumFractionDigits: digits, useGrouping: false }).format(value);
+  const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 8 });
+  const percent = (value) => `${fmt(value * 100, 4)}%`;
+  const dateText = (value) => new Intl.DateTimeFormat(lang === 'zh' ? 'zh-SG' : 'en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${value}T00:00:00Z`));
+
+  function el(tag, className, label) {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (label !== undefined) element.textContent = label;
+    return element;
+  }
+
+  const offsets = [...Array.from({ length: 53 }, (_, index) => -720 + index * 30), 345, 525, 765, 825].sort((a, b) => a - b);
+  utcOffset.replaceChildren(...offsets.map((minutes) => {
+    const hours = minutes / 60;
+    const option = el('option', null, hours > 0 ? `+${hours}` : String(hours));
+    option.value = minutes;
+    return option;
+  }));
+  utcOffset.value = '0';
+
+  function renderList() {
+    const search = byId('model-search').value.toLocaleLowerCase().trim();
+    const matches = models.filter((model) => `${model.name} ${model.id}`.toLocaleLowerCase().includes(search));
+    const list = byId('model-list');
+    const oldScroll = list.scrollTop;
+    const items = matches.map((model) => {
+      const type = fixedTypes.get(model.id);
+      const item = el('li');
+      const control = el('button', 'model-button');
+      control.type = 'button';
+      control.dataset.model = model.id;
+      if (model.id === activeModel.id) control.setAttribute('aria-current', 'true');
+      const value = type === 'fixed' ? fixedSummary(model) : model.volume;
+      control.append(el('span', 'model-number', String(model.rank).padStart(2, '0')), el('span', 'model-title', model.name), el('span', 'model-value', value));
+      item.append(control);
+      return item;
+    });
+    list.replaceChildren(...items);
+    list.scrollTop = oldScroll;
+    byId('model-count').textContent = matches.length;
+    byId('empty').hidden = matches.length > 0;
+  }
+
+  function fixedPrices(model) {
+    const eligible = pricing.listed(model);
+    return eligible.flatMap((quote) => [quote.rates, ...(quote.schedule ?? []).map((rule) => rule.rates)]);
+  }
+
+  function fixedSummary(model) {
+    const input = Math.min(...fixedPrices(model).map((rate) => rate[0]));
+    const output = Math.min(...fixedPrices(model).map((rate) => rate[2]));
+    return `${usd.format(input)} / ${usd.format(output)}`;
+  }
+
+  function renderFixed(type) {
+    const fixed = byId('fixed');
+    if (type === 'free') {
+      const price = el('div', 'fixed-price');
+      price.append(el('strong', null, '$0'), el('span', null, t('fixedCash')));
+      fixed.replaceChildren(price);
+      return;
+    }
+    const rows = fixedPrices(activeModel);
+    const fields = [t('input'), t('cacheRead'), t('outputRate')].flatMap((label, index) => {
+      const values = rows.map((rates) => rates[index]).filter((value) => value !== null);
+      if (!values.length) return [];
+      const min = Math.min(...values);
+      const max = Math.max(...values);
+      return [`${label} ${usd.format(min)}${min === max ? '' : `–${usd.format(max)}`}`];
+    });
+    const price = el('div', 'fixed-price');
+    price.append(el('strong', null, fields.join(' · ')), el('span', null, t('fixedUnit')));
+    fixed.replaceChildren(price);
+  }
+
+  function periodDayLabel(days) {
+    if (days.length === 7) return t('daily');
+    const runs = [];
+    for (const day of days) {
+      const previous = runs.at(-1);
+      if (previous && (previous.at(-1) + 1) % 7 === day) previous.push(day);
+      else runs.push([day]);
+    }
+    const names = t('weekdays');
+    return runs.map((run) => run.length === 1 ? names[run[0]] : t('dayRange')(names[run[0]], names[run.at(-1)])).join(lang === 'zh' ? '、' : ', ');
+  }
+
+  function periodClock(minute) {
+    const hour = String(Math.floor(minute / 60)).padStart(2, '0');
+    return `${hour}:${String(minute % 60).padStart(2, '0')}`;
+  }
+
+  function periodRows(period) {
+    const byDay = new Map();
+    for (const { weekday, start, end } of pricing.shiftWindows(period.windows, Number(utcOffset.value))) {
+      if (!byDay.has(weekday)) byDay.set(weekday, []);
+      byDay.get(weekday).push(`${periodClock(start)}–${periodClock(end)}`);
+    }
+    const byHours = new Map();
+    for (const [day, ranges] of byDay) {
+      const key = ranges.join();
+      if (!byHours.has(key)) byHours.set(key, { days: [], ranges });
+      byHours.get(key).days.push(day);
+    }
+    return [...byHours.values()].map(({ days, ranges }) => {
+      const row = el('span', 'period-line');
+      const hours = el('span', 'period-hours');
+      hours.append(...ranges.map((range) => el('span', null, range)));
+      row.append(el('span', 'period-days', periodDayLabel(days)), hours);
+      return row;
+    });
+  }
+
+  function renderPeriodButtons() {
+    byId('pricing-periods').hidden = periods.length < 2;
+    periodButtons.replaceChildren(...periods.map((period, index) => {
+      const button = el('button', 'period-button');
+      button.type = 'button';
+      button.dataset.period = index;
+      button.setAttribute('aria-pressed', String(period === selectedPeriod));
+      button.append(...periodRows(period));
+      return button;
+    }));
+  }
+
+  function refreshEligibility() {
+    const policies = [...policyFilter.querySelectorAll('input:checked')].map((input) => input.value);
+    const percentile = throughputPercentile.value;
+    const minimum = throughputMinimum.valueAsNumber;
+    const valid = throughputMinimum.validity.valid;
+    const speedFilter = valid && Number.isFinite(minimum) ? { percentile, minimum } : null;
+    throughputMinimum.setAttribute('aria-invalid', String(!valid));
+    byId('throughput-error').hidden = valid;
+    byId('throughput-column').textContent = `${t('throughput')} (${percentile.toUpperCase()})`;
+    eligible = pricing.eligibleEndpoints(activeModel, tiers.checked, quantization.value, policies, speedFilter);
+    periods = pricing.periodsFor(eligible);
+    const time = selections.get(activeModel.id) ?? new Date();
+    selectedPeriod = periods.find((period) => pricing.includesTime(period, time)) ?? periods[0];
+    renderPeriodButtons();
+    rebuild();
+  }
+
+  function renderModel() {
+    const type = fixedTypes.get(activeModel.id);
+    byId('model-name').textContent = activeModel.name;
+    byId('model-rank').hidden = Boolean(type);
+    byId('model-rank').textContent = t('volume')(activeModel.rank, activeModel.volume);
+    byId('model-source').hidden = Boolean(type);
+    byId('model-source').href = `https://openrouter.ai/${activeModel.id}#providers`;
+    byId('comparison').hidden = Boolean(type);
+    byId('fixed').hidden = !type;
+    calculation = null;
+    if (type) {
+      renderFixed(type);
+      return;
+    }
+    const endpoints = pricing.listed(activeModel);
+    byId('tier-option').hidden = !endpoints.some((endpoint) => endpoint.tier);
+    refreshEligibility();
+  }
+
+  function formulaText(quote) {
+    const cacheTerm = Math.abs(quote.delta) > 1e-12 ? ` ${quote.delta < 0 ? '−' : '+'} ${fmt(Math.abs(quote.delta))}c` : '';
+    const outputTerm = quote.output ? ` + ${fmt(quote.output)}r` : '';
+    return `${fmt(quote.input)}${cacheTerm}${outputTerm}`;
+  }
+
+  function rebuild() {
+    const quotes = pricing.quotesFor(eligible, selectedPeriod?.time ?? new Date());
+    byId('no-eligible').hidden = Boolean(quotes.length);
+    byId('chart-section').hidden = !quotes.length;
+    byId('formula-section').hidden = !quotes.length;
+    if (!quotes.length) {
+      calculation = null;
+      byId('result').hidden = true;
+      renderAlternates([]);
+      byId('input-error').hidden = true;
+      if (rateTable.open) updateRates(null);
+      return;
+    }
+    const groups = pricing.groupQuotes(quotes);
+    const cap = pricing.chartLimit(groups);
+    let regions = pricing.regionsFor(groups, cap);
+    const lastSwitch = Math.max(0, ...regions.flatMap((region) => region.vertices.map(([r]) => r).filter((r) => r > 1e-8 && r < cap - 1e-8)));
+    const axis = [0.025, 0.04, 0.05, 0.10, 0.20, 0.40, 0.50, 1, 2, 4, 5, 10, 20, 40, 50, 100].find((value) => value > lastSwitch * 1.01) ?? cap;
+    const max = lastSwitch ? axis : 0.5;
+    if (max !== cap) regions = pricing.regionsFor(groups, max);
+    calculation = { quotes, groups, max, regions };
+    renderLegend(regions);
+    byId('formulas').replaceChildren(...regions.map((region) => {
+      const item = el('div', 'formula');
+      item.append(el('strong', null, region.names.join(' / ')), el('code', null, formulaText(region)));
+      return item;
+    }));
+    updateResult();
+  }
+
+  function renderLegend(regions) {
+    byId('legend').replaceChildren(...regions.map((region, index) => {
+      const item = el('li');
+      const swatch = el('i', null, String(index + 1));
+      swatch.setAttribute('aria-hidden', 'true');
+      const [fill, border] = chartTheme.regions[index % chartTheme.regions.length];
+      swatch.style.background = fill;
+      swatch.style.borderColor = border;
+      swatch.style.color = chartTheme.label;
+      item.append(swatch, region.names.join(' / '));
+      return item;
+    }));
+  }
+
+  function applyTheme() {
+    const preference = themePicker.value;
+    const dark = preference === 'dark' || (preference === 'system' && systemDark.matches);
+    document.documentElement.dataset.theme = preference;
+    for (const meta of document.querySelectorAll('meta[name="theme-color"]')) meta.content = dark ? '#101913' : '#f4f7f3';
+    chartTheme = chartThemes[dark ? 'dark' : 'light'];
+    if (calculation) renderLegend(calculation.regions);
+    draw();
+  }
+
+  function point() {
+    const r = output.valueAsNumber / 100;
+    const c = cache.valueAsNumber / 100;
+    return Number.isFinite(r) && Number.isFinite(c) && output.validity.valid && cache.validity.valid ? [r, c] : null;
+  }
+
+  function boundarySegments(regions, max, x, y) {
+    const epsilon = 1e-9;
+    const edge = ([r0, c0], [r1, c1]) => (
+      Math.max(r0, r1) / max < epsilon || Math.min(r0, r1) / max > 1 - epsilon ||
+      Math.max(c0, c1) < epsilon || Math.min(c0, c1) > 1 - epsilon
+    );
+    return regions.flatMap(({ vertices }) => vertices.flatMap((from, index) => {
+      const to = vertices[(index + 1) % vertices.length];
+      if (edge(from, to)) return [];
+      const cx = x(from[0]);
+      const cy = y(from[1]);
+      const dx = x(to[0]) - cx;
+      const dy = y(to[1]) - cy;
+      const lengthSquared = dx ** 2 + dy ** 2;
+      return lengthSquared > epsilon ? [{ from, to, cx, cy, dx, dy, lengthSquared }] : [];
+    }));
+  }
+
+  function hideBoundary() {
+    boundaryTooltip.hidden = true;
+    boundaryDot.hidden = true;
+  }
+
+  function showBoundary(event) {
+    if (!chartGeometry || event.pointerType === 'touch') return;
+    const rect = chart.getBoundingClientRect();
+    const eventX = event.clientX - rect.left;
+    const eventY = event.clientY - rect.top;
+    let nearest;
+    let distance = 9 ** 2;
+    for (const segment of chartGeometry.segments) {
+      const { cx, cy, dx, dy, lengthSquared } = segment;
+      const fraction = Math.max(0, Math.min(1, ((eventX - cx) * dx + (eventY - cy) * dy) / lengthSquared));
+      const x = cx + dx * fraction;
+      const y = cy + dy * fraction;
+      const squared = (x - eventX) ** 2 + (y - eventY) ** 2;
+      if (squared >= distance) continue;
+      nearest = { segment, fraction, x, y };
+      distance = squared;
+    }
+    if (!nearest) { hideBoundary(); return; }
+
+    const { segment: { from, to }, fraction, x, y } = nearest;
+    const [output, cache] = from.map((start, axis) => start + (to[axis] - start) * fraction);
+    byId('boundary-cache').textContent = percent(cache);
+    byId('boundary-output').textContent = percent(output);
+    boundaryDot.hidden = false;
+    boundaryDot.style.left = `${x}px`;
+    boundaryDot.style.top = `${y}px`;
+    boundaryTooltip.hidden = false;
+    const maxLeft = chartGeometry.width - boundaryTooltip.offsetWidth;
+    const above = y - boundaryTooltip.offsetHeight - 8;
+    boundaryTooltip.style.left = `${Math.max(0, Math.min(x + 10, maxLeft))}px`;
+    boundaryTooltip.style.top = `${above >= 0 ? above : y + 8}px`;
+  }
+
+  function fitLabel(context, region, index, x, y) {
+    const vertices = region.vertices.map(([r, c]) => [x(r), y(c)]);
+    const [px, py] = vertices.reduce(([sumX, sumY], [vx, vy]) => [sumX + vx / vertices.length, sumY + vy / vertices.length], [0, 0]);
+    const distances = vertices.map(([vx, vy], i) => {
+      const [nx, ny] = vertices[(i + 1) % vertices.length];
+      return Math.abs((nx - vx) * (vy - py) - (vx - px) * (ny - vy)) / (Math.hypot(nx - vx, ny - vy) || 1);
+    });
+    if (Math.min(...distances) < 8) return;
+    context.fillStyle = chartTheme.label;
+    context.font = '600 12px Segoe UI, sans-serif';
+    context.textAlign = 'center';
+    context.textBaseline = 'middle';
+    context.fillText(String(index + 1), px, py);
+  }
+
+  function draw() {
+    chartGeometry = null;
+    hideBoundary();
+    if (!calculation) return;
+    const width = chart.clientWidth;
+    const height = chart.clientHeight;
+    if (!width || !height) return;
+    const dpr = window.devicePixelRatio || 1;
+    chart.width = Math.round(width * dpr);
+    chart.height = Math.round(height * dpr);
+    const ctx = chart.getContext('2d');
+    ctx.scale(dpr, dpr);
+    const { max, regions } = calculation;
+    const left = 40;
+    const right = width - (max >= 10 ? 25 : 19);
+    const top = 13;
+    const bottom = height - 26;
+    const x = (r) => left + (right - left) * (r / max);
+    const y = (c) => bottom - (bottom - top) * c;
+    chartGeometry = { width, segments: boundarySegments(regions, max, x, y) };
+    const line = (x1, y1, x2, y2) => {
+      ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+    };
+    regions.forEach((region, index) => {
+      const [fill, border] = chartTheme.regions[index % chartTheme.regions.length];
+      ctx.beginPath();
+      region.vertices.forEach(([r, c], i) => i ? ctx.lineTo(x(r), y(c)) : ctx.moveTo(x(r), y(c)));
+      ctx.closePath();
+      ctx.fillStyle = fill;
+      ctx.strokeStyle = border;
+      ctx.fill(); ctx.stroke();
+    });
+    ctx.strokeStyle = chartTheme.grid;
+    ctx.fillStyle = chartTheme.axis;
+    ctx.font = '12px Segoe UI, sans-serif';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    for (const c of [0, .25, .5, .75, 1]) {
+      line(left, y(c), right, y(c));
+      ctx.fillText(percent(c), left - 6, y(c));
+    }
+    ctx.textAlign = 'center';
+    const divisions = width < 410 || max === .04 ? 4 : 5;
+    for (let i = 0; i <= divisions; i++) {
+      const r = max * i / divisions;
+      line(x(r), bottom, x(r), bottom + 4);
+      ctx.fillText(percent(r), x(r), bottom + 16);
+    }
+    regions.forEach((region, index) => fitLabel(ctx, region, index, x, y));
+    const current = point();
+    if (current && current[0] <= max) {
+      ctx.beginPath();
+      ctx.arc(x(current[0]), y(current[1]), 5.25, 0, Math.PI * 2);
+      ctx.fillStyle = chartTheme.marker; ctx.strokeStyle = chartTheme.outline; ctx.lineWidth = 2;
+      ctx.fill(); ctx.stroke();
+    }
+  }
+
+  function updateRates(current) {
+    const ranked = (calculation?.quotes ?? []).map((quote) => ({ quote, value: current ? pricing.cost(quote, ...current) : null }));
+    if (!ranked.length) {
+      const row = el('tr');
+      const cell = el('td', null, t('noEligible'));
+      cell.colSpan = rateHeaders.querySelectorAll('th').length;
+      row.append(cell);
+      byId('rate-rows').replaceChildren(row);
+      return;
+    }
+    const policyNames = { private: 'Private', logs: 'Logs', train: 'Trains', safety: 'Safety Retention', unreported: t('policyUnreported') };
+    const sortValue = {
+      endpoint: ({ quote }) => pricing.name(quote),
+      quantization: ({ quote }) => quote.quantization && quote.quantization !== 'unknown' ? quote.quantization.replace(/^(\D+)(\d+)$/, '$2 $1') : null,
+      policy: ({ quote }) => quote.privacy && quote.privacy !== 'unreported' ? policyNames[quote.privacy] : null,
+      throughput: ({ quote }) => quote.throughput?.[throughputPercentile.value],
+      input: ({ quote }) => quote.input,
+      cached: ({ quote }) => quote.hasCachePrice ? quote.cached : null,
+      output: ({ quote }) => quote.output,
+      estimated: ({ value }) => value,
+    }[rateSort.column];
+    ranked.sort((a, b) => {
+      const first = sortValue(a);
+      const second = sortValue(b);
+      const tie = () => compareText(a.quote.tag, b.quote.tag);
+      if (first == null || second == null) return first == null && second == null ? tie() : first == null ? 1 : -1;
+      const comparison = typeof first === 'number' ? first - second : compareText(first, second);
+      return comparison * (rateSort.ascending ? 1 : -1) || tie();
+    });
+    byId('rate-rows').replaceChildren(...ranked.map(({ quote, value }) => {
+      const row = el('tr');
+      const endpoint = el('td', null, pricing.name(quote));
+      endpoint.append(el('small', null, quote.tag));
+      if (quote.write !== undefined) endpoint.append(el('small', null, t('write')(usd.format(quote.write))));
+      const reported = quote.quantization && quote.quantization !== 'unknown' ? quote.quantization.toUpperCase() : t('quantUnknown');
+      const privacy = quote.privacy ?? 'unreported';
+      const badge = el('span', 'policy-badge', policyNames[privacy]);
+      badge.dataset.policy = privacy;
+      const policy = el('td');
+      policy.append(badge);
+      const columns = [speedText(quote), usd.format(quote.input), quote.hasCachePrice ? usd.format(quote.cached) : '—', usd.format(quote.output), value === null ? '—' : usd.format(value)];
+      row.append(endpoint, el('td', null, reported), policy, ...columns.map((label) => el('td', null, label)));
+      return row;
+    }));
+  }
+
+  function updateResult() {
+    if (!calculation) return;
+    const current = point();
+    byId('input-error').hidden = Boolean(current);
+    byId('result').hidden = !current;
+    byId('switchpoints').hidden = !current;
+    byId('marker-key').hidden = !current || current[0] > calculation.max;
+    byId('axis-x').textContent = t(current && current[0] > calculation.max ? 'outside' : 'output');
+    const ranked = current ? pricing.providerRanks(calculation.quotes, ...current) : [];
+    renderAlternates(ranked);
+    if (current) {
+      const first = ranked[0];
+      byId('winner-label').textContent = t(first.names.length > 1 ? 'tied' : 'cheapest');
+      byId('winner').textContent = first.names.join(' / ');
+      renderRankSpeed('winner', first);
+      byId('cost').textContent = usd.format(first.total);
+      const intervals = pricing.intervalsFor(calculation.groups, current[0]);
+      const segments = intervals.map(({ names, start, end }) => `${start === 0 && end === 1 ? t('across') : `${percent(start)}–${percent(end)}`} ${names.join(' / ')}`);
+      byId('switchpoints').replaceChildren(el('strong', null, t('atOutput')(percent(current[0]))), ' · ', segments.join(' · '));
+    }
+    if (rateTable.open) updateRates(current);
+    draw();
+  }
+
+  function renderAlternates(rank) {
+    for (const [prefix, entry] of [['second', rank[1]], ['third', rank[2]]]) {
+      byId(`${prefix}-result`).hidden = !entry;
+      if (!entry) continue;
+      byId(`${prefix}-provider`).textContent = entry.names.join(' / ');
+      renderRankSpeed(prefix, entry);
+      byId(`${prefix}-cost`).textContent = usd.format(entry.total);
+    }
+  }
+
+  function speedText(quote) {
+    const speed = quote.throughput?.[throughputPercentile.value];
+    return Number.isFinite(speed) ? `${fmt(speed)} tps` : '—';
+  }
+
+  function renderRankSpeed(prefix, entry) {
+    const speeds = entry.names.map((name) => [name, speedText(entry.quotes.find((quote) => pricing.name(quote) === name))]);
+    const cell = byId(`${prefix}-throughput`);
+    cell.title = speeds.map(([name, speed]) => `${name} · ${speed}`).join('\n');
+    cell.textContent = speeds.map(([, speed]) => speed).join(' / ');
+  }
+
+  function setLanguage(language) {
+    lang = language;
+    document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+    document.title = t('brand');
+    for (const element of document.querySelectorAll('[data-i]')) element.textContent = t(element.dataset.i);
+    for (const element of document.querySelectorAll('[data-placeholder]')) element.placeholder = t(element.dataset.placeholder);
+    for (const element of document.querySelectorAll('[data-aria]')) element.setAttribute('aria-label', t(element.dataset.aria));
+    const descriptions = { private: 'policyPrivate', logs: 'policyLogs', train: 'policyTrain', safety: 'policySafety' };
+    for (const label of policyFilter.querySelectorAll('label')) label.title = t(descriptions[label.dataset.policy]);
+    for (const button of document.querySelectorAll('[data-lang]')) button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
+    byId('week-date').dateTime = weekThrough;
+    byId('week-date').textContent = dateText(weekThrough);
+    byId('pricing-date').textContent = t('costTime')(dateText(pricingDate));
+    renderList();
+    renderModel();
+  }
+
+  for (const button of document.querySelectorAll('[data-lang]')) {
+    button.addEventListener('click', () => {
+      try { localStorage.setItem('open-model-index-language', button.dataset.lang); } catch { /* Preferences are optional. */ }
+      setLanguage(button.dataset.lang);
+    });
+  }
+  byId('model-search').addEventListener('input', renderList);
+  byId('model-list').addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-model]');
+    if (!button) return;
+    byId('model-list').querySelector('[aria-current]')?.removeAttribute('aria-current');
+    button.setAttribute('aria-current', 'true');
+    activeModel = models.find((model) => model.id === button.dataset.model);
+    rateTable.open = false;
+    renderModel();
+    if (window.matchMedia('(max-width: 760px)').matches) {
+      byId('calculator').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+  });
+  for (const [field, range] of [[output, outputRange], [cache, cacheRange]]) {
+    range.addEventListener('input', () => { field.value = range.value; updateResult(); });
+    field.addEventListener('input', () => {
+      if (Number.isFinite(field.valueAsNumber)) range.value = Math.min(Number(range.max), Math.max(0, field.valueAsNumber));
+      updateResult();
+    });
+  }
+  tiers.addEventListener('change', refreshEligibility);
+  quantization.addEventListener('change', refreshEligibility);
+  policyFilter.addEventListener('change', refreshEligibility);
+  throughputPercentile.addEventListener('change', refreshEligibility);
+  throughputMinimum.addEventListener('input', refreshEligibility);
+  themePicker.addEventListener('change', () => {
+    try { localStorage.setItem('open-model-index-theme', themePicker.value); } catch { /* Preferences are optional. */ }
+    applyTheme();
+  });
+  systemDark.addEventListener('change', applyTheme);
+  utcOffset.addEventListener('change', renderPeriodButtons);
+  periodButtons.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-period]');
+    if (!button || button.getAttribute('aria-pressed') === 'true') return;
+    periodButtons.querySelector('[aria-pressed="true"]').setAttribute('aria-pressed', 'false');
+    button.setAttribute('aria-pressed', 'true');
+    selectedPeriod = periods[Number(button.dataset.period)];
+    selections.set(activeModel.id, selectedPeriod.time);
+    rebuild();
+  });
+  rateTable.addEventListener('toggle', () => { if (rateTable.open) updateRates(point()); });
+  rateHeaders.addEventListener('click', (event) => {
+    const header = event.target.closest('button[data-sort]');
+    if (!header) return;
+    const column = header.dataset.sort;
+    rateSort.ascending = rateSort.column !== column || !rateSort.ascending;
+    rateSort.column = column;
+    rateHeaders.querySelector('[aria-sort]')?.removeAttribute('aria-sort');
+    header.parentElement.setAttribute('aria-sort', rateSort.ascending ? 'ascending' : 'descending');
+    updateRates(point());
+  });
+  chart.addEventListener('pointermove', showBoundary);
+  chart.addEventListener('pointerleave', hideBoundary);
+  new ResizeObserver(draw).observe(chart);
+  applyTheme();
+  setLanguage(lang);
+})();
