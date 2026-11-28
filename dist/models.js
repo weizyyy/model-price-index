@@ -21,11 +21,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 141,
-            "p75": 104,
-            "p90": 78,
-            "p95": 61,
-            "p99": 30
+            "p50": 144,
+            "p75": 106,
+            "p90": 79,
+            "p95": 62,
+            "p99": 29
           }
         },
         {
@@ -41,10 +41,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 119,
-            "p75": 73,
-            "p90": 49.1,
-            "p95": 40,
+            "p50": 123,
+            "p75": 75,
+            "p90": 50,
+            "p95": 40.55,
             "p99": 24
           }
         },
@@ -61,11 +61,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 128,
-            "p75": 81,
+            "p50": 129,
+            "p75": 83,
             "p90": 52,
             "p95": 41,
-            "p99": 24
+            "p99": 23
           }
         },
         {
@@ -81,10 +81,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 153,
-            "p75": 121,
-            "p90": 90,
-            "p95": 71,
+            "p50": 150,
+            "p75": 119.75,
+            "p90": 87,
+            "p95": 68,
             "p99": 37
           }
         },
@@ -101,9 +101,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "throughput": {
-            "p50": 86,
-            "p75": 55,
-            "p90": 32,
+            "p50": 88,
+            "p75": 57,
+            "p90": 33,
             "p95": 23,
             "p99": 10
           }
@@ -121,10 +121,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 162,
-            "p75": 115,
+            "p50": 160,
+            "p75": 113,
             "p90": 54,
-            "p95": 30,
+            "p95": 29,
             "p99": 6
           }
         },
@@ -141,11 +141,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 143,
-            "p75": 99,
-            "p90": 58.1,
-            "p95": 44,
-            "p99": 21
+            "p50": 144,
+            "p75": 103,
+            "p90": 61,
+            "p95": 45,
+            "p99": 23
           }
         },
         {
@@ -161,11 +161,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 169,
-            "p75": 119,
-            "p90": 78,
+            "p50": 167,
+            "p75": 116,
+            "p90": 76,
             "p95": 57,
-            "p99": 23
+            "p99": 22
           }
         },
         {
@@ -181,11 +181,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 63,
+            "p50": 64,
             "p75": 43,
             "p90": 24,
             "p95": 15,
-            "p99": 5
+            "p99": 6
           }
         },
         {
@@ -201,11 +201,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 119,
-            "p75": 95,
-            "p90": 73,
-            "p95": 60,
-            "p99": 38
+            "p50": 113,
+            "p75": 87,
+            "p90": 63,
+            "p95": 48,
+            "p99": 27
           }
         },
         {
@@ -221,11 +221,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 162,
-            "p75": 125,
-            "p90": 91,
-            "p95": 72,
-            "p99": 33
+            "p50": 164,
+            "p75": 126,
+            "p90": 90,
+            "p95": 71,
+            "p99": 30
           }
         },
         {
@@ -241,11 +241,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 83,
-            "p75": 68,
-            "p90": 48,
-            "p95": 36,
-            "p99": 19
+            "p50": 78,
+            "p75": 60,
+            "p90": 38,
+            "p95": 27,
+            "p99": 14
           },
           "schedule": [
             {
@@ -356,9 +356,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 130,
             "p75": 86,
-            "p90": 53,
-            "p95": 36,
-            "p99": 14
+            "p90": 51,
+            "p95": 35,
+            "p99": 14.91
           }
         },
         {
@@ -374,11 +374,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 92,
+            "p50": 95,
             "p75": 70,
-            "p90": 46,
-            "p95": 34,
-            "p99": 20
+            "p90": 47,
+            "p95": 35,
+            "p99": 18
           }
         },
         {
@@ -394,11 +394,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 127,
-            "p75": 101,
-            "p90": 79,
-            "p95": 68,
-            "p99": 42
+            "p50": 123,
+            "p75": 96,
+            "p90": 75,
+            "p95": 62,
+            "p99": 35
           }
         },
         {
@@ -414,11 +414,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 140,
-            "p75": 106,
-            "p90": 77,
-            "p95": 63,
-            "p99": 38
+            "p50": 138,
+            "p75": 105,
+            "p90": 75,
+            "p95": 61,
+            "p99": 39
           }
         },
         {
@@ -434,11 +434,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 103,
-            "p75": 74,
-            "p90": 46,
-            "p95": 35,
-            "p99": 22
+            "p50": 101,
+            "p75": 73,
+            "p90": 45,
+            "p95": 34,
+            "p99": 19
           }
         },
         {
@@ -454,11 +454,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 89,
-            "p75": 70,
-            "p90": 48,
-            "p95": 31,
-            "p99": 9
+            "p50": 83,
+            "p75": 60,
+            "p90": 31,
+            "p95": 16,
+            "p99": 6
           }
         },
         {
@@ -474,11 +474,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 121,
-            "p75": 91,
-            "p90": 61.1,
-            "p95": 49,
-            "p99": 30
+            "p50": 119,
+            "p75": 88,
+            "p90": 59,
+            "p95": 47,
+            "p99": 26
           }
         },
         {
@@ -494,11 +494,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 109,
-            "p75": 73,
-            "p90": 42.1,
-            "p95": 27,
-            "p99": 9
+            "p50": 104,
+            "p75": 69,
+            "p90": 40,
+            "p95": 26,
+            "p99": 10
           }
         },
         {
@@ -514,11 +514,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 130,
-            "p75": 99,
-            "p90": 80,
-            "p95": 66,
-            "p99": 38
+            "p50": 128,
+            "p75": 98,
+            "p90": 79,
+            "p95": 63,
+            "p99": 34.91
           }
         },
         {
@@ -534,10 +534,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 123,
-            "p75": 105,
-            "p90": 76,
-            "p95": 59,
+            "p50": 124,
+            "p75": 104,
+            "p90": 74,
+            "p95": 57,
             "p99": 34
           }
         },
@@ -554,11 +554,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 164,
-            "p75": 110,
-            "p90": 69,
-            "p95": 50,
-            "p99": 30
+            "p50": 159,
+            "p75": 105,
+            "p90": 66,
+            "p95": 49,
+            "p99": 27
           }
         },
         {
@@ -574,10 +574,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 53,
-            "p75": 24,
-            "p90": 12,
-            "p95": 8,
+            "p50": 38,
+            "p75": 18,
+            "p90": 9,
+            "p95": 7,
             "p99": 4
           }
         },
@@ -594,11 +594,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 148,
-            "p75": 97,
-            "p90": 63,
-            "p95": 48,
-            "p99": 26
+            "p50": 151,
+            "p75": 99,
+            "p90": 64.1,
+            "p95": 49,
+            "p99": 27
           }
         },
         {
@@ -614,11 +614,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 138,
+            "p50": 137.5,
             "p75": 108,
-            "p90": 86,
-            "p95": 73.2,
-            "p99": 53
+            "p90": 85,
+            "p95": 73,
+            "p99": 52
           }
         },
         {
@@ -647,10 +647,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 35,
-            "p75": 30,
-            "p90": 24,
-            "p95": 21,
+            "p50": 34,
+            "p75": 27,
+            "p90": 22,
+            "p95": 19,
             "p99": 15
           }
         },
@@ -667,11 +667,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "throughput": {
-            "p50": 175,
-            "p75": 117,
-            "p90": 74,
-            "p95": 57,
-            "p99": 38
+            "p50": 178,
+            "p75": 120,
+            "p90": 77,
+            "p95": 60,
+            "p99": 40
           },
           "schedule": [
             {
@@ -780,11 +780,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 131,
-            "p75": 91,
-            "p90": 60,
-            "p95": 45,
-            "p99": 26.91
+            "p50": 134,
+            "p75": 93,
+            "p90": 61,
+            "p95": 46,
+            "p99": 27
           }
         },
         {
@@ -800,11 +800,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 212,
-            "p75": 139,
+            "p50": 216,
+            "p75": 138,
             "p90": 85,
-            "p95": 66.55,
-            "p99": 36
+            "p95": 65,
+            "p99": 33
           }
         },
         {
@@ -821,10 +821,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 245,
-            "p75": 183,
+            "p75": 187,
             "p90": 119,
-            "p95": 84,
-            "p99": 46
+            "p95": 85,
+            "p99": 47
           }
         },
         {
@@ -841,10 +841,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 103,
-            "p75": 79,
-            "p90": 61,
-            "p95": 51,
-            "p99": 33
+            "p75": 77.75,
+            "p90": 59,
+            "p95": 50,
+            "p99": 32
           },
           "schedule": [
             {
@@ -882,9 +882,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 188,
             "p75": 125,
-            "p90": 75,
-            "p95": 57,
-            "p99": 22.91
+            "p90": 74,
+            "p95": 58,
+            "p99": 20
           }
         },
         {
@@ -901,10 +901,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 173,
-            "p75": 130,
+            "p75": 131,
             "p90": 93,
             "p95": 74,
-            "p99": 46.91
+            "p99": 46
           }
         },
         {
@@ -920,11 +920,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 186,
-            "p75": 127,
-            "p90": 78,
-            "p95": 60,
-            "p99": 36
+            "p50": 185,
+            "p75": 126,
+            "p90": 77,
+            "p95": 59,
+            "p99": 39
           }
         },
         {
@@ -940,11 +940,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 182,
-            "p75": 130,
-            "p90": 87,
-            "p95": 68,
-            "p99": 38
+            "p50": 176,
+            "p75": 126,
+            "p90": 83,
+            "p95": 64,
+            "p99": 36.91
           }
         },
         {
@@ -980,11 +980,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 233.5,
-            "p75": 178,
-            "p90": 129,
-            "p95": 102,
-            "p99": 39.43
+            "p50": 222.5,
+            "p75": 167,
+            "p90": 116,
+            "p95": 83,
+            "p99": 25.15
           }
         },
         {
@@ -1001,9 +1001,9 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 171,
-            "p75": 125,
-            "p90": 83,
-            "p95": 63,
+            "p75": 127,
+            "p90": 85,
+            "p95": 64.6,
             "p99": 33
           }
         },
@@ -1020,11 +1020,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 243,
-            "p75": 178,
-            "p90": 118,
-            "p95": 91,
-            "p99": 60
+            "p50": 235,
+            "p75": 172,
+            "p90": 111.1,
+            "p95": 87,
+            "p99": 57
           }
         },
         {
@@ -1040,11 +1040,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "safety",
           "throughput": {
-            "p50": 111,
-            "p75": 93.75,
-            "p90": 78,
-            "p95": 67,
-            "p99": 41
+            "p50": 112,
+            "p75": 94,
+            "p90": 77,
+            "p95": 66,
+            "p99": 40
           }
         },
         {
@@ -1060,11 +1060,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 251,
-            "p75": 203,
+            "p50": 248,
+            "p75": 202,
             "p90": 146,
-            "p95": 111,
-            "p99": 70.91
+            "p95": 112,
+            "p99": 63
           }
         },
         {
@@ -1100,10 +1100,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 146.5,
-            "p75": 97.25,
-            "p90": 59,
-            "p95": 43.25,
+            "p50": 149,
+            "p75": 96.75,
+            "p90": 61.8,
+            "p95": 39.75,
             "p99": 7
           }
         },
@@ -1120,11 +1120,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 125,
-            "p75": 65,
-            "p90": 35,
-            "p95": 22,
-            "p99": 7.46
+            "p50": 132.5,
+            "p75": 75,
+            "p90": 41,
+            "p95": 27,
+            "p99": 9
           }
         },
         {
@@ -1144,7 +1144,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 117,
             "p90": 82,
             "p95": 62,
-            "p99": 38
+            "p99": 36
           }
         },
         {
@@ -1160,11 +1160,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 176,
-            "p75": 121,
-            "p90": 77,
-            "p95": 55,
-            "p99": 28
+            "p50": 172,
+            "p75": 118,
+            "p90": 73,
+            "p95": 50,
+            "p99": 25
           }
         },
         {
@@ -1180,9 +1180,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 156,
-            "p75": 108,
-            "p90": 74,
+            "p50": 157,
+            "p75": 109,
+            "p90": 73,
             "p95": 57,
             "p99": 34
           }
@@ -1200,9 +1200,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 140,
-            "p75": 97,
-            "p90": 70,
+            "p50": 143,
+            "p75": 104,
+            "p90": 71,
             "p95": 54,
             "p99": 32
           }
@@ -1220,10 +1220,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 146,
+            "p50": 149,
             "p75": 93,
-            "p90": 49.1,
-            "p95": 33,
+            "p90": 49,
+            "p95": 32,
             "p99": 18
           }
         },
@@ -1240,11 +1240,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 194,
-            "p75": 142,
-            "p90": 98,
-            "p95": 74.2,
-            "p99": 36.72
+            "p50": 186,
+            "p75": 135,
+            "p90": 91,
+            "p95": 70.2,
+            "p99": 34
           }
         },
         {
@@ -1260,11 +1260,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 188,
-            "p75": 142,
-            "p90": 103,
-            "p95": 82.1,
-            "p99": 41
+            "p50": 182,
+            "p75": 133,
+            "p90": 96,
+            "p95": 72,
+            "p99": 40.77
           }
         },
         {
@@ -1280,11 +1280,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 199,
-            "p75": 102,
-            "p90": 53.7,
-            "p95": 31.85,
-            "p99": 16.37
+            "p50": 162.5,
+            "p75": 85,
+            "p90": 44,
+            "p95": 29,
+            "p99": 15
           }
         },
         {
@@ -1300,11 +1300,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 268,
-            "p75": 203,
-            "p90": 141,
-            "p95": 106,
-            "p99": 57.91
+            "p50": 270,
+            "p75": 205,
+            "p90": 143,
+            "p95": 105,
+            "p99": 56.75
           }
         },
         {
@@ -1320,11 +1320,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 498,
-            "p75": 289,
-            "p90": 163,
-            "p95": 120,
-            "p99": 66
+            "p50": 494,
+            "p75": 287,
+            "p90": 161,
+            "p95": 114,
+            "p99": 62.16
           }
         },
         {
@@ -1340,11 +1340,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 593,
-            "p75": 339,
-            "p90": 174.3,
-            "p95": 119,
-            "p99": 70.53
+            "p50": 588,
+            "p75": 334.5,
+            "p90": 171,
+            "p95": 116.1,
+            "p99": 67
           }
         }
       ]
@@ -1370,9 +1370,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 58,
             "p75": 32,
-            "p90": 19,
-            "p95": 14,
-            "p99": 6.91
+            "p90": 18,
+            "p95": 13,
+            "p99": 6
           }
         },
         {
@@ -1388,11 +1388,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 132,
-            "p75": 96,
-            "p90": 70,
-            "p95": 55,
-            "p99": 24.91
+            "p50": 131.5,
+            "p75": 95,
+            "p90": 69,
+            "p95": 53,
+            "p99": 24
           }
         },
         {
@@ -1408,11 +1408,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 63,
-            "p75": 37,
-            "p90": 20,
-            "p95": 14,
-            "p99": 5.41
+            "p50": 60,
+            "p75": 34,
+            "p90": 18.6,
+            "p95": 12,
+            "p99": 5
           }
         }
       ]
@@ -1440,7 +1440,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 65,
             "p90": 46,
             "p95": 37,
-            "p99": 25
+            "p99": 24
           }
         },
         {
@@ -1456,11 +1456,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 172,
-            "p75": 127,
-            "p90": 94,
-            "p95": 73,
-            "p99": 40
+            "p50": 170,
+            "p75": 125,
+            "p90": 92,
+            "p95": 72,
+            "p99": 38
           }
         },
         {
@@ -1476,11 +1476,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 153,
-            "p75": 88,
-            "p90": 52,
-            "p95": 35,
-            "p99": 17
+            "p50": 148,
+            "p75": 84,
+            "p90": 50,
+            "p95": 34,
+            "p99": 16
           }
         },
         {
@@ -1496,11 +1496,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 107,
-            "p75": 75,
+            "p50": 107.5,
+            "p75": 76,
             "p90": 51,
-            "p95": 39,
-            "p99": 18.2
+            "p95": 38,
+            "p99": 14.42
           }
         },
         {
@@ -1516,11 +1516,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 141,
-            "p75": 109,
+            "p50": 139,
+            "p75": 108,
             "p90": 89,
-            "p95": 78,
-            "p99": 49.91
+            "p95": 77,
+            "p99": 49
           }
         },
         {
@@ -1536,11 +1536,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 168,
+            "p50": 166,
             "p75": 126,
-            "p90": 95,
-            "p95": 82,
-            "p99": 53
+            "p90": 94,
+            "p95": 81,
+            "p99": 52.91
           }
         },
         {
@@ -1556,11 +1556,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 104,
-            "p75": 75,
-            "p90": 50,
-            "p95": 39,
-            "p99": 29
+            "p50": 105,
+            "p75": 74,
+            "p90": 47,
+            "p95": 38,
+            "p99": 28
           }
         },
         {
@@ -1577,10 +1577,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 206,
-            "p75": 169,
-            "p90": 120,
+            "p75": 171,
+            "p90": 121,
             "p95": 93,
-            "p99": 68
+            "p99": 65
           }
         },
         {
@@ -1596,11 +1596,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 124,
-            "p75": 89,
-            "p90": 62,
-            "p95": 50,
-            "p99": 33
+            "p50": 122,
+            "p75": 87,
+            "p90": 61,
+            "p95": 49,
+            "p99": 32
           }
         },
         {
@@ -1616,11 +1616,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 115,
-            "p75": 93,
-            "p90": 71,
-            "p95": 60,
-            "p99": 40
+            "p50": 108,
+            "p75": 81,
+            "p90": 61,
+            "p95": 50,
+            "p99": 33
           }
         },
         {
@@ -1636,10 +1636,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 239,
-            "p75": 137.75,
-            "p90": 103,
-            "p95": 85,
+            "p50": 237.5,
+            "p75": 139,
+            "p90": 104,
+            "p95": 86,
             "p99": 62
           }
         },
@@ -1656,11 +1656,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 128,
-            "p75": 90,
-            "p90": 65,
-            "p95": 54,
-            "p99": 36
+            "p50": 122,
+            "p75": 89,
+            "p90": 64,
+            "p95": 52,
+            "p99": 32
           }
         },
         {
@@ -1676,11 +1676,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 83,
-            "p75": 54,
+            "p50": 82,
+            "p75": 55,
             "p90": 40,
             "p95": 32,
-            "p99": 13.4
+            "p99": 19
           }
         },
         {
@@ -1697,10 +1697,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 128,
-            "p75": 83,
-            "p90": 49.1,
-            "p95": 36,
-            "p99": 18
+            "p75": 84,
+            "p90": 53,
+            "p95": 37,
+            "p99": 20
           }
         },
         {
@@ -1719,7 +1719,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 75,
             "p75": 54,
             "p90": 36,
-            "p95": 27,
+            "p95": 26,
             "p99": 17
           }
         },
@@ -1736,10 +1736,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 99.5,
-            "p75": 64,
-            "p90": 46,
-            "p95": 40,
+            "p50": 93,
+            "p75": 61,
+            "p90": 45,
+            "p95": 39,
             "p99": 29
           },
           "schedule": [
@@ -1776,11 +1776,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 185,
-            "p75": 136,
-            "p90": 97,
-            "p95": 77,
-            "p99": 51.91
+            "p50": 199,
+            "p75": 151,
+            "p90": 113,
+            "p95": 91,
+            "p99": 55
           }
         },
         {
@@ -1796,11 +1796,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 179,
-            "p75": 136,
+            "p50": 181,
+            "p75": 138,
             "p90": 104,
             "p95": 89,
-            "p99": 63
+            "p99": 58
           }
         },
         {
@@ -1816,11 +1816,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 161,
-            "p75": 125,
-            "p90": 90,
-            "p95": 76,
-            "p99": 43.91
+            "p50": 158,
+            "p75": 123,
+            "p90": 91,
+            "p95": 74,
+            "p99": 42.91
           }
         },
         {
@@ -1836,11 +1836,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 140,
-            "p75": 107,
-            "p90": 81,
-            "p95": 67,
-            "p99": 45
+            "p50": 135,
+            "p75": 101,
+            "p90": 78,
+            "p95": 65,
+            "p99": 44
           }
         },
         {
@@ -1856,11 +1856,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 96,
-            "p75": 83,
+            "p50": 94,
+            "p75": 82,
             "p90": 68,
-            "p95": 55,
-            "p99": 36
+            "p95": 57,
+            "p99": 37.12
           }
         },
         {
@@ -1896,10 +1896,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 186,
-            "p75": 128,
+            "p50": 182,
+            "p75": 127,
             "p90": 86,
-            "p95": 66.55,
+            "p95": 66,
             "p99": 35.91
           }
         },
@@ -1916,7 +1916,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 172,
+            "p50": 168,
             "p75": 113,
             "p90": 72,
             "p95": 52,
@@ -1936,11 +1936,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 124,
-            "p75": 81,
-            "p90": 48,
-            "p95": 33,
-            "p99": 17
+            "p50": 186,
+            "p75": 117,
+            "p90": 68,
+            "p95": 46,
+            "p99": 27
           }
         },
         {
@@ -1959,7 +1959,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 93,
             "p75": 68,
             "p90": 40,
-            "p95": 21.9,
+            "p95": 21.75,
             "p99": 5
           }
         },
@@ -1976,11 +1976,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "safety",
           "throughput": {
-            "p50": 96,
-            "p75": 75,
-            "p90": 47,
+            "p50": 98,
+            "p75": 76,
+            "p90": 46,
             "p95": 33,
-            "p99": 22
+            "p99": 20.88
           }
         },
         {
@@ -1996,11 +1996,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 240,
-            "p75": 197,
-            "p90": 144,
-            "p95": 116,
-            "p99": 71
+            "p50": 239,
+            "p75": 192,
+            "p90": 140,
+            "p95": 112,
+            "p99": 66
           }
         },
         {
@@ -2016,11 +2016,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 292,
+            "p50": 290,
             "p75": 211,
-            "p90": 149,
-            "p95": 113.55,
-            "p99": 53.91
+            "p90": 150,
+            "p95": 112,
+            "p99": 54
           }
         },
         {
@@ -2036,11 +2036,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 35,
-            "p75": 29,
-            "p90": 23,
-            "p95": 19,
-            "p99": 13
+            "p50": 36,
+            "p75": 28,
+            "p90": 22,
+            "p95": 18,
+            "p99": 13.68
           }
         },
         {
@@ -2056,11 +2056,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 151.5,
-            "p75": 118.75,
-            "p90": 85,
-            "p95": 72.35,
-            "p99": 41.14
+            "p50": 149,
+            "p75": 98,
+            "p90": 70.9,
+            "p95": 58.9,
+            "p99": 41
           }
         },
         {
@@ -2077,10 +2077,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 219,
-            "p75": 166,
-            "p90": 117,
-            "p95": 92,
-            "p99": 53
+            "p75": 162,
+            "p90": 115,
+            "p95": 89,
+            "p99": 47
           }
         },
         {
@@ -2096,11 +2096,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 196,
-            "p75": 158,
+            "p50": 193,
+            "p75": 155,
             "p90": 120,
-            "p95": 96,
-            "p99": 47
+            "p95": 98,
+            "p99": 49
           }
         },
         {
@@ -2117,10 +2117,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 174,
-            "p75": 131,
-            "p90": 98,
-            "p95": 84.1,
-            "p99": 59.42
+            "p75": 132,
+            "p90": 99,
+            "p95": 85,
+            "p99": 59.4
           }
         },
         {
@@ -2136,11 +2136,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 192,
-            "p75": 136,
-            "p90": 93,
-            "p95": 71,
-            "p99": 38
+            "p50": 190,
+            "p75": 134,
+            "p90": 91,
+            "p95": 70.75,
+            "p99": 37
           }
         },
         {
@@ -2156,10 +2156,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 298,
-            "p75": 216,
-            "p90": 150,
-            "p95": 109,
+            "p50": 296,
+            "p75": 215.75,
+            "p90": 154,
+            "p95": 114.55,
             "p99": 58.91
           }
         },
@@ -2176,11 +2176,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 199.5,
-            "p75": 125,
-            "p90": 79.5,
+            "p50": 200,
+            "p75": 119.25,
+            "p90": 79,
             "p95": 72,
-            "p99": 44.65
+            "p99": 47.31
           }
         },
         {
@@ -2196,11 +2196,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 243,
-            "p75": 174,
-            "p90": 134,
-            "p95": 115.55,
-            "p99": 85
+            "p50": 252,
+            "p75": 177,
+            "p90": 135,
+            "p95": 117,
+            "p99": 80
           }
         }
       ]
@@ -2224,10 +2224,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 95,
-            "p75": 72,
-            "p90": 50,
-            "p95": 40,
+            "p50": 93,
+            "p75": 69,
+            "p90": 49,
+            "p95": 39,
             "p99": 24
           }
         },
@@ -2244,11 +2244,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "logs",
           "throughput": {
-            "p50": 68,
-            "p75": 52,
+            "p50": 67,
+            "p75": 51,
             "p90": 38,
             "p95": 31,
-            "p99": 21
+            "p99": 20
           }
         },
         {
@@ -2265,10 +2265,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 142,
-            "p75": 105,
-            "p90": 67,
-            "p95": 47,
-            "p99": 22
+            "p75": 106,
+            "p90": 68,
+            "p95": 48,
+            "p99": 24
           }
         },
         {
@@ -2284,11 +2284,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 157,
-            "p75": 122,
-            "p90": 86,
-            "p95": 60,
-            "p99": 24
+            "p50": 159,
+            "p75": 124,
+            "p90": 88,
+            "p95": 65,
+            "p99": 23.91
           }
         },
         {
@@ -2324,11 +2324,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 180,
-            "p75": 137,
-            "p90": 97,
-            "p95": 70.55,
-            "p99": 26
+            "p50": 183,
+            "p75": 140,
+            "p90": 101,
+            "p95": 76,
+            "p99": 28
           }
         },
         {
@@ -2344,11 +2344,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 112,
+            "p50": 110,
             "p75": 86,
             "p90": 69,
-            "p95": 60,
-            "p99": 41
+            "p95": 61,
+            "p99": 42
           }
         },
         {
@@ -2384,10 +2384,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 30,
-            "p75": 16,
+            "p50": 26,
+            "p75": 15,
             "p90": 10,
-            "p95": 7,
+            "p95": 8,
             "p99": 4
           }
         },
@@ -2404,11 +2404,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 47,
-            "p75": 37,
-            "p90": 26,
-            "p95": 19,
-            "p99": 10
+            "p50": 45,
+            "p75": 36,
+            "p90": 27,
+            "p95": 20,
+            "p99": 11
           }
         },
         {
@@ -2424,9 +2424,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 111,
+            "p50": 112,
             "p75": 83,
-            "p90": 54,
+            "p90": 55,
             "p95": 41,
             "p99": 27
           }
@@ -2444,11 +2444,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 90,
-            "p75": 62,
-            "p90": 35,
-            "p95": 21,
-            "p99": 10
+            "p50": 78,
+            "p75": 48.25,
+            "p90": 25,
+            "p95": 16,
+            "p99": 7
           }
         },
         {
@@ -2468,7 +2468,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 36,
             "p90": 28,
             "p95": 24,
-            "p99": 14
+            "p99": 13
           }
         },
         {
@@ -2485,10 +2485,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 167,
-            "p75": 109,
+            "p75": 108,
             "p90": 72,
-            "p95": 55,
-            "p99": 29.91
+            "p95": 54,
+            "p99": 28
           }
         },
         {
@@ -2504,11 +2504,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 151,
-            "p75": 113,
-            "p90": 85,
-            "p95": 70,
-            "p99": 46.91
+            "p50": 144,
+            "p75": 109,
+            "p90": 82,
+            "p95": 67,
+            "p99": 45.91
           }
         },
         {
@@ -2524,10 +2524,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 163,
-            "p75": 126,
-            "p90": 93,
-            "p95": 75,
+            "p50": 152,
+            "p75": 116,
+            "p90": 86.4,
+            "p95": 70,
             "p99": 43
           }
         },
@@ -2544,10 +2544,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 129,
-            "p75": 90,
-            "p90": 56,
-            "p95": 41,
+            "p50": 124.5,
+            "p75": 85,
+            "p90": 54,
+            "p95": 39,
             "p99": 17
           }
         },
@@ -2564,11 +2564,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 147,
-            "p75": 106,
-            "p90": 71,
-            "p95": 52,
-            "p99": 23
+            "p50": 144,
+            "p75": 102,
+            "p90": 72,
+            "p95": 53,
+            "p99": 25
           }
         },
         {
@@ -2584,11 +2584,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 185,
-            "p75": 126,
-            "p90": 83,
-            "p95": 60,
-            "p99": 22
+            "p50": 183,
+            "p75": 125,
+            "p90": 86,
+            "p95": 67,
+            "p99": 27
           }
         },
         {
@@ -2604,10 +2604,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 117,
-            "p75": 90,
-            "p90": 66,
-            "p95": 53,
+            "p50": 116,
+            "p75": 89,
+            "p90": 65,
+            "p95": 52,
             "p99": 34
           }
         },
@@ -2624,11 +2624,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 88,
-            "p75": 69,
-            "p90": 51,
-            "p95": 41,
-            "p99": 25.12
+            "p50": 90,
+            "p75": 72,
+            "p90": 53,
+            "p95": 45,
+            "p99": 30
           }
         },
         {
@@ -2644,11 +2644,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 225,
+            "p50": 226,
             "p75": 169,
-            "p90": 120,
-            "p95": 95.55,
-            "p99": 50
+            "p90": 121,
+            "p95": 96,
+            "p99": 47
           }
         },
         {
@@ -2664,11 +2664,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 148,
-            "p75": 108,
-            "p90": 80,
-            "p95": 66,
-            "p99": 43
+            "p50": 153,
+            "p75": 110,
+            "p90": 81,
+            "p95": 68,
+            "p99": 45.91
           }
         },
         {
@@ -2684,10 +2684,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 108,
-            "p75": 78,
+            "p50": 104,
+            "p75": 76,
             "p90": 47,
-            "p95": 29,
+            "p95": 30,
             "p99": 13
           }
         },
@@ -2724,11 +2724,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 145,
-            "p75": 81,
-            "p90": 44,
-            "p95": 26,
-            "p99": 8
+            "p50": 147,
+            "p75": 83,
+            "p90": 43,
+            "p95": 25,
+            "p99": 7.08
           }
         },
         {
@@ -2744,11 +2744,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 147,
+            "p50": 148,
             "p75": 91,
             "p90": 49,
-            "p95": 30.5,
-            "p99": 1.1
+            "p95": 30.1,
+            "p99": 1.22
           }
         },
         {
@@ -2764,11 +2764,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 80,
-            "p75": 60,
-            "p90": 37.4,
-            "p95": 14.2,
-            "p99": 7.12
+            "p50": 85,
+            "p75": 75,
+            "p90": 60,
+            "p95": 52.2,
+            "p99": 14.24
           }
         },
         {
@@ -2784,11 +2784,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 134,
+            "p50": 136,
             "p75": 101,
             "p90": 73,
-            "p95": 59,
-            "p99": 35
+            "p95": 58,
+            "p99": 31
           }
         },
         {
@@ -2804,11 +2804,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 109,
-            "p75": 80,
-            "p90": 56,
-            "p95": 43.55,
-            "p99": 21
+            "p50": 113,
+            "p75": 82,
+            "p90": 54,
+            "p95": 41,
+            "p99": 20.91
           }
         },
         {
@@ -2824,11 +2824,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 120,
-            "p75": 89.5,
-            "p90": 46,
-            "p95": 22,
-            "p99": 14
+            "p50": 127,
+            "p75": 95,
+            "p90": 64,
+            "p95": 42,
+            "p99": 16
           }
         },
         {
@@ -2844,10 +2844,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 171,
-            "p75": 105,
-            "p90": 51,
-            "p95": 35,
+            "p50": 175,
+            "p75": 111,
+            "p90": 55,
+            "p95": 37,
             "p99": 21
           }
         },
@@ -2865,10 +2865,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 151,
-            "p75": 110,
-            "p90": 73,
-            "p95": 53,
-            "p99": 30
+            "p75": 111,
+            "p90": 72.5,
+            "p95": 54,
+            "p99": 32
           }
         },
         {
@@ -2884,8 +2884,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 136,
-            "p75": 101,
+            "p50": 133,
+            "p75": 100,
             "p90": 71,
             "p95": 57,
             "p99": 31
@@ -2904,11 +2904,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 129,
-            "p75": 95,
-            "p90": 63,
-            "p95": 50,
-            "p99": 29
+            "p50": 130,
+            "p75": 95.75,
+            "p90": 66,
+            "p95": 52,
+            "p99": 31
           }
         },
         {
@@ -2924,11 +2924,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 37,
-            "p75": 29.75,
+            "p50": 38,
+            "p75": 30,
             "p90": 22,
             "p95": 17,
-            "p99": 9
+            "p99": 10
           }
         },
         {
@@ -2946,7 +2946,7 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 49,
             "p75": 36,
-            "p90": 27.1,
+            "p90": 28,
             "p95": 23,
             "p99": 16
           }
@@ -2968,7 +2968,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 39,
             "p90": 33,
             "p95": 28,
-            "p99": 18.06
+            "p99": 18.05
           }
         },
         {
@@ -2984,11 +2984,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 181,
-            "p75": 126,
-            "p90": 85,
-            "p95": 66,
-            "p99": 34
+            "p50": 178,
+            "p75": 125,
+            "p90": 86,
+            "p95": 69,
+            "p99": 35.98
           }
         },
         {
@@ -3007,7 +3007,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 20,
             "p75": 14,
             "p90": 10,
-            "p95": 8,
+            "p95": 9,
             "p99": 6
           }
         },
@@ -3024,11 +3024,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 111,
-            "p75": 82,
-            "p90": 59,
-            "p95": 46,
-            "p99": 27
+            "p50": 107,
+            "p75": 78,
+            "p90": 56,
+            "p95": 44,
+            "p99": 26
           }
         }
       ]
@@ -3052,11 +3052,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 88,
-            "p75": 64,
-            "p90": 43,
-            "p95": 31,
-            "p99": 16
+            "p50": 87,
+            "p75": 61,
+            "p90": 40,
+            "p95": 29,
+            "p99": 14
           }
         },
         {
@@ -3072,11 +3072,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 79,
-            "p75": 59,
-            "p90": 37,
-            "p95": 28,
-            "p99": 13
+            "p50": 82,
+            "p75": 63,
+            "p90": 42,
+            "p95": 32,
+            "p99": 19
           }
         },
         {
@@ -3105,11 +3105,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 45,
-            "p75": 31,
-            "p90": 16,
-            "p95": 10,
-            "p99": 4
+            "p50": 47,
+            "p75": 34,
+            "p90": 18.2,
+            "p95": 11,
+            "p99": 4.32
           }
         },
         {
@@ -3125,10 +3125,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 26,
-            "p75": 16,
+            "p50": 27,
+            "p75": 17,
             "p90": 10,
-            "p95": 7,
+            "p95": 8,
             "p99": 5
           }
         },
@@ -3145,10 +3145,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "logs",
           "throughput": {
-            "p50": 50,
-            "p75": 40,
+            "p50": 51,
+            "p75": 41,
             "p90": 30,
-            "p95": 22,
+            "p95": 24,
             "p99": 10
           }
         },
@@ -3181,7 +3181,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 24,
             "p75": 20,
             "p90": 17,
-            "p95": 15.4,
+            "p95": 16,
             "p99": 12
           }
         },
@@ -3198,10 +3198,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 17,
-            "p75": 14,
+            "p50": 16,
+            "p75": 13.5,
             "p90": 10,
-            "p95": 9,
+            "p95": 8.5,
             "p99": 7
           }
         },
@@ -3218,10 +3218,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 88.5,
-            "p75": 60,
-            "p90": 35,
-            "p95": 24,
+            "p50": 89,
+            "p75": 58,
+            "p90": 34,
+            "p95": 25,
             "p99": 12
           }
         },
@@ -3238,11 +3238,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 37,
+            "p50": 36,
             "p75": 26,
-            "p90": 17,
-            "p95": 12,
-            "p99": 7
+            "p90": 18,
+            "p95": 13,
+            "p99": 8
           }
         },
         {
@@ -3259,10 +3259,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 36,
-            "p75": 29,
-            "p90": 23,
-            "p95": 19,
-            "p99": 12
+            "p75": 30,
+            "p90": 24,
+            "p95": 20,
+            "p99": 13
           }
         },
         {
@@ -3298,7 +3298,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 47,
+            "p50": 48,
             "p75": 38,
             "p90": 27,
             "p95": 20,
@@ -3322,7 +3322,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 19,
             "p90": 16,
             "p95": 13,
-            "p99": 8.99
+            "p99": 8.84
           }
         },
         {
@@ -3338,8 +3338,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 68,
-            "p75": 48,
+            "p50": 71,
+            "p75": 49,
             "p90": 32,
             "p95": 25,
             "p99": 15
@@ -3360,9 +3360,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 46,
             "p75": 34,
-            "p90": 22,
+            "p90": 21.1,
             "p95": 16,
-            "p99": 10
+            "p99": 9
           }
         },
         {
@@ -3378,11 +3378,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 80,
-            "p75": 59,
-            "p90": 40,
-            "p95": 30,
-            "p99": 16
+            "p50": 79,
+            "p75": 57,
+            "p90": 38,
+            "p95": 28,
+            "p99": 15
           }
         },
         {
@@ -3400,8 +3400,8 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 40,
             "p75": 36,
-            "p90": 30,
-            "p95": 25,
+            "p90": 29,
+            "p95": 24,
             "p99": 16
           }
         },
@@ -3418,11 +3418,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 35,
-            "p75": 21,
-            "p90": 14,
-            "p95": 12,
-            "p99": 6
+            "p50": 33,
+            "p75": 19,
+            "p90": 13,
+            "p95": 10,
+            "p99": 5
           }
         },
         {
@@ -3439,10 +3439,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 81,
-            "p75": 63,
+            "p75": 62,
             "p90": 43,
             "p95": 34,
-            "p99": 17.38
+            "p99": 16.27
           }
         },
         {
@@ -3461,7 +3461,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 23,
             "p75": 20,
             "p90": 16,
-            "p95": 14,
+            "p95": 13,
             "p99": 8
           }
         },
@@ -3479,10 +3479,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 71,
-            "p75": 56,
-            "p90": 40,
-            "p95": 30,
-            "p99": 18.91
+            "p75": 57,
+            "p90": 41,
+            "p95": 31,
+            "p99": 19
           }
         },
         {
@@ -3498,11 +3498,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 35,
+            "p50": 36,
             "p75": 31,
-            "p90": 27,
-            "p95": 24,
-            "p99": 17.91
+            "p90": 28,
+            "p95": 25,
+            "p99": 18
           }
         },
         {
@@ -3518,8 +3518,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "logs",
           "throughput": {
-            "p50": 22,
-            "p75": 14,
+            "p50": 20,
+            "p75": 13,
             "p90": 10,
             "p95": 8,
             "p99": 7
@@ -3538,11 +3538,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 47,
-            "p75": 40.75,
-            "p90": 34,
-            "p95": 30.95,
-            "p99": 23.78
+            "p50": 48,
+            "p75": 41,
+            "p90": 35,
+            "p95": 32.45,
+            "p99": 25.98
           }
         },
         {
@@ -3558,11 +3558,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 60,
-            "p75": 29,
-            "p90": 15,
-            "p95": 10.4,
-            "p99": 7
+            "p50": 59,
+            "p75": 26,
+            "p90": 14,
+            "p95": 10,
+            "p99": 6
           }
         },
         {
@@ -3578,11 +3578,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 79,
-            "p75": 52,
-            "p90": 25,
-            "p95": 16,
-            "p99": 5
+            "p50": 80,
+            "p75": 51,
+            "p90": 26,
+            "p95": 16.65,
+            "p99": 7
           }
         },
         {
@@ -3598,11 +3598,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 76,
-            "p75": 47,
-            "p90": 23,
+            "p50": 79,
+            "p75": 48,
+            "p90": 22,
             "p95": 14,
-            "p99": 5
+            "p99": 6
           }
         },
         {
@@ -3618,11 +3618,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 47,
-            "p75": 25,
+            "p50": 30,
+            "p75": 23,
             "p90": 16,
-            "p95": 13.5,
-            "p99": 9.8
+            "p95": 13.1,
+            "p99": 9.64
           },
           "write": 5
         },
@@ -3640,10 +3640,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 39,
-            "p75": 24,
-            "p90": 17,
-            "p95": 14,
-            "p99": 9.7
+            "p75": 23,
+            "p90": 16,
+            "p95": 13,
+            "p99": 9
           }
         },
         {
@@ -3660,9 +3660,9 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 105,
-            "p75": 82,
+            "p75": 82.75,
             "p90": 58,
-            "p95": 44,
+            "p95": 45,
             "p99": 23
           },
           "write": 5.5
@@ -3680,11 +3680,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 38,
-            "p75": 18,
+            "p50": 37.5,
+            "p75": 17.75,
             "p90": 12,
             "p95": 9,
-            "p99": 6.72
+            "p99": 6.71
           }
         }
       ]
@@ -3708,11 +3708,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 212,
-            "p75": 144,
-            "p90": 107,
-            "p95": 84,
-            "p99": 45
+            "p50": 214,
+            "p75": 145,
+            "p90": 108,
+            "p95": 86,
+            "p99": 43
           }
         },
         {
@@ -3728,11 +3728,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 223,
-            "p75": 172,
-            "p90": 120,
-            "p95": 88,
-            "p99": 47.64
+            "p50": 224,
+            "p75": 174,
+            "p90": 124,
+            "p95": 92,
+            "p99": 47.49
           }
         },
         {
@@ -3744,14 +3744,14 @@ window.OPEN_MODEL_DATA = {
             0.015,
             0.6
           ],
-          "status": -2,
+          "status": -5,
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 53,
-            "p75": 16,
-            "p90": 7,
-            "p95": 4,
+            "p50": 48,
+            "p75": 14,
+            "p90": 6,
+            "p95": 3,
             "p99": 1
           }
         },
@@ -3768,7 +3768,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 62,
+            "p50": 61,
             "p75": 47,
             "p90": 34,
             "p95": 26,
@@ -3788,11 +3788,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 99,
+            "p50": 100,
             "p75": 76,
             "p90": 58,
             "p95": 50,
-            "p99": 41.4
+            "p99": 42
           }
         },
         {
@@ -3808,11 +3808,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 133.5,
-            "p75": 99,
-            "p90": 70.5,
-            "p95": 36.55,
-            "p99": 31.42
+            "p50": 137,
+            "p75": 103.75,
+            "p90": 75.3,
+            "p95": 43.15,
+            "p99": 31.66
           }
         },
         {
@@ -3848,10 +3848,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 92,
-            "p75": 34,
-            "p90": 12,
-            "p95": 6,
+            "p50": 43,
+            "p75": 11,
+            "p90": 5,
+            "p95": 3,
             "p99": 2
           }
         },
@@ -3868,9 +3868,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 173,
-            "p75": 93,
-            "p90": 49,
+            "p50": 193,
+            "p75": 108.5,
+            "p90": 51,
             "p95": 37,
             "p99": 22
           }
@@ -3908,11 +3908,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 182,
-            "p75": 122,
-            "p90": 62,
-            "p95": 44,
-            "p99": 16.28
+            "p50": 156,
+            "p75": 82,
+            "p90": 32,
+            "p95": 14,
+            "p99": 6.43
           }
         }
       ]
@@ -3936,11 +3936,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "throughput": {
-            "p50": 36.5,
+            "p50": 37,
             "p75": 27,
             "p90": 19,
             "p95": 14,
-            "p99": 6
+            "p99": 5
           }
         }
       ]
@@ -3965,7 +3965,7 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 28,
-            "p75": 18,
+            "p75": 17,
             "p90": 11,
             "p95": 8,
             "p99": 4
@@ -3988,7 +3988,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 59,
             "p90": 48,
             "p95": 42,
-            "p99": 33
+            "p99": 32
           }
         },
         {
@@ -4004,11 +4004,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 75,
-            "p75": 56,
+            "p50": 73,
+            "p75": 54,
             "p90": 38,
-            "p95": 27,
-            "p99": 10
+            "p95": 26,
+            "p99": 9
           }
         },
         {
@@ -4024,11 +4024,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 73,
-            "p75": 57,
-            "p90": 42,
-            "p95": 32,
-            "p99": 13.7
+            "p50": 71,
+            "p75": 55,
+            "p90": 41,
+            "p95": 31,
+            "p99": 12
           }
         },
         {
@@ -4044,9 +4044,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 29,
+            "p50": 27,
             "p75": 18,
-            "p90": 12,
+            "p90": 11,
             "p95": 8,
             "p99": 4
           }
@@ -4064,11 +4064,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 86,
-            "p75": 60,
-            "p90": 42,
-            "p95": 31,
-            "p99": 16.53
+            "p50": 84,
+            "p75": 58,
+            "p90": 40.5,
+            "p95": 31.25,
+            "p99": 16.85
           }
         },
         {
@@ -4084,11 +4084,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 35.5,
-            "p75": 27,
-            "p90": 19,
+            "p50": 36,
+            "p75": 28,
+            "p90": 20,
             "p95": 15,
-            "p99": 8
+            "p99": 9
           }
         },
         {
@@ -4104,11 +4104,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 16,
-            "p75": 9,
-            "p90": 4,
-            "p95": 2,
-            "p99": 1
+            "p50": 21,
+            "p75": 12,
+            "p90": 8,
+            "p95": 6,
+            "p99": 3
           }
         },
         {
@@ -4140,15 +4140,15 @@ window.OPEN_MODEL_DATA = {
             0.125,
             2.5
           ],
-          "status": -2,
+          "status": 0,
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
             "p50": 41,
-            "p75": 30,
-            "p90": 19.8,
-            "p95": 14,
-            "p99": 6.08
+            "p75": 32,
+            "p90": 23,
+            "p95": 15.4,
+            "p99": 7
           }
         },
         {
@@ -4164,10 +4164,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 59,
-            "p75": 54,
+            "p50": 60,
+            "p75": 53,
             "p90": 46,
-            "p95": 40,
+            "p95": 39,
             "p99": 27
           }
         },
@@ -4184,11 +4184,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 101,
+            "p50": 103,
             "p75": 72,
             "p90": 61,
             "p95": 55,
-            "p99": 35
+            "p99": 34
           }
         },
         {
@@ -4204,11 +4204,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 68,
-            "p75": 51,
-            "p90": 41,
-            "p95": 35,
-            "p99": 22
+            "p50": 72,
+            "p75": 52,
+            "p90": 42,
+            "p95": 37,
+            "p99": 23
           }
         },
         {
@@ -4220,15 +4220,15 @@ window.OPEN_MODEL_DATA = {
             0.12,
             2.19
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 56,
-            "p75": 45,
-            "p90": 32,
-            "p95": 24,
-            "p99": 14
+            "p50": 56.5,
+            "p75": 46,
+            "p90": 34,
+            "p95": 25,
+            "p99": 15
           }
         },
         {
@@ -4245,10 +4245,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 63,
-            "p75": 60,
+            "p75": 61,
             "p90": 58,
             "p95": 57,
-            "p99": 47.52
+            "p99": 49
           }
         },
         {
@@ -4267,7 +4267,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 13,
             "p75": 6,
             "p90": 2,
-            "p95": 1.5,
+            "p95": 1.1,
             "p99": 1
           }
         },
@@ -4285,10 +4285,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 43,
-            "p75": 22,
+            "p75": 21,
             "p90": 10,
             "p95": 6,
-            "p99": 2
+            "p99": 3
           }
         },
         {
@@ -4307,8 +4307,8 @@ window.OPEN_MODEL_DATA = {
             "p50": 106,
             "p75": 83,
             "p90": 68,
-            "p95": 59,
-            "p99": 42
+            "p95": 60,
+            "p99": 43
           }
         },
         {
@@ -4340,7 +4340,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 68,
             "p75": 55,
             "p90": 43,
-            "p95": 36.15,
+            "p95": 36,
             "p99": 16
           }
         },
@@ -4357,11 +4357,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 99,
-            "p75": 77,
-            "p90": 63,
-            "p95": 54,
-            "p99": 34
+            "p50": 100,
+            "p75": 79,
+            "p90": 64,
+            "p95": 55,
+            "p99": 35
           }
         },
         {
@@ -4377,11 +4377,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 93,
-            "p75": 53,
+            "p50": 94,
+            "p75": 52,
             "p90": 27,
             "p95": 19,
-            "p99": 11.01
+            "p99": 11
           }
         },
         {
@@ -4397,11 +4397,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 68,
-            "p75": 55,
-            "p90": 45,
+            "p50": 69,
+            "p75": 56,
+            "p90": 44,
             "p95": 39,
-            "p99": 27.43
+            "p99": 25.17
           }
         },
         {
@@ -4430,11 +4430,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 95,
-            "p75": 82,
-            "p90": 70,
-            "p95": 61,
-            "p99": 44
+            "p50": 94,
+            "p75": 81,
+            "p90": 67,
+            "p95": 57,
+            "p99": 41
           }
         },
         {
@@ -4450,10 +4450,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 56,
-            "p75": 46,
-            "p90": 36.2,
-            "p95": 31,
+            "p50": 55,
+            "p75": 45,
+            "p90": 35,
+            "p95": 30,
             "p99": 19
           }
         },
@@ -4470,7 +4470,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 65,
+            "p50": 66,
             "p75": 45,
             "p90": 36,
             "p95": 33,
@@ -4492,9 +4492,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 62,
             "p75": 54,
-            "p90": 47.8,
-            "p95": 43.4,
-            "p99": 29.28
+            "p90": 48,
+            "p95": 44,
+            "p99": 31.6
           }
         },
         {
@@ -4510,11 +4510,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 77,
-            "p75": 65,
+            "p50": 78,
+            "p75": 66,
             "p90": 52,
-            "p95": 42,
-            "p99": 25
+            "p95": 41.5,
+            "p99": 24.1
           }
         },
         {
@@ -4530,11 +4530,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 110,
-            "p75": 92,
-            "p90": 79,
-            "p95": 69,
-            "p99": 44
+            "p50": 108,
+            "p75": 91,
+            "p90": 77,
+            "p95": 65,
+            "p99": 40
           }
         },
         {
@@ -4550,11 +4550,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 69,
-            "p75": 49,
-            "p90": 31,
-            "p95": 20,
-            "p99": 7.8
+            "p50": 66,
+            "p75": 48,
+            "p90": 33,
+            "p95": 19.2,
+            "p99": 9.08
           }
         },
         {
@@ -4590,11 +4590,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 77,
-            "p75": 55,
-            "p90": 39,
-            "p95": 29,
-            "p99": 12
+            "p50": 76,
+            "p75": 54,
+            "p90": 37,
+            "p95": 27,
+            "p99": 10
           }
         },
         {
@@ -4612,9 +4612,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 80,
             "p75": 60,
-            "p90": 38,
-            "p95": 33,
-            "p99": 24
+            "p90": 39,
+            "p95": 32.35,
+            "p99": 23.07
           }
         },
         {
@@ -4631,8 +4631,8 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 95,
-            "p75": 62,
-            "p90": 44.2,
+            "p75": 62.5,
+            "p90": 44,
             "p95": 32,
             "p99": 12
           }
@@ -4650,8 +4650,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 99,
-            "p75": 67,
+            "p50": 101,
+            "p75": 69,
             "p90": 38,
             "p95": 27,
             "p99": 11
@@ -4670,10 +4670,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 127,
+            "p50": 126,
             "p75": 102,
-            "p90": 85,
-            "p95": 72,
+            "p90": 87,
+            "p95": 74,
             "p99": 44
           }
         },
@@ -4690,11 +4690,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 111,
-            "p75": 88,
-            "p90": 71,
-            "p95": 62,
-            "p99": 43
+            "p50": 114,
+            "p75": 93,
+            "p90": 76,
+            "p95": 66,
+            "p99": 46
           }
         },
         {
@@ -4710,10 +4710,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 87,
-            "p75": 62,
-            "p90": 47,
-            "p95": 37,
+            "p50": 84,
+            "p75": 60.5,
+            "p90": 46,
+            "p95": 36,
             "p99": 25
           }
         },
@@ -4731,9 +4731,9 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 76,
-            "p75": 53,
+            "p75": 52,
             "p90": 38,
-            "p95": 29,
+            "p95": 28.55,
             "p99": 13
           }
         },
@@ -4750,11 +4750,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 54,
+            "p50": 55,
             "p75": 41,
             "p90": 32,
             "p95": 26,
-            "p99": 15
+            "p99": 15.91
           }
         },
         {
@@ -4770,10 +4770,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 60,
-            "p75": 32,
-            "p90": 15,
-            "p95": 11,
+            "p50": 66,
+            "p75": 36,
+            "p90": 18,
+            "p95": 12,
             "p99": 6
           }
         },
@@ -4794,7 +4794,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 50,
             "p90": 28,
             "p95": 19,
-            "p99": 8
+            "p99": 7.91
           }
         },
         {
@@ -4810,11 +4810,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 80.5,
-            "p75": 45,
-            "p90": 30,
-            "p95": 19,
-            "p99": 13.18
+            "p50": 83.5,
+            "p75": 41.75,
+            "p90": 27.9,
+            "p95": 17.9,
+            "p99": 12.09
           },
           "write": 2.1
         },
@@ -4831,11 +4831,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 96,
+            "p50": 95,
             "p75": 54,
-            "p90": 42.2,
-            "p95": 33.2,
-            "p99": 25.36
+            "p90": 44,
+            "p95": 34.25,
+            "p99": 27.62
           }
         },
         {
@@ -4851,11 +4851,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 75,
-            "p75": 57,
-            "p90": 40,
-            "p95": 32,
-            "p99": 20
+            "p50": 77,
+            "p75": 63,
+            "p90": 49,
+            "p95": 39,
+            "p99": 22
           }
         },
         {
@@ -4871,11 +4871,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 126,
-            "p75": 84.25,
-            "p90": 62,
+            "p50": 128,
+            "p75": 88,
+            "p90": 64,
             "p95": 53,
-            "p99": 28.69
+            "p99": 29.28
           }
         },
         {
@@ -4892,10 +4892,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 140,
-            "p75": 110,
+            "p75": 111,
             "p90": 84,
             "p95": 68,
-            "p99": 30
+            "p99": 31
           }
         },
         {
@@ -4911,11 +4911,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 130,
-            "p75": 79,
-            "p90": 42.1,
-            "p95": 28,
-            "p99": 16
+            "p50": 121,
+            "p75": 73,
+            "p90": 36,
+            "p95": 24.1,
+            "p99": 11
           }
         },
         {
@@ -4931,11 +4931,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 204.5,
-            "p75": 110.75,
-            "p90": 64.3,
-            "p95": 56,
-            "p99": 44.15
+            "p50": 215,
+            "p75": 122,
+            "p90": 71,
+            "p95": 59.5,
+            "p99": 48
           }
         },
         {
@@ -4951,11 +4951,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 206.5,
-            "p75": 113,
-            "p90": 68.9,
-            "p95": 60,
-            "p99": 39.18
+            "p50": 220,
+            "p75": 119.25,
+            "p90": 76,
+            "p95": 62,
+            "p99": 42.64
           }
         }
       ]
@@ -4979,10 +4979,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 97,
-            "p75": 57,
+            "p50": 99,
+            "p75": 56,
             "p90": 34,
-            "p95": 26,
+            "p95": 25,
             "p99": 15
           }
         }
@@ -5007,10 +5007,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "throughput": {
-            "p50": 103,
-            "p75": 66,
-            "p90": 43,
-            "p95": 32,
+            "p50": 102,
+            "p75": 65,
+            "p90": 40,
+            "p95": 29,
             "p99": 15
           }
         }
@@ -5037,9 +5037,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 100,
             "p75": 81,
-            "p90": 64,
+            "p90": 65,
             "p95": 55,
-            "p99": 34
+            "p99": 33
           }
         },
         {
@@ -5056,8 +5056,8 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 100,
-            "p75": 83,
-            "p90": 69,
+            "p75": 82,
+            "p90": 68,
             "p95": 61,
             "p99": 48
           }
@@ -5088,11 +5088,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 69,
-            "p75": 54,
-            "p90": 40,
-            "p95": 30,
-            "p99": 19
+            "p50": 68,
+            "p75": 53,
+            "p90": 39,
+            "p95": 29,
+            "p99": 18
           }
         },
         {
@@ -5108,11 +5108,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 170,
-            "p75": 123,
-            "p90": 86,
-            "p95": 63,
-            "p99": 37
+            "p50": 166,
+            "p75": 119,
+            "p90": 83,
+            "p95": 62,
+            "p99": 34
           }
         },
         {
@@ -5128,11 +5128,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 109,
+            "p50": 107,
             "p75": 71,
-            "p90": 47,
-            "p95": 35,
-            "p99": 19
+            "p90": 46,
+            "p95": 34,
+            "p99": 18
           }
         },
         {
@@ -5148,11 +5148,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 113,
-            "p75": 82,
-            "p90": 59,
-            "p95": 49,
-            "p99": 29
+            "p50": 111,
+            "p75": 81,
+            "p90": 57,
+            "p95": 46,
+            "p99": 28
           }
         },
         {
@@ -5168,11 +5168,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 152,
-            "p75": 118,
-            "p90": 90,
-            "p95": 73,
-            "p99": 44
+            "p50": 151,
+            "p75": 117,
+            "p90": 89,
+            "p95": 74,
+            "p99": 46
           }
         },
         {
@@ -5188,11 +5188,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 147,
-            "p75": 112,
-            "p90": 76,
-            "p95": 60,
-            "p99": 39
+            "p50": 148,
+            "p75": 119,
+            "p90": 84,
+            "p95": 65,
+            "p99": 41
           }
         },
         {
@@ -5208,11 +5208,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 142,
-            "p75": 112,
-            "p90": 97,
-            "p95": 88.5,
-            "p99": 70
+            "p50": 147,
+            "p75": 115,
+            "p90": 98,
+            "p95": 90,
+            "p99": 71
           }
         },
         {
@@ -5228,11 +5228,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 166,
-            "p75": 111,
-            "p90": 74,
-            "p95": 58,
-            "p99": 36
+            "p50": 173,
+            "p75": 115,
+            "p90": 77,
+            "p95": 60,
+            "p99": 38
           }
         },
         {
@@ -5248,11 +5248,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp32",
           "privacy": "private",
           "throughput": {
-            "p50": 141,
-            "p75": 89,
-            "p90": 58,
-            "p95": 46,
-            "p99": 28.75
+            "p50": 139,
+            "p75": 87,
+            "p90": 57,
+            "p95": 45,
+            "p99": 28.65
           }
         },
         {
@@ -5268,11 +5268,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 167,
-            "p75": 117,
-            "p90": 83,
-            "p95": 65,
-            "p99": 39
+            "p50": 170,
+            "p75": 120,
+            "p90": 85,
+            "p95": 68,
+            "p99": 42
           }
         },
         {
@@ -5288,7 +5288,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 59,
+            "p50": 48,
             "p75": 30,
             "p90": 23,
             "p95": 18,
@@ -5308,11 +5308,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 170,
-            "p75": 125,
-            "p90": 87.6,
-            "p95": 65.3,
-            "p99": 11.26
+            "p50": 94,
+            "p75": 42,
+            "p90": 25,
+            "p95": 19,
+            "p99": 14
           }
         },
         {
@@ -5328,10 +5328,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 141,
-            "p75": 98,
-            "p90": 65,
-            "p95": 49,
+            "p50": 139,
+            "p75": 97,
+            "p90": 64,
+            "p95": 48.55,
             "p99": 26
           }
         },
@@ -5348,11 +5348,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 110,
+            "p50": 109,
             "p75": 81,
-            "p90": 53,
+            "p90": 52,
             "p95": 37,
-            "p99": 16
+            "p99": 18
           }
         },
         {
@@ -5368,11 +5368,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 53,
-            "p75": 46,
-            "p90": 40,
-            "p95": 37,
-            "p99": 33
+            "p50": 52,
+            "p75": 45,
+            "p90": 39,
+            "p95": 36,
+            "p99": 31
           }
         },
         {
@@ -5408,11 +5408,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 85,
-            "p75": 62.5,
-            "p90": 47,
-            "p95": 40,
-            "p99": 29.1
+            "p50": 91,
+            "p75": 71,
+            "p90": 54.8,
+            "p95": 46.9,
+            "p99": 29.94
           }
         },
         {
@@ -5428,10 +5428,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 48.5,
-            "p75": 36,
-            "p90": 25,
-            "p95": 18.9,
+            "p50": 47,
+            "p75": 34,
+            "p90": 24.3,
+            "p95": 12.15,
             "p99": 1
           }
         },
@@ -5449,10 +5449,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 138,
-            "p75": 94.5,
-            "p90": 59.6,
-            "p95": 53.3,
-            "p99": 27.32
+            "p75": 92.5,
+            "p90": 59.5,
+            "p95": 53.75,
+            "p99": 27.5
           },
           "schedule": [
             {
@@ -5529,10 +5529,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 61,
-            "p75": 51,
-            "p90": 42,
-            "p95": 36,
-            "p99": 26
+            "p75": 52,
+            "p90": 43,
+            "p95": 37,
+            "p99": 27
           }
         },
         {
@@ -5548,11 +5548,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 51,
-            "p75": 43,
+            "p50": 52,
+            "p75": 44.5,
             "p90": 34,
-            "p95": 31.7,
-            "p99": 24.7
+            "p95": 32,
+            "p99": 21
           }
         }
       ]
@@ -5576,11 +5576,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 160,
-            "p75": 98,
-            "p90": 60,
-            "p95": 45,
-            "p99": 25
+            "p50": 153,
+            "p75": 90,
+            "p90": 55,
+            "p95": 42,
+            "p99": 24.91
           }
         },
         {
@@ -5596,10 +5596,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 87,
-            "p75": 73,
-            "p90": 57,
-            "p95": 49,
+            "p50": 86,
+            "p75": 72,
+            "p90": 56.1,
+            "p95": 48,
             "p99": 37
           }
         },
@@ -5618,9 +5618,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 58,
             "p75": 49,
-            "p90": 41,
-            "p95": 36,
-            "p99": 25
+            "p90": 42,
+            "p95": 37,
+            "p99": 27
           }
         },
         {
@@ -5636,8 +5636,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 6,
-            "p75": 3,
+            "p50": 5,
+            "p75": 2,
             "p90": 2,
             "p95": 2,
             "p99": 1
@@ -5656,11 +5656,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 76,
-            "p75": 44.75,
-            "p90": 31.9,
-            "p95": 25.9,
-            "p99": 18.19
+            "p50": 70,
+            "p75": 44,
+            "p90": 31,
+            "p95": 24,
+            "p99": 18.33
           }
         },
         {
@@ -5676,10 +5676,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 90,
+            "p50": 89,
             "p75": 62,
             "p90": 41,
-            "p95": 31,
+            "p95": 30,
             "p99": 21
           }
         },
@@ -5696,11 +5696,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 161,
-            "p75": 120,
-            "p90": 95,
-            "p95": 83,
-            "p99": 61
+            "p50": 159,
+            "p75": 119,
+            "p90": 94,
+            "p95": 82,
+            "p99": 56
           }
         },
         {
@@ -5717,10 +5717,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 115,
-            "p75": 102,
-            "p90": 67,
-            "p95": 52,
-            "p99": 40
+            "p75": 101,
+            "p90": 65,
+            "p95": 48.05,
+            "p99": 26.01
           }
         },
         {
@@ -5736,11 +5736,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 86,
-            "p75": 61,
-            "p90": 41,
-            "p95": 32,
-            "p99": 20.6
+            "p50": 85,
+            "p75": 60,
+            "p90": 40,
+            "p95": 31,
+            "p99": 20
           }
         },
         {
@@ -5756,11 +5756,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 70,
+            "p50": 69,
             "p75": 49,
             "p90": 32,
             "p95": 25,
-            "p99": 16.98
+            "p99": 17.05
           }
         },
         {
@@ -5777,10 +5777,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 59,
-            "p75": 41,
+            "p75": 42,
             "p90": 29,
             "p95": 22,
-            "p99": 10
+            "p99": 9
           }
         },
         {
@@ -5796,11 +5796,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 116,
+            "p50": 117,
             "p75": 87,
-            "p90": 66,
-            "p95": 54,
-            "p99": 35
+            "p90": 65,
+            "p95": 53,
+            "p99": 33
           }
         },
         {
@@ -5816,11 +5816,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 82,
-            "p75": 64.75,
-            "p90": 43.4,
-            "p95": 36.55,
-            "p99": 27.28
+            "p50": 83.5,
+            "p75": 64.25,
+            "p90": 47.2,
+            "p95": 36.05,
+            "p99": 24.04
           }
         },
         {
@@ -5838,9 +5838,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 125,
             "p75": 94,
-            "p90": 68,
+            "p90": 68.7,
             "p95": 57,
-            "p99": 32.75
+            "p99": 37
           }
         }
       ]
@@ -5884,11 +5884,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 53,
-            "p75": 38,
-            "p90": 25,
-            "p95": 18,
-            "p99": 8
+            "p50": 55,
+            "p75": 39,
+            "p90": 26,
+            "p95": 20,
+            "p99": 9
           }
         },
         {
@@ -5904,11 +5904,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 114,
-            "p75": 80,
-            "p90": 53,
+            "p50": 109,
+            "p75": 75,
+            "p90": 52,
             "p95": 41,
-            "p99": 20
+            "p99": 21
           }
         },
         {
@@ -5920,14 +5920,14 @@ window.OPEN_MODEL_DATA = {
             0.0028,
             0.28
           ],
-          "status": -2,
+          "status": 0,
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 42,
-            "p75": 22,
+            "p50": 43,
+            "p75": 22.25,
             "p90": 10,
-            "p95": 6.8,
+            "p95": 6,
             "p99": 3
           }
         },
@@ -5944,11 +5944,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 51,
-            "p75": 31,
-            "p90": 15,
-            "p95": 9.5,
-            "p99": 5
+            "p50": 54,
+            "p75": 33,
+            "p90": 18.7,
+            "p95": 11,
+            "p99": 6
           }
         },
         {
@@ -5984,11 +5984,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 199,
-            "p75": 103.5,
+            "p50": 200,
+            "p75": 104,
             "p90": 51.8,
             "p95": 38,
-            "p99": 7.74
+            "p99": 7.84
           }
         },
         {
@@ -6005,10 +6005,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 48,
-            "p75": 27.5,
+            "p75": 28,
             "p90": 23,
-            "p95": 20.8,
-            "p99": 12.28
+            "p95": 20.1,
+            "p99": 14.48
           }
         }
       ]
@@ -6032,9 +6032,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "throughput": {
-            "p50": 73,
-            "p75": 42,
-            "p90": 22,
+            "p50": 70,
+            "p75": 41,
+            "p90": 21,
             "p95": 16,
             "p99": 10
           }
@@ -6052,10 +6052,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 49,
+            "p50": 50,
             "p75": 41,
             "p90": 32,
-            "p95": 24,
+            "p95": 23,
             "p99": 12
           }
         },
@@ -6072,11 +6072,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 82,
+            "p50": 83,
             "p75": 68,
             "p90": 53,
-            "p95": 44,
-            "p99": 22.67
+            "p95": 42,
+            "p99": 19
           }
         }
       ]
@@ -6100,11 +6100,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 64,
-            "p75": 49,
-            "p90": 34,
-            "p95": 21,
-            "p99": 9
+            "p50": 61,
+            "p75": 47,
+            "p90": 33,
+            "p95": 20,
+            "p99": 10
           }
         },
         {
@@ -6120,11 +6120,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 85,
-            "p75": 62,
-            "p90": 43,
-            "p95": 30,
-            "p99": 12
+            "p50": 83,
+            "p75": 60,
+            "p90": 42,
+            "p95": 31,
+            "p99": 13
           },
           "write": 0.2
         },
@@ -6142,10 +6142,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 38,
-            "p75": 28,
+            "p75": 29,
             "p90": 25,
             "p95": 21,
-            "p99": 11.86
+            "p99": 9
           }
         }
       ]
@@ -6169,11 +6169,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 107,
-            "p75": 87,
-            "p90": 69,
+            "p50": 108,
+            "p75": 88,
+            "p90": 70,
             "p95": 59,
-            "p99": 41
+            "p99": 41.07
           }
         },
         {
@@ -6189,11 +6189,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 166,
-            "p75": 124,
-            "p90": 84,
-            "p95": 61,
-            "p99": 27.91
+            "p50": 161,
+            "p75": 121,
+            "p90": 81,
+            "p95": 58,
+            "p99": 26
           }
         },
         {
@@ -6211,8 +6211,8 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 58,
             "p75": 53,
-            "p90": 44,
-            "p95": 36,
+            "p90": 45,
+            "p95": 37,
             "p99": 22
           }
         },
@@ -6229,11 +6229,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 158,
+            "p50": 161.5,
             "p75": 126,
-            "p90": 86,
-            "p95": 62.45,
-            "p99": 27.58
+            "p90": 90.9,
+            "p95": 67,
+            "p99": 31
           }
         },
         {
@@ -6252,7 +6252,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 51,
             "p75": 40,
             "p90": 27,
-            "p95": 21,
+            "p95": 22,
             "p99": 13
           }
         },
@@ -6270,7 +6270,7 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 58,
-            "p75": 41,
+            "p75": 40,
             "p90": 27,
             "p95": 18,
             "p99": 8
@@ -6289,11 +6289,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 61,
-            "p75": 38,
-            "p90": 22,
-            "p95": 16,
-            "p99": 5.33
+            "p50": 59,
+            "p75": 36,
+            "p90": 19.7,
+            "p95": 15,
+            "p99": 5
           }
         },
         {
@@ -6309,10 +6309,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 210.5,
-            "p75": 150,
-            "p90": 103,
-            "p95": 70,
+            "p50": 209,
+            "p75": 151,
+            "p90": 105,
+            "p95": 72,
             "p99": 48
           }
         },
@@ -6331,9 +6331,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 61,
             "p75": 54,
-            "p90": 47,
+            "p90": 48,
             "p95": 44,
-            "p99": 35.2
+            "p99": 35.16
           }
         },
         {
@@ -6352,8 +6352,8 @@ window.OPEN_MODEL_DATA = {
             "p50": 69,
             "p75": 63,
             "p90": 58,
-            "p95": 55,
-            "p99": 47.7
+            "p95": 54,
+            "p99": 45.28
           }
         },
         {
@@ -6369,11 +6369,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 81,
-            "p75": 68.5,
-            "p90": 54.5,
-            "p95": 39.5,
-            "p99": 18
+            "p50": 96,
+            "p75": 71.5,
+            "p90": 56,
+            "p95": 38,
+            "p99": 20.56
           }
         },
         {
@@ -6391,9 +6391,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 84,
             "p75": 76,
-            "p90": 71,
-            "p95": 67.7,
-            "p99": 50.9
+            "p90": 70,
+            "p95": 62.8,
+            "p99": 48.32
           }
         },
         {
@@ -6429,11 +6429,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 74,
-            "p75": 43,
-            "p90": 24,
-            "p95": 15.45,
-            "p99": 7.09
+            "p50": 71,
+            "p75": 40,
+            "p90": 21,
+            "p95": 14,
+            "p99": 6.2
           }
         },
         {
@@ -6489,11 +6489,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 92,
-            "p75": 70,
-            "p90": 46,
-            "p95": 19,
-            "p99": 6
+            "p50": 90,
+            "p75": 66,
+            "p90": 29,
+            "p95": 12,
+            "p99": 5
           }
         },
         {
@@ -6509,11 +6509,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 81,
+            "p50": 80,
             "p75": 45,
-            "p90": 29.4,
+            "p90": 28.6,
             "p95": 25,
-            "p99": 20.64
+            "p99": 7.66
           }
         },
         {
@@ -6529,11 +6529,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 110,
-            "p75": 71,
-            "p90": 44.9,
-            "p95": 36,
-            "p99": 23
+            "p50": 116,
+            "p75": 81,
+            "p90": 47,
+            "p95": 37,
+            "p99": 25.88
           }
         },
         {
@@ -6550,10 +6550,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 146,
-            "p75": 120,
+            "p75": 121,
             "p90": 97,
             "p95": 84,
-            "p99": 57.65
+            "p99": 58
           }
         },
         {
@@ -6569,11 +6569,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 83,
-            "p75": 68,
-            "p90": 55,
-            "p95": 46,
-            "p99": 32.64
+            "p50": 77,
+            "p75": 60,
+            "p90": 45,
+            "p95": 38,
+            "p99": 27
           }
         },
         {
@@ -6589,11 +6589,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 95,
-            "p75": 68,
-            "p90": 53.9,
-            "p95": 42.95,
-            "p99": 23.78
+            "p50": 96,
+            "p75": 67,
+            "p90": 51,
+            "p95": 35,
+            "p99": 22.57
           }
         },
         {
@@ -6609,11 +6609,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 123,
-            "p75": 82,
-            "p90": 57.2,
-            "p95": 49.1,
-            "p99": 30.04
+            "p50": 117,
+            "p75": 80.75,
+            "p90": 57.5,
+            "p95": 49,
+            "p99": 32.3
           }
         },
         {
@@ -6629,11 +6629,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 156,
-            "p75": 130,
-            "p90": 100.1,
-            "p95": 84.05,
-            "p99": 56
+            "p50": 155,
+            "p75": 128,
+            "p90": 95,
+            "p95": 81.4,
+            "p99": 50.96
           }
         },
         {
@@ -6649,11 +6649,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 39.5,
+            "p50": 39,
             "p75": 27,
             "p90": 21,
             "p95": 18,
-            "p99": 10
+            "p99": 9.64
           }
         },
         {
@@ -6670,7 +6670,7 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 143,
-            "p75": 73,
+            "p75": 74,
             "p90": 28,
             "p95": 12,
             "p99": 2
@@ -6689,11 +6689,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 252,
-            "p75": 178,
-            "p90": 114,
-            "p95": 98,
-            "p99": 52.64
+            "p50": 271,
+            "p75": 179,
+            "p90": 117.6,
+            "p95": 99.3,
+            "p99": 57.12
           }
         },
         {
@@ -6709,11 +6709,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 381.5,
-            "p75": 260,
-            "p90": 159.3,
-            "p95": 113,
-            "p99": 76
+            "p50": 423,
+            "p75": 286.25,
+            "p90": 190.3,
+            "p95": 127.65,
+            "p99": 76.93
           }
         },
         {
@@ -6757,11 +6757,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "throughput": {
-            "p50": 65,
-            "p75": 45,
-            "p90": 26,
+            "p50": 51,
+            "p75": 31,
+            "p90": 24,
             "p95": 17,
-            "p99": 6.62
+            "p99": 5.28
           }
         },
         {
@@ -6778,10 +6778,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 39,
-            "p75": 32,
-            "p90": 26,
-            "p95": 22,
-            "p99": 9
+            "p75": 33,
+            "p90": 27,
+            "p95": 23,
+            "p99": 10.23
           }
         },
         {
@@ -6797,11 +6797,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 78,
+            "p50": 79,
             "p75": 51,
-            "p90": 32,
-            "p95": 23,
-            "p99": 13.14
+            "p90": 33,
+            "p95": 24,
+            "p99": 14
           }
         },
         {
@@ -6818,7 +6818,7 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 63,
-            "p75": 52,
+            "p75": 53,
             "p90": 46,
             "p95": 42,
             "p99": 36
@@ -6837,11 +6837,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 139,
-            "p75": 86,
-            "p90": 59.3,
+            "p50": 133,
+            "p75": 81,
+            "p90": 58,
             "p95": 45,
-            "p99": 20
+            "p99": 26
           }
         },
         {
@@ -6859,9 +6859,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 180,
             "p75": 156,
-            "p90": 137.2,
-            "p95": 131.2,
-            "p99": 92.1
+            "p90": 138.5,
+            "p95": 133,
+            "p99": 96.25
           }
         },
         {
@@ -6877,11 +6877,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 430,
-            "p75": 278,
-            "p90": 176,
-            "p95": 131,
-            "p99": 75.91
+            "p50": 428,
+            "p75": 276,
+            "p90": 177,
+            "p95": 136,
+            "p99": 76.91
           }
         },
         {
@@ -6898,10 +6898,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 131,
-            "p75": 93,
-            "p90": 60,
-            "p95": 54,
-            "p99": 34
+            "p75": 95,
+            "p90": 65.6,
+            "p95": 56,
+            "p99": 35.92
           }
         },
         {
@@ -6937,11 +6937,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 116,
-            "p75": 89,
-            "p90": 57,
-            "p95": 41,
-            "p99": 11
+            "p50": 120,
+            "p75": 92,
+            "p90": 62,
+            "p95": 42,
+            "p99": 12.26
           }
         },
         {
@@ -6957,11 +6957,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 48,
-            "p75": 42,
-            "p90": 36,
+            "p50": 50,
+            "p75": 43,
+            "p90": 37,
             "p95": 33,
-            "p99": 25
+            "p99": 24.05
           }
         },
         {
@@ -6977,10 +6977,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 92,
-            "p75": 74.75,
-            "p90": 55.1,
-            "p95": 48.55,
+            "p50": 89,
+            "p75": 72,
+            "p90": 54.4,
+            "p95": 48.2,
             "p99": 35
           }
         },
@@ -6997,11 +6997,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 239,
-            "p75": 211,
-            "p90": 164.9,
-            "p95": 133.6,
-            "p99": 99
+            "p50": 236,
+            "p75": 208.25,
+            "p90": 170.3,
+            "p95": 134.25,
+            "p99": 96.97
           }
         },
         {
@@ -7017,11 +7017,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 41,
-            "p75": 35,
-            "p90": 31,
-            "p95": 28,
-            "p99": 20.6
+            "p50": 39,
+            "p75": 33,
+            "p90": 29,
+            "p95": 26,
+            "p99": 18
           }
         },
         {
@@ -7037,10 +7037,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 109,
-            "p75": 77,
-            "p90": 56.9,
-            "p95": 45.9,
+            "p50": 98,
+            "p75": 73,
+            "p90": 55.6,
+            "p95": 43,
             "p99": 30
           }
         },
@@ -7057,11 +7057,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 104,
-            "p75": 79,
+            "p50": 110,
+            "p75": 82,
             "p90": 65,
-            "p95": 52,
-            "p99": 40
+            "p95": 50,
+            "p99": 39
           }
         },
         {
@@ -7078,10 +7078,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 72,
-            "p75": 47,
+            "p75": 46,
             "p90": 31,
             "p95": 26,
-            "p99": 17
+            "p99": 18
           }
         },
         {
@@ -7117,11 +7117,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 71,
-            "p75": 55.75,
-            "p90": 41.3,
-            "p95": 29,
-            "p99": 14.63
+            "p50": 69,
+            "p75": 51,
+            "p90": 40,
+            "p95": 28,
+            "p99": 15
           },
           "write": 0.53125
         },
@@ -7138,11 +7138,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 246,
+            "p50": 242,
             "p75": 168,
-            "p90": 114,
-            "p95": 80,
-            "p99": 36
+            "p90": 116,
+            "p95": 83,
+            "p99": 34
           }
         },
         {
@@ -7158,11 +7158,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 128,
-            "p75": 92,
-            "p90": 69.1,
-            "p95": 61.05,
-            "p99": 34.63
+            "p50": 141,
+            "p75": 102.25,
+            "p90": 78.9,
+            "p95": 67.7,
+            "p99": 47.4
           }
         },
         {
@@ -7178,11 +7178,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 17,
-            "p75": 12,
-            "p90": 6,
-            "p95": 4,
-            "p99": 3
+            "p50": 18,
+            "p75": 14,
+            "p90": 9,
+            "p95": 7,
+            "p99": 3.6
           }
         },
         {
@@ -7198,11 +7198,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 186,
-            "p75": 137,
-            "p90": 91.6,
-            "p95": 74.3,
-            "p99": 53.72
+            "p50": 204,
+            "p75": 140.75,
+            "p90": 93.3,
+            "p95": 74.15,
+            "p99": 52.46
           }
         },
         {
@@ -7218,11 +7218,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp16",
           "privacy": "private",
           "throughput": {
-            "p50": 636,
-            "p75": 399,
-            "p90": 259.6,
-            "p95": 214,
-            "p99": 144.32
+            "p50": 648,
+            "p75": 429,
+            "p90": 275.1,
+            "p95": 222,
+            "p99": 146
           }
         }
       ]
@@ -7246,11 +7246,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 64,
-            "p75": 25,
-            "p90": 14,
-            "p95": 10,
-            "p99": 6
+            "p50": 29,
+            "p75": 17,
+            "p90": 12,
+            "p95": 9,
+            "p99": 3.73
           }
         },
         {
@@ -7266,11 +7266,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 88,
-            "p75": 65,
-            "p90": 28,
-            "p95": 19,
-            "p99": 13
+            "p50": 74,
+            "p75": 35,
+            "p90": 18,
+            "p95": 15,
+            "p99": 9
           }
         },
         {
@@ -7286,11 +7286,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 86,
-            "p75": 52.25,
-            "p90": 22,
-            "p95": 17,
-            "p99": 12
+            "p50": 59,
+            "p75": 26,
+            "p90": 17,
+            "p95": 14,
+            "p99": 8
           }
         },
         {
@@ -7306,11 +7306,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 64,
-            "p75": 24,
-            "p90": 15.8,
-            "p95": 13.4,
-            "p99": 11
+            "p50": 27,
+            "p75": 18,
+            "p90": 14,
+            "p95": 12,
+            "p99": 8
           }
         },
         {
@@ -7326,11 +7326,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 65,
-            "p75": 45,
-            "p90": 17,
-            "p95": 14,
-            "p99": 10.96
+            "p50": 39,
+            "p75": 20,
+            "p90": 15,
+            "p95": 13,
+            "p99": 9
           }
         },
         {
@@ -7346,11 +7346,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 26,
-            "p75": 6,
-            "p90": 5,
+            "p50": 8,
+            "p75": 5,
+            "p90": 4,
             "p95": 4,
-            "p99": 3.2
+            "p99": 3
           }
         },
         {
@@ -7366,11 +7366,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 92,
-            "p75": 71,
-            "p90": 50,
-            "p95": 33,
-            "p99": 15
+            "p50": 86,
+            "p75": 62,
+            "p90": 32,
+            "p95": 20,
+            "p99": 11
           }
         },
         {
@@ -7399,11 +7399,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 90,
-            "p75": 38,
-            "p90": 23,
-            "p95": 19,
-            "p99": 11
+            "p50": 57.5,
+            "p75": 30,
+            "p90": 22,
+            "p95": 18,
+            "p99": 12
           }
         },
         {
@@ -7419,11 +7419,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 114,
-            "p75": 49.75,
-            "p90": 27,
-            "p95": 22,
-            "p99": 14
+            "p50": 70,
+            "p75": 32,
+            "p90": 24,
+            "p95": 20,
+            "p99": 13.78
           }
         },
         {
@@ -7439,11 +7439,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 71,
-            "p75": 25.25,
-            "p90": 10,
-            "p95": 7,
-            "p99": 6
+            "p50": 34,
+            "p75": 11,
+            "p90": 7,
+            "p95": 6,
+            "p99": 5
           }
         },
         {
@@ -7459,11 +7459,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "logs",
           "throughput": {
-            "p50": 30,
-            "p75": 28,
-            "p90": 26.5,
-            "p95": 25,
-            "p99": 19.75
+            "p50": 29,
+            "p75": 26.75,
+            "p90": 25,
+            "p95": 23.1,
+            "p99": 19.04
           }
         },
         {
@@ -7479,10 +7479,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 15,
-            "p75": 9,
-            "p90": 7,
-            "p95": 6,
+            "p50": 19,
+            "p75": 14,
+            "p90": 10,
+            "p95": 8,
             "p99": 6
           }
         },
@@ -7499,8 +7499,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 60,
-            "p75": 7,
+            "p50": 10,
+            "p75": 6,
             "p90": 5,
             "p95": 4,
             "p99": 4
@@ -7520,10 +7520,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 82,
-            "p75": 61,
-            "p90": 44,
-            "p95": 37,
-            "p99": 24
+            "p75": 59,
+            "p90": 40,
+            "p95": 30,
+            "p99": 17
           }
         },
         {
@@ -7539,11 +7539,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 222,
-            "p75": 148,
-            "p90": 93.4,
-            "p95": 77,
-            "p99": 47.44
+            "p50": 232,
+            "p75": 163,
+            "p90": 100,
+            "p95": 78.05,
+            "p99": 40.81
           }
         },
         {
@@ -7559,11 +7559,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 76,
-            "p75": 56,
-            "p90": 37,
-            "p95": 28.35,
-            "p99": 17
+            "p50": 70,
+            "p75": 46,
+            "p90": 26,
+            "p95": 20,
+            "p99": 12.02
           },
           "write": 3.75
         },
@@ -7580,10 +7580,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 51,
-            "p75": 40,
-            "p90": 29,
-            "p95": 10,
+            "p50": 45,
+            "p75": 33,
+            "p90": 10,
+            "p95": 7,
             "p99": 6
           }
         },
@@ -7600,9 +7600,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 43,
-            "p75": 33,
-            "p90": 26,
+            "p50": 43.5,
+            "p75": 34,
+            "p90": 27.5,
             "p95": 24,
             "p99": 19
           }
@@ -7620,11 +7620,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 50,
-            "p75": 40,
-            "p90": 32,
-            "p95": 28,
-            "p99": 17
+            "p50": 46,
+            "p75": 33,
+            "p90": 24,
+            "p95": 19,
+            "p99": 11
           }
         },
         {
@@ -7640,8 +7640,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 39,
-            "p75": 31,
+            "p50": 38,
+            "p75": 30,
             "p90": 22,
             "p95": 16,
             "p99": 7
@@ -7660,11 +7660,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 153,
-            "p75": 122,
-            "p90": 97,
-            "p95": 73.6,
-            "p99": 55
+            "p50": 151,
+            "p75": 121,
+            "p90": 95.6,
+            "p95": 78.15,
+            "p99": 59.06
           }
         },
         {
@@ -7680,11 +7680,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 25,
+            "p50": 26,
             "p75": 20,
             "p90": 16,
             "p95": 14,
-            "p99": 9
+            "p99": 10
           }
         },
         {
@@ -7700,11 +7700,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 132,
-            "p75": 71,
-            "p90": 45,
-            "p95": 38.35,
-            "p99": 26.07
+            "p50": 105,
+            "p75": 61,
+            "p90": 40,
+            "p95": 30.6,
+            "p99": 20.32
           },
           "write": 4.125
         },
@@ -7721,11 +7721,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 45,
-            "p75": 40,
-            "p90": 33,
-            "p95": 29.3,
-            "p99": 25
+            "p50": 44,
+            "p75": 36,
+            "p90": 29,
+            "p95": 25,
+            "p99": 20
           }
         },
         {
@@ -7741,11 +7741,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 59.5,
-            "p75": 48.25,
-            "p90": 37.5,
+            "p50": 88,
+            "p75": 60,
+            "p90": 42,
             "p95": 34,
-            "p99": 26.65
+            "p99": 24
           }
         },
         {
@@ -7761,10 +7761,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 35,
+            "p50": 36,
             "p75": 29,
             "p90": 24,
-            "p95": 21,
+            "p95": 20,
             "p99": 15
           }
         },
@@ -7781,11 +7781,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 65,
-            "p75": 26,
-            "p90": 16,
-            "p95": 14,
-            "p99": 10
+            "p50": 41,
+            "p75": 24,
+            "p90": 16.2,
+            "p95": 13,
+            "p99": 9
           }
         }
       ]
@@ -7809,11 +7809,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "train",
           "throughput": {
-            "p50": 125,
-            "p75": 81,
-            "p90": 49,
-            "p95": 32,
-            "p99": 11
+            "p50": 126,
+            "p75": 83,
+            "p90": 48,
+            "p95": 33,
+            "p99": 11.91
           }
         }
       ]
@@ -7837,11 +7837,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 164,
-            "p75": 145,
-            "p90": 112.1,
-            "p95": 99.1,
-            "p99": 83.38
+            "p50": 166,
+            "p75": 149.5,
+            "p90": 125.4,
+            "p95": 101.3,
+            "p99": 83.56
           }
         },
         {
@@ -7858,10 +7858,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 67,
-            "p75": 55.75,
-            "p90": 41,
-            "p95": 31,
-            "p99": 19.91
+            "p75": 55,
+            "p90": 40,
+            "p95": 31.55,
+            "p99": 20
           }
         },
         {
@@ -7879,9 +7879,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 90,
             "p75": 69,
-            "p90": 55,
-            "p95": 47,
-            "p99": 35
+            "p90": 54,
+            "p95": 46,
+            "p99": 31
           }
         },
         {
@@ -7897,11 +7897,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 129,
-            "p75": 95,
-            "p90": 74,
-            "p95": 65,
-            "p99": 51
+            "p50": 131,
+            "p75": 96,
+            "p90": 75,
+            "p95": 66,
+            "p99": 52
           }
         },
         {
@@ -7917,11 +7917,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 64,
-            "p75": 44,
-            "p90": 33,
-            "p95": 29,
-            "p99": 23
+            "p50": 69,
+            "p75": 49,
+            "p90": 35,
+            "p95": 30,
+            "p99": 24
           }
         },
         {
@@ -7941,7 +7941,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 67,
             "p90": 55,
             "p95": 49,
-            "p99": 35
+            "p99": 37
           }
         },
         {
@@ -7957,11 +7957,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 125,
-            "p75": 86,
-            "p90": 65,
-            "p95": 56,
-            "p99": 38
+            "p50": 126,
+            "p75": 88,
+            "p90": 68,
+            "p95": 58,
+            "p99": 43
           }
         },
         {
@@ -7978,8 +7978,8 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 81,
-            "p75": 37,
-            "p90": 17,
+            "p75": 35,
+            "p90": 16,
             "p95": 10,
             "p99": 5
           }
@@ -7997,11 +7997,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 118,
-            "p75": 90,
-            "p90": 67,
-            "p95": 45,
-            "p99": 25
+            "p50": 119,
+            "p75": 92,
+            "p90": 70,
+            "p95": 51,
+            "p99": 26
           }
         },
         {
@@ -8017,11 +8017,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 44,
-            "p75": 39,
-            "p90": 35,
+            "p50": 46,
+            "p75": 40,
+            "p90": 36,
             "p95": 33,
-            "p99": 24
+            "p99": 25
           }
         },
         {
@@ -8038,10 +8038,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 74,
-            "p75": 57,
-            "p90": 43,
-            "p95": 36,
-            "p99": 24.77
+            "p75": 56,
+            "p90": 44,
+            "p95": 37,
+            "p99": 24.65
           }
         },
         {
@@ -8058,10 +8058,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 71,
-            "p75": 56,
+            "p75": 57,
             "p90": 43,
-            "p95": 34,
-            "p99": 19.77
+            "p95": 33,
+            "p99": 18.23
           }
         },
         {
@@ -8077,11 +8077,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 83,
-            "p75": 55,
+            "p50": 88,
+            "p75": 57,
             "p90": 40,
-            "p95": 35.2,
-            "p99": 19.84
+            "p95": 35.25,
+            "p99": 23
           }
         },
         {
@@ -8097,9 +8097,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "safety",
           "throughput": {
-            "p50": 39,
-            "p75": 31,
-            "p90": 25,
+            "p50": 40,
+            "p75": 32,
+            "p90": 26,
             "p95": 23,
             "p99": 17
           }
@@ -8117,8 +8117,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 93,
-            "p75": 66,
+            "p50": 91,
+            "p75": 65,
             "p90": 48,
             "p95": 40,
             "p99": 22
@@ -8145,11 +8145,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 99,
-            "p75": 80,
-            "p90": 59,
-            "p95": 45,
-            "p99": 23
+            "p50": 100,
+            "p75": 81,
+            "p90": 61,
+            "p95": 46,
+            "p99": 25
           }
         },
         {
@@ -8165,11 +8165,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 99,
-            "p75": 77,
-            "p90": 62,
-            "p95": 52,
-            "p99": 25
+            "p50": 100,
+            "p75": 78,
+            "p90": 63,
+            "p95": 53,
+            "p99": 26
           }
         },
         {
@@ -8189,7 +8189,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 86,
             "p90": 75,
             "p95": 69,
-            "p99": 47.18
+            "p99": 45
           }
         },
         {
@@ -8206,7 +8206,7 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 48,
-            "p75": 38,
+            "p75": 39,
             "p90": 28,
             "p95": 26,
             "p99": 22
@@ -8225,7 +8225,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 39,
+            "p50": 40,
             "p75": 27,
             "p90": 23,
             "p95": 21,
@@ -8245,11 +8245,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "throughput": {
-            "p50": 54,
-            "p75": 43,
-            "p90": 34,
-            "p95": 30,
-            "p99": 23
+            "p50": 55,
+            "p75": 44,
+            "p90": 35,
+            "p95": 31,
+            "p99": 24
           },
           "schedule": [
             {
@@ -8359,10 +8359,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 36,
-            "p75": 31,
+            "p75": 30,
             "p90": 25.5,
             "p95": 23,
-            "p99": 19
+            "p99": 18.85
           }
         },
         {
@@ -8380,9 +8380,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 71,
             "p75": 47,
-            "p90": 29,
-            "p95": 22,
-            "p99": 10
+            "p90": 30,
+            "p95": 23,
+            "p99": 10.91
           }
         },
         {
@@ -8398,11 +8398,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 49,
-            "p75": 43.5,
-            "p90": 37,
-            "p95": 28.6,
-            "p99": 20.66
+            "p50": 51,
+            "p75": 45,
+            "p90": 38,
+            "p95": 30.55,
+            "p99": 20.71
           },
           "schedule": [
             {
@@ -8440,9 +8440,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 68,
             "p75": 64,
-            "p90": 53.2,
+            "p90": 54.1,
             "p95": 47,
-            "p99": 42.28
+            "p99": 42.54
           }
         },
         {
@@ -8458,11 +8458,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 73,
+            "p50": 72,
             "p75": 57,
-            "p90": 45,
-            "p95": 39,
-            "p99": 25.72
+            "p90": 44,
+            "p95": 37.2,
+            "p99": 26
           }
         },
         {
@@ -8479,7 +8479,7 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 62,
-            "p75": 40,
+            "p75": 39,
             "p90": 27,
             "p95": 21,
             "p99": 10
@@ -8499,10 +8499,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 74,
-            "p75": 56,
-            "p90": 47,
-            "p95": 41.4,
-            "p99": 34.68
+            "p75": 57,
+            "p90": 48,
+            "p95": 42,
+            "p99": 34.7
           }
         },
         {
@@ -8558,11 +8558,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 50.5,
-            "p75": 34.25,
-            "p90": 18,
-            "p95": 13.25,
-            "p99": 4.05
+            "p50": 59,
+            "p75": 42.5,
+            "p90": 29.6,
+            "p95": 14,
+            "p99": 3.96
           }
         },
         {
@@ -8578,10 +8578,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 58,
+            "p50": 59,
             "p75": 48,
-            "p90": 31.6,
-            "p95": 11,
+            "p90": 35,
+            "p95": 18.9,
             "p99": 4
           }
         },
@@ -8599,10 +8599,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 79,
-            "p75": 65,
-            "p90": 49,
-            "p95": 39,
-            "p99": 20
+            "p75": 64,
+            "p90": 48,
+            "p95": 38,
+            "p99": 18.15
           }
         },
         {
@@ -8618,11 +8618,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 81,
+            "p50": 82,
             "p75": 68,
             "p90": 60,
-            "p95": 55.65,
-            "p99": 43.93
+            "p95": 56,
+            "p99": 44
           }
         },
         {
@@ -8640,7 +8640,7 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 49,
             "p75": 41,
-            "p90": 25,
+            "p90": 26,
             "p95": 23,
             "p99": 18
           }
@@ -8658,7 +8658,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 63.5,
+            "p50": 64,
             "p75": 44,
             "p90": 27,
             "p95": 17,
@@ -8678,10 +8678,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 57,
-            "p75": 42,
-            "p90": 8.2,
-            "p95": 3,
+            "p50": 51,
+            "p75": 36,
+            "p90": 5,
+            "p95": 2,
             "p99": 1
           }
         },
@@ -8698,10 +8698,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 93,
-            "p75": 78.5,
-            "p90": 58.6,
-            "p95": 36.2,
+            "p50": 91,
+            "p75": 74,
+            "p90": 53,
+            "p95": 40.5,
             "p99": 29
           }
         }
@@ -8726,7 +8726,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 22,
+            "p50": 21,
             "p75": 15,
             "p90": 12,
             "p95": 10,
@@ -8746,11 +8746,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 32,
-            "p75": 25.75,
-            "p90": 19,
-            "p95": 15,
-            "p99": 10
+            "p50": 33,
+            "p75": 26,
+            "p90": 20,
+            "p95": 16,
+            "p99": 11
           }
         },
         {
@@ -8766,11 +8766,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 143,
-            "p75": 104,
-            "p90": 70.9,
-            "p95": 50,
-            "p99": 21.79
+            "p50": 147,
+            "p75": 106,
+            "p90": 71.5,
+            "p95": 52,
+            "p99": 21.45
           }
         }
       ]
@@ -8834,11 +8834,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 139,
-            "p75": 102,
-            "p90": 72,
-            "p95": 52,
-            "p99": 20
+            "p50": 137,
+            "p75": 101,
+            "p90": 69,
+            "p95": 50,
+            "p99": 19.91
           }
         },
         {
@@ -8856,9 +8856,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 39,
             "p75": 34,
-            "p90": 30,
+            "p90": 29,
             "p95": 27,
-            "p99": 23
+            "p99": 22
           }
         },
         {
@@ -8874,11 +8874,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 57.5,
-            "p75": 49,
-            "p90": 28.3,
-            "p95": 24.05,
-            "p99": 16.61
+            "p50": 57,
+            "p75": 46,
+            "p90": 27.6,
+            "p95": 23.4,
+            "p99": 16.56
           }
         },
         {
@@ -8894,11 +8894,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 60,
+            "p50": 59,
             "p75": 45,
             "p90": 37,
             "p95": 33,
-            "p99": 25.34
+            "p99": 26
           }
         },
         {
@@ -8914,11 +8914,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 63,
-            "p75": 48,
-            "p90": 37,
-            "p95": 30,
-            "p99": 13.22
+            "p50": 62,
+            "p75": 47,
+            "p90": 35,
+            "p95": 27,
+            "p99": 10.04
           }
         },
         {
@@ -8934,11 +8934,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 37,
-            "p75": 30,
-            "p90": 23,
-            "p95": 19.5,
-            "p99": 13.3
+            "p50": 38,
+            "p75": 32,
+            "p90": 24,
+            "p95": 20,
+            "p99": 13.61
           }
         },
         {
@@ -8955,7 +8955,7 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 38,
-            "p75": 28,
+            "p75": 28.25,
             "p90": 23,
             "p95": 20,
             "p99": 15
@@ -8974,11 +8974,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 50,
-            "p75": 36,
-            "p90": 29.6,
-            "p95": 23.2,
-            "p99": 16.16
+            "p50": 49.5,
+            "p75": 38,
+            "p90": 28.2,
+            "p95": 22.15,
+            "p99": 15.21
           }
         },
         {
@@ -8994,11 +8994,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 90,
-            "p75": 70,
-            "p90": 56.9,
-            "p95": 49,
-            "p99": 24.13
+            "p50": 93,
+            "p75": 72,
+            "p90": 58,
+            "p95": 52,
+            "p99": 31.27
           }
         },
         {
@@ -9014,11 +9014,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 65,
-            "p75": 51,
-            "p90": 38,
-            "p95": 31.6,
-            "p99": 16.72
+            "p50": 63,
+            "p75": 49,
+            "p90": 37,
+            "p95": 30.75,
+            "p99": 16
           }
         }
       ]
@@ -9046,7 +9046,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 43,
             "p90": 36,
             "p95": 32,
-            "p99": 21
+            "p99": 20
           }
         },
         {
@@ -9062,11 +9062,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 247,
+            "p50": 248,
             "p75": 98,
-            "p90": 60.6,
+            "p90": 61,
             "p95": 49,
-            "p99": 27.92
+            "p99": 28
           }
         },
         {
@@ -9095,11 +9095,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 84.5,
-            "p75": 58.25,
-            "p90": 41.5,
-            "p95": 36,
-            "p99": 21.85
+            "p50": 83,
+            "p75": 59,
+            "p90": 41.3,
+            "p95": 35,
+            "p99": 21.63
           }
         },
         {
@@ -9115,11 +9115,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 144,
-            "p75": 116,
-            "p90": 68,
-            "p95": 58,
-            "p99": 45
+            "p50": 147,
+            "p75": 117,
+            "p90": 70.8,
+            "p95": 59,
+            "p99": 46
           }
         },
         {
@@ -9137,7 +9137,7 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 68,
             "p75": 59,
-            "p90": 50,
+            "p90": 51,
             "p95": 46,
             "p99": 32
           }
@@ -9155,11 +9155,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 137,
-            "p75": 121,
-            "p90": 93,
-            "p95": 76,
-            "p99": 54
+            "p50": 139,
+            "p75": 126,
+            "p90": 100,
+            "p95": 83.55,
+            "p99": 59
           }
         },
         {
@@ -9175,11 +9175,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 98,
-            "p75": 67.25,
+            "p50": 100,
+            "p75": 70,
             "p90": 53,
             "p95": 44,
-            "p99": 26.33
+            "p99": 34.56
           }
         },
         {
@@ -9195,11 +9195,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 194,
-            "p75": 117.75,
-            "p90": 77,
-            "p95": 61,
-            "p99": 38
+            "p50": 191,
+            "p75": 113,
+            "p90": 73,
+            "p95": 57,
+            "p99": 32
           }
         },
         {
@@ -9215,11 +9215,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 118,
-            "p75": 90,
-            "p90": 69,
-            "p95": 60,
-            "p99": 46.92
+            "p50": 124,
+            "p75": 99,
+            "p90": 72,
+            "p95": 63,
+            "p99": 45.08
           }
         },
         {
@@ -9235,11 +9235,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 392,
-            "p75": 325.5,
-            "p90": 264.5,
-            "p95": 230.5,
-            "p99": 95.95
+            "p50": 407.5,
+            "p75": 326,
+            "p90": 229.6,
+            "p95": 89.65,
+            "p99": 41
           }
         },
         {
@@ -9255,11 +9255,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 35,
-            "p75": 29,
-            "p90": 26,
-            "p95": 24.9,
-            "p99": 9.48
+            "p50": 34,
+            "p75": 28,
+            "p90": 24,
+            "p95": 21.2,
+            "p99": 9.12
           }
         }
       ]
@@ -9283,10 +9283,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 114,
-            "p75": 68,
-            "p90": 33,
-            "p95": 18,
+            "p50": 110,
+            "p75": 66,
+            "p90": 30,
+            "p95": 17,
             "p99": 8
           }
         },
@@ -9303,11 +9303,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 61,
-            "p75": 44,
-            "p90": 32,
-            "p95": 24,
-            "p99": 12
+            "p50": 62,
+            "p75": 46,
+            "p90": 33,
+            "p95": 26,
+            "p99": 15
           }
         },
         {
@@ -9324,9 +9324,9 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 37,
-            "p75": 29,
+            "p75": 28,
             "p90": 21,
-            "p95": 16,
+            "p95": 16.1,
             "p99": 11
           }
         },
@@ -9345,8 +9345,8 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 22,
             "p75": 19,
-            "p90": 14,
-            "p95": 10,
+            "p90": 15,
+            "p95": 10.2,
             "p99": 6
           }
         },
@@ -9366,8 +9366,8 @@ window.OPEN_MODEL_DATA = {
             "p50": 88,
             "p75": 65,
             "p90": 49,
-            "p95": 40,
-            "p99": 23
+            "p95": 41,
+            "p99": 22
           }
         },
         {
@@ -9383,10 +9383,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 47,
-            "p75": 37,
-            "p90": 30,
-            "p95": 26,
+            "p50": 45,
+            "p75": 36,
+            "p90": 29,
+            "p95": 25,
             "p99": 17
           }
         },
@@ -9403,11 +9403,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 47,
-            "p75": 35,
-            "p90": 22,
+            "p50": 46,
+            "p75": 32,
+            "p90": 21,
             "p95": 15,
-            "p99": 7.62
+            "p99": 8
           }
         },
         {
@@ -9423,9 +9423,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 92,
-            "p75": 67,
-            "p90": 49,
+            "p50": 90,
+            "p75": 66,
+            "p90": 48,
             "p95": 38,
             "p99": 21
           }
@@ -9445,9 +9445,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 44,
             "p75": 32,
-            "p90": 23,
+            "p90": 24,
             "p95": 19,
-            "p99": 13
+            "p99": 12
           }
         },
         {
@@ -9463,11 +9463,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 39,
-            "p75": 31,
-            "p90": 26,
-            "p95": 23,
-            "p99": 10
+            "p50": 36,
+            "p75": 29,
+            "p90": 25,
+            "p95": 22,
+            "p99": 9.81
           }
         },
         {
@@ -9483,11 +9483,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 37,
+            "p50": 38,
             "p75": 28,
-            "p90": 18,
-            "p95": 14.1,
-            "p99": 6.02
+            "p90": 19,
+            "p95": 15,
+            "p99": 6.95
           }
         },
         {
@@ -9503,9 +9503,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 28,
-            "p75": 22,
-            "p90": 18,
+            "p50": 27,
+            "p75": 21,
+            "p90": 17,
             "p95": 15,
             "p99": 10
           }
@@ -9523,11 +9523,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 32,
-            "p75": 26,
+            "p50": 30,
+            "p75": 24,
             "p90": 19,
-            "p95": 15,
-            "p99": 9.85
+            "p95": 16,
+            "p99": 12
           }
         },
         {
@@ -9543,10 +9543,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 112,
-            "p75": 82,
-            "p90": 53.5,
-            "p95": 43,
+            "p50": 110,
+            "p75": 78,
+            "p90": 52,
+            "p95": 42,
             "p99": 27
           }
         },
@@ -9559,15 +9559,15 @@ window.OPEN_MODEL_DATA = {
             null,
             1.15
           ],
-          "status": -5,
+          "status": -2,
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 141,
-            "p75": 78,
-            "p90": 38.6,
-            "p95": 32.3,
-            "p99": 22.78
+            "p50": 144.5,
+            "p75": 75,
+            "p90": 39,
+            "p95": 32,
+            "p99": 22
           }
         },
         {
@@ -9583,11 +9583,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 218,
+            "p50": 216,
             "p75": 181,
-            "p90": 148,
+            "p90": 146,
             "p95": 124,
-            "p99": 88
+            "p99": 87
           }
         },
         {
@@ -9605,9 +9605,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 46,
             "p75": 40,
-            "p90": 35.8,
-            "p95": 31.8,
-            "p99": 22
+            "p90": 36,
+            "p95": 32,
+            "p99": 26.95
           }
         }
       ]
@@ -9799,11 +9799,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "logs",
           "throughput": {
-            "p50": 44.5,
+            "p50": 45,
             "p75": 37,
-            "p90": 28,
-            "p95": 21,
-            "p99": 14
+            "p90": 29,
+            "p95": 24.5,
+            "p99": 15
           }
         },
         {
@@ -9819,11 +9819,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 176,
-            "p75": 121,
-            "p90": 79,
-            "p95": 56,
-            "p99": 28.74
+            "p50": 190.5,
+            "p75": 129,
+            "p90": 89,
+            "p95": 67,
+            "p99": 35.41
           }
         },
         {
@@ -9839,11 +9839,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 138,
-            "p75": 96,
-            "p90": 69,
+            "p50": 146,
+            "p75": 101,
+            "p90": 72,
             "p95": 57,
-            "p99": 34
+            "p99": 16
           }
         },
         {
@@ -9859,11 +9859,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 150,
-            "p75": 107,
-            "p90": 77,
-            "p95": 63,
-            "p99": 41.73
+            "p50": 136,
+            "p75": 100.25,
+            "p90": 72,
+            "p95": 59.25,
+            "p99": 40
           }
         },
         {
@@ -9879,10 +9879,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 114,
-            "p75": 58,
+            "p50": 105,
+            "p75": 56,
             "p90": 41,
-            "p95": 34,
+            "p95": 33,
             "p99": 20
           }
         },
@@ -9899,9 +9899,9 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 157.5,
-            "p75": 76,
-            "p90": 45,
+            "p50": 201,
+            "p75": 90,
+            "p90": 44.6,
             "p95": 38,
             "p99": 25
           }
@@ -9927,8 +9927,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 17,
-            "p75": 7,
+            "p50": 18,
+            "p75": 6.25,
             "p90": 3,
             "p95": 2,
             "p99": 1
@@ -9947,11 +9947,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 174,
-            "p75": 120,
-            "p90": 80,
-            "p95": 61,
-            "p99": 38
+            "p50": 176,
+            "p75": 122,
+            "p90": 82,
+            "p95": 63,
+            "p99": 37.96
           }
         },
         {
@@ -9969,9 +9969,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 31,
             "p75": 22,
-            "p90": 15,
-            "p95": 11,
-            "p99": 5
+            "p90": 14,
+            "p95": 10,
+            "p99": 4
           }
         },
         {
@@ -9989,9 +9989,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 30,
             "p75": 17,
-            "p90": 8,
-            "p95": 5,
-            "p99": 1.89
+            "p90": 7,
+            "p95": 4,
+            "p99": 1
           }
         },
         {
@@ -10007,11 +10007,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 60,
-            "p75": 35,
-            "p90": 24,
-            "p95": 16,
-            "p99": 7.61
+            "p50": 56,
+            "p75": 32,
+            "p90": 21,
+            "p95": 14,
+            "p99": 7
           }
         },
         {
@@ -10023,15 +10023,15 @@ window.OPEN_MODEL_DATA = {
             0.09,
             1.8
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 54,
-            "p75": 28,
-            "p90": 17,
-            "p95": 12,
-            "p99": 6
+            "p50": 42,
+            "p75": 25,
+            "p90": 14,
+            "p95": 9.4,
+            "p99": 5.48
           }
         }
       ]
@@ -10184,8 +10184,8 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 80,
-            "p75": 58,
-            "p90": 42,
+            "p75": 59,
+            "p90": 43,
             "p95": 28,
             "p99": 13
           }
@@ -10203,11 +10203,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "throughput": {
-            "p50": 47,
-            "p75": 40,
-            "p90": 35,
-            "p95": 30,
-            "p99": 26.67
+            "p50": 45,
+            "p75": 39,
+            "p90": 34,
+            "p95": 30.45,
+            "p99": 25.18
           }
         },
         {
@@ -10223,11 +10223,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 69,
+            "p50": 71,
             "p75": 53,
-            "p90": 42,
+            "p90": 43,
             "p95": 38,
-            "p99": 32
+            "p99": 33
           }
         },
         {
@@ -10246,7 +10246,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 89,
             "p75": 79,
             "p90": 70,
-            "p95": 65,
+            "p95": 64,
             "p99": 53
           }
         },
@@ -10263,11 +10263,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 18,
-            "p75": 14,
-            "p90": 12,
-            "p95": 11,
-            "p99": 7.91
+            "p50": 20,
+            "p75": 15,
+            "p90": 13,
+            "p95": 12,
+            "p99": 10
           }
         },
         {
@@ -10283,11 +10283,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 205,
-            "p75": 161,
-            "p90": 129,
-            "p95": 113,
-            "p99": 85
+            "p50": 208,
+            "p75": 165,
+            "p90": 132,
+            "p95": 115,
+            "p99": 86
           }
         },
         {
@@ -10303,11 +10303,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 58,
-            "p75": 51,
-            "p90": 46,
-            "p95": 41,
-            "p99": 33
+            "p50": 60,
+            "p75": 53,
+            "p90": 49,
+            "p95": 45,
+            "p99": 38.6
           }
         },
         {
@@ -10345,9 +10345,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 207,
             "p75": 185,
-            "p90": 159,
-            "p95": 139,
-            "p99": 96
+            "p90": 157,
+            "p95": 135,
+            "p99": 85
           }
         },
         {
@@ -10363,11 +10363,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 182,
-            "p75": 160,
-            "p90": 138,
-            "p95": 123,
-            "p99": 97
+            "p50": 181,
+            "p75": 159,
+            "p90": 135,
+            "p95": 121,
+            "p99": 96
           }
         },
         {
@@ -10383,11 +10383,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 182,
-            "p75": 160,
-            "p90": 138,
-            "p95": 124,
-            "p99": 98
+            "p50": 181,
+            "p75": 159,
+            "p90": 137,
+            "p95": 122,
+            "p99": 96
           }
         },
         {
@@ -10403,11 +10403,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 99,
-            "p75": 75,
-            "p90": 65.1,
-            "p95": 60.05,
-            "p99": 46.21
+            "p50": 94,
+            "p75": 74,
+            "p90": 65,
+            "p95": 60,
+            "p99": 46
           }
         },
         {
@@ -10423,11 +10423,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 263,
-            "p75": 103.5,
-            "p90": 65.4,
-            "p95": 42.7,
-            "p99": 26.66
+            "p50": 319,
+            "p75": 180.5,
+            "p90": 82,
+            "p95": 62,
+            "p99": 39.4
           }
         },
         {
@@ -10456,11 +10456,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 180,
+            "p50": 178,
             "p75": 145,
-            "p90": 117,
-            "p95": 95.5,
-            "p99": 59
+            "p90": 117.3,
+            "p95": 100.65,
+            "p99": 64.13
           }
         },
         {
@@ -10476,11 +10476,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 233,
-            "p75": 159.25,
-            "p90": 126,
-            "p95": 109.85,
-            "p99": 83.97
+            "p50": 221,
+            "p75": 159,
+            "p90": 122.9,
+            "p95": 104.95,
+            "p99": 80.95
           }
         },
         {
@@ -10497,10 +10497,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 300,
-            "p75": 232,
+            "p75": 231,
             "p90": 172,
-            "p95": 142,
-            "p99": 78.46
+            "p95": 138,
+            "p99": 75
           }
         },
         {
@@ -10520,7 +10520,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 53,
             "p90": 40,
             "p95": 35,
-            "p99": 25.42
+            "p99": 25.4
           }
         },
         {
@@ -10536,11 +10536,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 97,
-            "p75": 89,
-            "p90": 81.9,
-            "p95": 78,
-            "p99": 64.29
+            "p50": 92,
+            "p75": 85,
+            "p90": 79,
+            "p95": 76,
+            "p99": 62.9
           }
         },
         {
@@ -10556,11 +10556,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 359,
-            "p75": 283,
-            "p90": 212.1,
-            "p95": 164,
-            "p99": 91
+            "p50": 368.5,
+            "p75": 294,
+            "p90": 217,
+            "p95": 170,
+            "p99": 95.91
           }
         },
         {
@@ -10576,11 +10576,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 202,
-            "p75": 167,
-            "p90": 137,
-            "p95": 118,
-            "p99": 93
+            "p50": 204,
+            "p75": 170,
+            "p90": 139,
+            "p95": 121,
+            "p99": 95
           }
         },
         {
@@ -10596,11 +10596,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 158,
-            "p75": 127.5,
-            "p90": 104.2,
-            "p95": 90.8,
-            "p99": 77.18
+            "p50": 162.5,
+            "p75": 143.25,
+            "p90": 108,
+            "p95": 96.05,
+            "p99": 80
           }
         },
         {
@@ -10616,11 +10616,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp16",
           "privacy": "private",
           "throughput": {
-            "p50": 671.5,
-            "p75": 405,
-            "p90": 247,
-            "p95": 184,
-            "p99": 131
+            "p50": 632,
+            "p75": 378,
+            "p90": 222,
+            "p95": 169,
+            "p99": 119
           }
         }
       ]
@@ -10664,8 +10664,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 27,
-            "p75": 23,
+            "p50": 26,
+            "p75": 22,
             "p90": 19,
             "p95": 17,
             "p99": 13
@@ -10728,7 +10728,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 34,
             "p90": 26,
             "p95": 21,
-            "p99": 12
+            "p99": 13
           }
         }
       ]
@@ -10783,8 +10783,8 @@ window.OPEN_MODEL_DATA = {
             "p50": 86,
             "p75": 58,
             "p90": 40,
-            "p95": 31,
-            "p99": 16
+            "p95": 30,
+            "p99": 15
           }
         }
       ]
@@ -10809,10 +10809,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 76,
-            "p75": 58,
-            "p90": 42,
-            "p95": 30,
-            "p99": 13
+            "p75": 59,
+            "p90": 42.1,
+            "p95": 31,
+            "p99": 12.91
           }
         },
         {
@@ -10828,11 +10828,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 68,
-            "p75": 55,
-            "p90": 43,
-            "p95": 36,
-            "p99": 28
+            "p50": 71,
+            "p75": 58,
+            "p90": 47,
+            "p95": 41,
+            "p99": 32
           }
         },
         {
@@ -10846,7 +10846,14 @@ window.OPEN_MODEL_DATA = {
           ],
           "status": 0,
           "quantization": "bf16",
-          "privacy": "private"
+          "privacy": "private",
+          "throughput": {
+            "p50": 74,
+            "p75": 49,
+            "p90": 40.2,
+            "p95": 34.3,
+            "p99": 29.66
+          }
         },
         {
           "provider": "CoreWeave",
@@ -10861,11 +10868,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 229,
-            "p75": 196,
+            "p50": 226,
+            "p75": 194,
             "p90": 168,
-            "p95": 146,
-            "p99": 110
+            "p95": 145,
+            "p99": 109.19
           }
         },
         {
@@ -10881,10 +10888,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 81,
-            "p75": 73,
-            "p90": 63,
-            "p95": 57,
+            "p50": 80,
+            "p75": 72,
+            "p90": 62,
+            "p95": 56,
             "p99": 45
           }
         },
@@ -10901,7 +10908,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 23,
+            "p50": 21,
             "p75": 13,
             "p90": 10,
             "p95": 9,
@@ -10921,7 +10928,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 52,
+            "p50": 51,
             "p75": 28,
             "p90": 22,
             "p95": 21,
@@ -10943,9 +10950,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 146,
             "p75": 116,
-            "p90": 91,
-            "p95": 75,
-            "p99": 55
+            "p90": 84,
+            "p95": 64,
+            "p99": 38
           }
         },
         {
@@ -10963,9 +10970,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 395,
             "p75": 349,
-            "p90": 228.3,
-            "p95": 142,
-            "p99": 49.86
+            "p90": 230.4,
+            "p95": 141.8,
+            "p99": 49.68
           }
         },
         {
@@ -10981,11 +10988,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 453,
-            "p75": 282,
-            "p90": 174.1,
-            "p95": 132,
-            "p99": 85.91
+            "p50": 457,
+            "p75": 288,
+            "p90": 173,
+            "p95": 134,
+            "p99": 92
           }
         },
         {
@@ -11001,11 +11008,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 221,
-            "p75": 182,
-            "p90": 130.2,
-            "p95": 104.1,
-            "p99": 76.1
+            "p50": 214.5,
+            "p75": 168,
+            "p90": 121.1,
+            "p95": 101.55,
+            "p99": 68.53
           }
         }
       ]
@@ -11030,10 +11037,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 17,
-            "p75": 15,
-            "p90": 13,
-            "p95": 12,
-            "p99": 10
+            "p75": 14,
+            "p90": 12,
+            "p95": 11,
+            "p99": 8
           }
         },
         {
@@ -11049,11 +11056,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 183,
-            "p75": 166,
-            "p90": 151,
-            "p95": 137,
-            "p99": 82
+            "p50": 180,
+            "p75": 164,
+            "p90": 147,
+            "p95": 133.65,
+            "p99": 78.13
           }
         },
         {
@@ -11069,11 +11076,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 64,
-            "p75": 49,
-            "p90": 28,
-            "p95": 18.5,
-            "p99": 8
+            "p50": 61.5,
+            "p75": 42,
+            "p90": 29.2,
+            "p95": 18.65,
+            "p99": 5.13
           }
         },
         {
@@ -11089,11 +11096,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 475,
-            "p75": 382,
-            "p90": 174.6,
-            "p95": 118.4,
-            "p99": 89.48
+            "p50": 492,
+            "p75": 376,
+            "p90": 170.6,
+            "p95": 125,
+            "p99": 88.76
           }
         },
         {
@@ -11109,11 +11116,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 278,
-            "p75": 201,
-            "p90": 135.9,
-            "p95": 87.9,
-            "p99": 40.17
+            "p50": 272,
+            "p75": 188.5,
+            "p90": 147.8,
+            "p95": 97.7,
+            "p99": 64.28
           }
         },
         {
@@ -11129,11 +11136,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 157,
+            "p50": 165,
             "p75": 131,
-            "p90": 108,
-            "p95": 88,
-            "p99": 49
+            "p90": 106,
+            "p95": 80.7,
+            "p99": 47.14
           }
         },
         {
@@ -11149,11 +11156,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 164,
-            "p75": 131,
-            "p90": 96,
-            "p95": 67.15,
-            "p99": 29.63
+            "p50": 144,
+            "p75": 120,
+            "p90": 75,
+            "p95": 51,
+            "p99": 25.76
           }
         },
         {
@@ -11169,11 +11176,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 179,
-            "p75": 117,
-            "p90": 80,
-            "p95": 64,
-            "p99": 36.4
+            "p50": 142.5,
+            "p75": 105.75,
+            "p90": 69.7,
+            "p95": 50.35,
+            "p99": 31.87
           }
         },
         {
@@ -11189,11 +11196,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 442.5,
-            "p75": 375.75,
-            "p90": 302.6,
-            "p95": 193.95,
-            "p99": 97.06
+            "p50": 429,
+            "p75": 347,
+            "p90": 266,
+            "p95": 126,
+            "p99": 96
           }
         },
         {
@@ -11210,9 +11217,9 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 289,
-            "p75": 184,
+            "p75": 185,
             "p90": 118,
-            "p95": 89.55,
+            "p95": 89,
             "p99": 45
           }
         },
@@ -11229,11 +11236,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 186,
-            "p75": 121.5,
-            "p90": 71,
-            "p95": 56,
-            "p99": 31.76
+            "p50": 154,
+            "p75": 115.5,
+            "p90": 66.8,
+            "p95": 58.7,
+            "p99": 24.68
           }
         }
       ]
@@ -11265,10 +11272,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 96,
-            "p75": 82,
+            "p75": 81,
             "p90": 68,
-            "p95": 58,
-            "p99": 41
+            "p95": 57,
+            "p99": 39.91
           }
         },
         {
@@ -11284,11 +11291,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 112,
-            "p75": 81,
-            "p90": 55,
-            "p95": 45,
-            "p99": 32
+            "p50": 107,
+            "p75": 77,
+            "p90": 53,
+            "p95": 43,
+            "p99": 31.84
           }
         }
       ]
@@ -11313,10 +11320,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 75,
-            "p75": 53,
-            "p90": 33,
-            "p95": 23,
-            "p99": 10
+            "p75": 55,
+            "p90": 35,
+            "p95": 25,
+            "p99": 11
           }
         },
         {
@@ -11332,11 +11339,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 71,
-            "p75": 50,
-            "p90": 28,
-            "p95": 18,
-            "p99": 8
+            "p50": 69,
+            "p75": 48,
+            "p90": 26,
+            "p95": 15,
+            "p99": 7.96
           }
         }
       ]
@@ -11360,10 +11367,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "logs",
           "throughput": {
-            "p50": 43,
-            "p75": 34,
-            "p90": 24,
-            "p95": 21.35,
+            "p50": 44,
+            "p75": 35,
+            "p90": 25,
+            "p95": 22.4,
             "p99": 15
           }
         },
@@ -11380,11 +11387,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 50,
-            "p75": 43.5,
-            "p90": 39,
-            "p95": 37.9,
-            "p99": 33.72
+            "p50": 48,
+            "p75": 42,
+            "p90": 38,
+            "p95": 36,
+            "p99": 30.32
           }
         },
         {
@@ -11400,11 +11407,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 46,
-            "p75": 42,
-            "p90": 37,
-            "p95": 31.65,
-            "p99": 27.93
+            "p50": 47,
+            "p75": 41.75,
+            "p90": 34.9,
+            "p95": 31.15,
+            "p99": 30
           }
         },
         {
@@ -11440,11 +11447,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "throughput": {
-            "p50": 78,
+            "p50": 77,
             "p75": 61,
             "p90": 50,
             "p95": 43,
-            "p99": 26
+            "p99": 27
           }
         },
         {
@@ -11460,11 +11467,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 107,
-            "p75": 73,
-            "p90": 49,
+            "p50": 114,
+            "p75": 76,
+            "p90": 51,
             "p95": 39,
-            "p99": 16.08
+            "p99": 17
           }
         },
         {
@@ -11480,10 +11487,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 71,
-            "p75": 60,
-            "p90": 50,
-            "p95": 40.55,
+            "p50": 72,
+            "p75": 62,
+            "p90": 52,
+            "p95": 47,
             "p99": 31
           }
         },
@@ -11500,11 +11507,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 54,
-            "p75": 33,
-            "p90": 21,
-            "p95": 17.85,
-            "p99": 13
+            "p50": 41,
+            "p75": 22,
+            "p90": 17,
+            "p95": 14,
+            "p99": 12
           }
         },
         {
@@ -11540,11 +11547,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "throughput": {
-            "p50": 30.5,
-            "p75": 22,
-            "p90": 11.9,
+            "p50": 33.5,
+            "p75": 23,
+            "p90": 11,
             "p95": 10,
-            "p99": 6.49
+            "p99": 4.86
           }
         },
         {
@@ -11600,11 +11607,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 54,
-            "p75": 39,
-            "p90": 25,
+            "p50": 51,
+            "p75": 37,
+            "p90": 20,
             "p95": 16,
-            "p99": 11.28
+            "p99": 13
           }
         }
       ]
@@ -11628,11 +11635,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "throughput": {
-            "p50": 219,
-            "p75": 147,
-            "p90": 83,
+            "p50": 221,
+            "p75": 151,
+            "p90": 85.2,
             "p95": 58,
-            "p99": 28
+            "p99": 26
           }
         }
       ]
@@ -11669,10 +11676,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 15,
-            "p75": 10,
-            "p90": 6,
-            "p95": 4,
+            "p50": 22,
+            "p75": 15,
+            "p90": 9,
+            "p95": 6,
             "p99": 3
           }
         },
@@ -11689,11 +11696,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 12,
-            "p75": 5,
-            "p90": 2,
-            "p95": 1,
-            "p99": 0
+            "p50": 15,
+            "p75": 7,
+            "p90": 3,
+            "p95": 2,
+            "p99": 1
           }
         }
       ]
@@ -11719,9 +11726,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 100,
             "p75": 70,
-            "p90": 49,
-            "p95": 41,
-            "p99": 18.26
+            "p90": 50,
+            "p95": 43,
+            "p99": 27.7
           }
         },
         {
@@ -11737,11 +11744,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "throughput": {
-            "p50": 60,
-            "p75": 42,
-            "p90": 26.7,
-            "p95": 17,
-            "p99": 7
+            "p50": 72,
+            "p75": 56,
+            "p90": 43,
+            "p95": 33.45,
+            "p99": 14
           }
         },
         {
@@ -11757,11 +11764,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 79,
-            "p75": 42.5,
-            "p90": 15,
-            "p95": 10.75,
-            "p99": 8.5
+            "p50": 75.5,
+            "p75": 46.25,
+            "p90": 12,
+            "p95": 10,
+            "p99": 8.38
           }
         },
         {
@@ -11780,7 +11787,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 19,
             "p75": 16,
             "p90": 12,
-            "p95": 10,
+            "p95": 10.85,
             "p99": 9
           }
         },
@@ -11798,7 +11805,7 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 83,
-            "p75": 76,
+            "p75": 75,
             "p90": 64,
             "p95": 53,
             "p99": 32
@@ -11818,10 +11825,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 85,
-            "p75": 73.5,
+            "p75": 74,
             "p90": 55,
-            "p95": 47.75,
-            "p99": 34.62
+            "p95": 52,
+            "p99": 26.2
           }
         },
         {
@@ -11837,11 +11844,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "throughput": {
-            "p50": 105,
-            "p75": 46,
-            "p90": 21.7,
-            "p95": 17,
-            "p99": 13.67
+            "p50": 125.5,
+            "p75": 51.25,
+            "p90": 18,
+            "p95": 15,
+            "p99": 13.31
           }
         }
       ]
@@ -11865,11 +11872,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 32,
-            "p75": 23,
-            "p90": 17,
-            "p95": 14,
-            "p99": 9
+            "p50": 31,
+            "p75": 21,
+            "p90": 15,
+            "p95": 12,
+            "p99": 8
           }
         },
         {
@@ -11888,8 +11895,8 @@ window.OPEN_MODEL_DATA = {
             "p50": 21,
             "p75": 18,
             "p90": 17,
-            "p95": 15,
-            "p99": 10.05
+            "p95": 14.75,
+            "p99": 10.15
           }
         },
         {
@@ -11907,9 +11914,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 78,
             "p75": 66,
-            "p90": 56,
-            "p95": 50,
-            "p99": 37
+            "p90": 57,
+            "p95": 51,
+            "p99": 36
           }
         }
       ]
@@ -11933,10 +11940,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 209,
-            "p75": 135,
-            "p90": 45.8,
-            "p95": 18,
+            "p50": 202,
+            "p75": 129.75,
+            "p90": 31.5,
+            "p95": 17,
             "p99": 14
           }
         },
@@ -11953,11 +11960,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 158.5,
-            "p75": 110.75,
-            "p90": 81,
-            "p95": 69.7,
-            "p99": 54.27
+            "p50": 160,
+            "p75": 110,
+            "p90": 80.6,
+            "p95": 68,
+            "p99": 47
           }
         },
         {
@@ -11975,9 +11982,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 127,
             "p75": 90,
-            "p90": 60,
-            "p95": 47,
-            "p99": 25
+            "p90": 61,
+            "p95": 48,
+            "p99": 24
           }
         },
         {
@@ -11993,11 +12000,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 153,
-            "p75": 119,
-            "p90": 88,
-            "p95": 72,
-            "p99": 47.29
+            "p50": 159,
+            "p75": 135.5,
+            "p90": 112,
+            "p95": 105.5,
+            "p99": 59.8
           }
         },
         {
@@ -12013,11 +12020,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 201,
-            "p75": 144,
-            "p90": 102,
-            "p95": 82,
-            "p99": 60
+            "p50": 199,
+            "p75": 141,
+            "p90": 99,
+            "p95": 80,
+            "p99": 57
           }
         }
       ]
@@ -12042,10 +12049,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 20,
-            "p75": 16,
+            "p75": 17,
             "p90": 13,
-            "p95": 9.65,
-            "p99": 4.66
+            "p95": 10.1,
+            "p99": 4.84
           }
         },
         {
@@ -12065,7 +12072,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 23,
             "p90": 20,
             "p95": 18,
-            "p99": 13
+            "p99": 14
           }
         },
         {
@@ -12081,7 +12088,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 26,
+            "p50": 27,
             "p75": 24,
             "p90": 21,
             "p95": 19,
@@ -12101,11 +12108,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 37,
-            "p75": 31,
+            "p50": 38,
+            "p75": 32,
             "p90": 25,
             "p95": 22,
-            "p99": 16
+            "p99": 15
           }
         },
         {
@@ -12122,10 +12129,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 28,
-            "p75": 25,
+            "p75": 26,
             "p90": 23,
-            "p95": 21,
-            "p99": 16
+            "p95": 20,
+            "p99": 15
           }
         }
       ]
@@ -12152,8 +12159,8 @@ window.OPEN_MODEL_DATA = {
             "p50": 84,
             "p75": 70,
             "p90": 53,
-            "p95": 43,
-            "p99": 29
+            "p95": 44,
+            "p99": 30
           }
         }
       ]
@@ -12175,7 +12182,14 @@ window.OPEN_MODEL_DATA = {
           ],
           "status": 0,
           "quantization": "fp8",
-          "privacy": "private"
+          "privacy": "private",
+          "throughput": {
+            "p50": 41,
+            "p75": 36,
+            "p90": 32,
+            "p95": 32,
+            "p99": 29.72
+          }
         },
         {
           "provider": "Alibaba",
@@ -12194,7 +12208,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 54,
             "p90": 53,
             "p95": 53,
-            "p99": 46
+            "p99": 45.65
           }
         },
         {
@@ -12210,11 +12224,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 51,
-            "p75": 48,
-            "p90": 42,
+            "p50": 50,
+            "p75": 46,
+            "p90": 41,
             "p95": 36,
-            "p99": 28
+            "p99": 25.94
           }
         },
         {
@@ -12230,10 +12244,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 90,
-            "p75": 84,
-            "p90": 78,
-            "p95": 68,
+            "p50": 91,
+            "p75": 86,
+            "p90": 79,
+            "p95": 67.45,
             "p99": 41
           }
         },
@@ -12251,10 +12265,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "logs",
           "throughput": {
             "p50": 36,
-            "p75": 26,
-            "p90": 18,
+            "p75": 25,
+            "p90": 17,
             "p95": 15,
-            "p99": 4.91
+            "p99": 4
           }
         },
         {
@@ -12270,11 +12284,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "throughput": {
-            "p50": 51,
-            "p75": 48,
-            "p90": 45,
-            "p95": 40.05,
-            "p99": 30.22
+            "p50": 50,
+            "p75": 47,
+            "p90": 43,
+            "p95": 39,
+            "p99": 29
           }
         },
         {
@@ -12290,11 +12304,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 56,
-            "p75": 41.5,
-            "p90": 29.4,
-            "p95": 25.7,
-            "p99": 21.48
+            "p50": 45,
+            "p75": 34,
+            "p90": 28,
+            "p95": 26,
+            "p99": 20
           }
         }
       ]
@@ -12318,11 +12332,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 65.5,
-            "p75": 49,
-            "p90": 38,
-            "p95": 33,
-            "p99": 24.95
+            "p50": 66,
+            "p75": 53.75,
+            "p90": 39.7,
+            "p95": 33.7,
+            "p99": 24.87
           }
         },
         {
@@ -12338,11 +12352,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 37,
-            "p75": 22,
+            "p50": 41,
+            "p75": 23,
             "p90": 15,
             "p95": 12,
-            "p99": 6.64
+            "p99": 7
           },
           "schedule": [
             {
@@ -12378,11 +12392,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 49,
-            "p75": 38,
+            "p50": 51,
+            "p75": 40,
             "p90": 26,
             "p95": 23,
-            "p99": 12.12
+            "p99": 13.18
           }
         }
       ]
@@ -12432,11 +12446,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "throughput": {
-            "p50": 80,
-            "p75": 67.75,
-            "p90": 56,
-            "p95": 49.05,
-            "p99": 21.08
+            "p50": 86.5,
+            "p75": 77,
+            "p90": 58.5,
+            "p95": 53.5,
+            "p99": 23.7
           }
         },
         {
@@ -12452,11 +12466,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 136,
-            "p75": 84,
-            "p90": 47,
-            "p95": 33,
-            "p99": 19.14
+            "p50": 123,
+            "p75": 77,
+            "p90": 44,
+            "p95": 31,
+            "p99": 17
           }
         },
         {
@@ -12472,11 +12486,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "throughput": {
-            "p50": 39,
-            "p75": 30,
-            "p90": 22,
-            "p95": 17,
-            "p99": 13
+            "p50": 40,
+            "p75": 34,
+            "p90": 23.1,
+            "p95": 17.55,
+            "p99": 12
           }
         },
         {
@@ -12492,10 +12506,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 20,
-            "p75": 16,
-            "p90": 14,
-            "p95": 12,
+            "p50": 21,
+            "p75": 17,
+            "p90": 15,
+            "p95": 13,
             "p99": 9
           }
         },
@@ -12512,11 +12526,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 103,
-            "p75": 83.25,
-            "p90": 49,
+            "p50": 105,
+            "p75": 87,
+            "p90": 48,
             "p95": 35,
-            "p99": 24.16
+            "p99": 23.8
           }
         },
         {
@@ -12532,10 +12546,10 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 16,
+            "p50": 17,
             "p75": 13,
             "p90": 10,
-            "p95": 8.4,
+            "p95": 9,
             "p99": 6
           }
         },
@@ -12552,11 +12566,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "throughput": {
-            "p50": 204,
-            "p75": 132.5,
-            "p90": 94.6,
-            "p95": 78.4,
-            "p99": 46.24
+            "p50": 195,
+            "p75": 129.75,
+            "p90": 97,
+            "p95": 82,
+            "p99": 47.21
           }
         },
         {
@@ -12572,11 +12586,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 136,
-            "p75": 106,
-            "p90": 67.2,
-            "p95": 19.4,
-            "p99": 18
+            "p50": 130,
+            "p75": 100.5,
+            "p90": 61.5,
+            "p95": 18,
+            "p99": 17
           }
         }
       ]
@@ -12600,11 +12614,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "throughput": {
-            "p50": 254,
-            "p75": 130.25,
-            "p90": 81,
-            "p95": 64.25,
-            "p99": 45
+            "p50": 190.5,
+            "p75": 106.25,
+            "p90": 69.5,
+            "p95": 53,
+            "p99": 48.15
           }
         },
         {
@@ -12620,11 +12634,11 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "throughput": {
-            "p50": 162,
-            "p75": 106,
-            "p90": 74,
-            "p95": 64.4,
-            "p99": 46.48
+            "p50": 148,
+            "p75": 97,
+            "p90": 72,
+            "p95": 62,
+            "p99": 46
           }
         },
         {
@@ -12644,7 +12658,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 123,
             "p90": 90,
             "p95": 68,
-            "p99": 35.68
+            "p99": 35.62
           }
         },
         {
@@ -12661,10 +12675,10 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "throughput": {
             "p50": 485,
-            "p75": 395,
+            "p75": 394,
             "p90": 333,
-            "p95": 292,
-            "p99": 198.13
+            "p95": 291.7,
+            "p99": 198
           }
         },
         {
@@ -12680,15 +12694,15 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "throughput": {
-            "p50": 261,
-            "p75": 193,
-            "p90": 145,
-            "p95": 125,
-            "p99": 74
+            "p50": 263,
+            "p75": 195,
+            "p90": 148,
+            "p95": 127,
+            "p99": 80
           }
         }
       ]
     }
   ],
-  "refreshedAt": "2026-11-28T13:56:38.280Z"
+  "refreshedAt": "2026-11-28T13:59:27.693Z"
 };
