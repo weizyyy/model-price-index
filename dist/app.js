@@ -98,8 +98,13 @@
   let periods = [];
   let selectedPeriod;
   const selections = new Map();
-  let lang = 'en';
-  try { if (localStorage.getItem('open-model-index-language') === 'zh') lang = 'zh'; } catch { /* Preferences are optional. */ }
+  const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language];
+  let lang = browserLanguages.map((locale) => locale?.toLowerCase().split('-')[0])
+    .find((language) => Object.hasOwn(copy, language)) ?? 'en';
+  try {
+    const language = localStorage.getItem('open-model-index-language');
+    if (Object.hasOwn(copy, language)) lang = language;
+  } catch { /* Preferences are optional. */ }
   try {
     const theme = localStorage.getItem('open-model-index-theme');
     if (theme === 'light' || theme === 'dark') themePicker.value = theme;
