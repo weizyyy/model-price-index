@@ -3,6 +3,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 const upstream = 'https://openrouter.ai';
 const rankingPath = '/api/frontend/v1/public/stats/rankings/models?view=week';
 const catalogPath = '/api/frontend/v1/public/catalog/catalog/models';
+const effectivePricingPath = '/api/frontend/v1/public/stats/effective-pricing';
 export const weeklyModelLimit = 50;
 export const throughputPercentiles = ['p50', 'p75', 'p90', 'p95', 'p99'];
 
@@ -88,7 +89,7 @@ async function weeklyModels() {
         throw new Error(`OpenRouter catalog did not resolve a unique model for ${key}.`);
       }
       used.add(id);
-      models.push({ id, name: variant === 'free' ? `${name} (free)` : name, rank: models.length + 1, volume: volume.format(tokens) });
+      models.push({ id, permaslug: base, variant: variant ?? 'standard', name: variant === 'free' ? `${name} (free)` : name, rank: models.length + 1, volume: volume.format(tokens) });
       if (models.length === weeklyModelLimit) break;
     }
   }
@@ -165,7 +166,7 @@ async function modelEndpointDetails(model) {
   const wire = response.headers.get('Content-Type')?.includes('text/html')
     ? Array.from(body.matchAll(/<script>self\.__next_f\.push\((\[1,"[\s\S]*?"\])\)<\/script>/g), (match) => JSON.parse(match[1])[1]).join('')
     : body;
-  const variant = model.id.split(':')[1] ?? 'standard';
+  const { variant } = model;
   const field = /"variantGroups"\s*:\s*\[/.exec(wire);
   if (!field) throw new Error('OpenRouter provider page did not contain endpoint policy data.');
   const group = readArray(wire, field.index + field[0].length - 1).find((entry) => entry.variant === variant);
@@ -173,21 +174,41 @@ async function modelEndpointDetails(model) {
   const speeds = endpointThroughputs(wire, variant);
   return new Map(group.endpoints.filter((entry) => typeof entry.provider_slug === 'string').map((entry) => [
     entry.provider_slug,
-    { privacy: privacyBadge(entry.data_policy), throughput: speeds.get(entry.id) },
+    { id: entry.id, privacy: privacyBadge(entry.data_policy), throughput: speeds.get(entry.id), streamCancellation: entry.can_abort },
   ]));
 }
 
+async function endpointCacheHitRates(model) {
+  const query = new URLSearchParams({ permaslug: model.permaslug, variant: model.variant });
+  const { providerSummaries } = await upstreamData(`${effectivePricingPath}?${query}`);
+  if (!Array.isArray(providerSummaries)) throw new Error(`OpenRouter returned invalid effective pricing data for ${model.id}.`);
+  const rates = new Map();
+  for (const { endpointId, cacheHitRate } of providerSummaries) {
+    if (cacheHitRate == null) continue;
+    if (typeof endpointId !== 'string' || !Number.isFinite(cacheHitRate) || cacheHitRate < 0 || cacheHitRate > 1) {
+      throw new Error(`OpenRouter returned an invalid cache hit rate for ${model.id}.`);
+    }
+    rates.set(endpointId, cacheHitRate);
+  }
+  return rates;
+}
+
 async function modelPrices(model) {
+  const { id, name, rank, volume } = model;
+  const snapshotModel = { id, name, rank, volume };
   const data = await upstreamData(`/api/v1/models/${model.id}/endpoints`, { allowMissingModel: true });
   if (!Array.isArray(data.endpoints)) throw new Error(`OpenRouter returned invalid endpoint data for ${model.id}.`);
-  if (!data.endpoints.length) return { ...model, endpoints: [] };
-  const details = await modelEndpointDetails(model);
+  if (!data.endpoints.length) return { ...snapshotModel, endpoints: [] };
+  const [details, cacheHitRates] = await Promise.all([modelEndpointDetails(model), endpointCacheHitRates(model)]);
   if (!data.endpoints.some((row) => details.has(row.tag))) throw new Error(`OpenRouter policy and price endpoint IDs did not match for ${model.id}.`);
   const endpoints = data.endpoints.map((row) => {
     const pricing = row.pricing;
     if (!row.provider_name || !row.tag || !pricing) throw new Error(`Incomplete endpoint data for ${model.id}.`);
     const detail = details.get(row.tag);
     const endpoint = { provider: row.provider_name, tag: row.tag, tier: row.service_tier ?? null, rates: tokenRates(pricing), status: row.status ?? null, quantization: row.quantization ?? null, privacy: detail?.privacy ?? 'unreported' };
+    const cacheHitRate = cacheHitRates.get(detail?.id);
+    if (cacheHitRate !== undefined) endpoint.cacheHitRate = cacheHitRate;
+    if (typeof detail?.streamCancellation === 'boolean') endpoint.streamCancellation = detail.streamCancellation;
     const throughput = { ...throughputValues(row.throughput_last_30m, (percentile) => percentile), ...detail?.throughput };
     if (Object.keys(throughput).length) endpoint.throughput = throughput;
     if (pricing.input_cache_write != null) endpoint.write = price(pricing, 'input_cache_write');
@@ -201,7 +222,7 @@ async function modelPrices(model) {
     });
     return endpoint;
   });
-  return { ...model, endpoints };
+  return { ...snapshotModel, endpoints };
 }
 
 export async function collectSnapshot(previousWeekThrough) {

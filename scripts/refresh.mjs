@@ -33,8 +33,14 @@ function verify(snapshot) {
     key, endpoints.filter(({ throughput }) => Number.isFinite(throughput?.[key])).length,
   ]));
   if (Object.values(coverage).includes(0)) throw new Error('OpenRouter did not report all five throughput percentiles.');
+  const reportedCacheRates = endpoints.flatMap((endpoint) => Object.hasOwn(endpoint, 'cacheHitRate') ? [endpoint.cacheHitRate] : []);
+  if (!reportedCacheRates.length || reportedCacheRates.some((rate) => !Number.isFinite(rate) || rate < 0 || rate > 1)) {
+    throw new Error('The snapshot must contain valid observed cache hit rates.');
+  }
+  const streamCancellationCoverage = endpoints.filter(({ streamCancellation }) => typeof streamCancellation === 'boolean').length;
+  if (!streamCancellationCoverage) throw new Error('OpenRouter did not report stream cancellation support.');
   const withoutPrices = snapshot.models.filter((model) => !model.endpoints.some(({ status }) => status !== -5)).map(({ id }) => id);
-  return { rankingThrough: snapshot.weekThrough, refreshedAt: snapshot.refreshedAt, models: snapshot.models.length, withoutPrices, endpoints: endpoints.length, throughputCoverage: coverage };
+  return { rankingThrough: snapshot.weekThrough, refreshedAt: snapshot.refreshedAt, models: snapshot.models.length, withoutPrices, endpoints: endpoints.length, throughputCoverage: coverage, cacheHitCoverage: reportedCacheRates.length, streamCancellationCoverage };
 }
 
 async function update() {

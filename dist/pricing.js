@@ -13,11 +13,12 @@ window.PriceIndex = (() => {
     return label?.trim().match(/^(?:[a-z]*fp|int)?([48])(?:[- ]?bit)?$/i)?.[1];
   }
 
-  function eligibleEndpoints(model, includeTiers, filter, policies = [], throughput = null) {
+  function eligibleEndpoints(model, includeTiers, filter, policies = [], throughput = null, requireStreamCancellation = false) {
     return listed(model).filter((endpoint) => {
       if (!includeTiers && endpoint.tier) return false;
       if (policies.length && !policies.includes(endpoint.privacy)) return false;
       if (throughput && !(endpoint.throughput?.[throughput.percentile] > throughput.minimum)) return false;
+      if (requireStreamCancellation && endpoint.streamCancellation !== true) return false;
       if (filter === 'any') return true;
       const bits = quantizationBits(endpoint.quantization);
       if (filter === 'not4') return bits !== '4';
@@ -136,6 +137,15 @@ window.PriceIndex = (() => {
     return quote.input * (1 - c) + quote.cached * c + quote.output * r;
   }
 
+  function estimatedCost(quote, r, cacheShare) {
+    const c = cacheShare ?? quote.cacheHitRate;
+    return Number.isFinite(c) ? cost(quote, r, c) : null;
+  }
+
+  function cacheShortfall(quote, c) {
+    return Number.isFinite(c) && Number.isFinite(quote.cacheHitRate) && c - quote.cacheHitRate > 0.03 + epsilon;
+  }
+
   function name(quote, byEndpoint = false) {
     if (byEndpoint) return quote.tag;
     return quote.tier ? `${quote.provider} ${quote.tier[0].toUpperCase()}${quote.tier.slice(1)}` : quote.provider;
@@ -148,7 +158,8 @@ window.PriceIndex = (() => {
   function providerRanks(quotes, r, c, byEndpoint) {
     const bestByKey = new Map();
     for (const quote of quotes) {
-      const total = cost(quote, r, c);
+      const total = estimatedCost(quote, r, c);
+      if (total === null) continue;
       const key = byEndpoint ? quote.tag : quote.provider;
       const current = bestByKey.get(key);
       if (!current || total < current.total - epsilon || (Math.abs(total - current.total) <= epsilon && current.quote.tier && !quote.tier)) {
@@ -236,5 +247,5 @@ window.PriceIndex = (() => {
     }).sort((a, b) => a.start - b.start || a.end - b.end);
   }
 
-  return { listed, comparesEndpoints, fixedType, eligibleEndpoints, currentRates, periodsFor, includesTime, shiftWindows, quotesFor, cost, name, providerRanks, groupQuotes, chartLimit, regionsFor, intervalsFor };
+  return { listed, comparesEndpoints, fixedType, eligibleEndpoints, currentRates, periodsFor, includesTime, shiftWindows, quotesFor, cost, estimatedCost, cacheShortfall, name, providerRanks, groupQuotes, chartLimit, regionsFor, intervalsFor };
 })();

@@ -81,10 +81,14 @@
             <div class="ratio">
               <div class="ratio-top"><label for="cache" data-i="cache">Cached / total input</label><div class="number-unit"><input id="cache" type="number" min="0" max="100" step="any" value="95" inputmode="decimal" aria-label="Cached / total input (%)" data-aria="cachePct"><span aria-hidden="true">%</span></div></div>
               <input id="cache-range" type="range" min="0" max="100" step="0.1" value="95" aria-label="Cached / total input (%)" data-aria="cachePct">
+              <label class="tick cache-mode"><input id="providers-data" type="checkbox"><span data-i="providersData">Providers Data</span></label>
             </div>
           </div>
           <div class="settings">
-            <label id="tier-option" class="tick"><input id="tiers" type="checkbox" checked><span data-i="includeTiers">Include non-standard endpoints</span></label>
+            <div class="endpoint-options">
+              <label id="tier-option" class="tick"><input id="tiers" type="checkbox" checked><span data-i="includeTiers">Include non-standard endpoints</span></label>
+              <label class="tick"><input id="stream-cancellation" type="checkbox"><span data-i="streamCancellation">Stream cancellation</span></label>
+            </div>
             <label class="setting-select"><span data-i="quantization">Quantization</span>
               <select id="quantization">
                 <option value="any" data-i="quantAny">Any</option>
@@ -136,22 +140,45 @@
           </section>
           <p id="no-eligible" class="no-eligible" role="status" data-i="noEligible" hidden>No eligible endpoints match these filters.</p>
           <p id="input-error" class="input-error" role="alert" data-i="inputError" hidden>Enter a non-negative output ratio and a cache ratio between 0% and 100%.</p>
+          <div class="cache-notice" id="cache-notice" hidden>
+            <p id="cache-warning" role="status" data-i="cacheWarning">Highlighted providers may fall short of your target. Their observed cache hit rates are more than 3 percentage points below it.</p>
+            <label class="tick"><input id="exclude-cache-shortfall" type="checkbox"><span data-i="excludeCacheShortfall">Exclude endpoints below the cache threshold from the top three</span></label>
+          </div>
+          <p id="no-ranked" class="no-eligible" role="status" hidden></p>
           <div class="result" id="result" aria-live="polite">
             <div><p class="result-label" id="winner-label" data-i="cheapest">Lowest-cost provider</p><p class="winner" id="winner"></p></div>
-            <div class="rank-throughput" id="winner-throughput"></div>
+            <div class="rank-metrics">
+              <p class="rank-throughput" id="winner-throughput"></p>
+              <p class="rank-cache"><span data-i="cacheHitRate">Cache hit rate</span> <span id="winner-cache-rate"></span></p>
+            </div>
             <div class="result-amount"><p class="amount" id="cost"></p><p class="result-unit" data-i="unit">Total cost / 1M tokens</p></div>
           </div>
           <div class="alternate-rate" id="second-result" hidden>
             <p class="alternate-label" data-i="secondLowest">Second-lowest-cost provider</p>
-            <div class="alternate-values"><p id="second-provider"></p><div class="rank-throughput" id="second-throughput"></div><p id="second-cost" class="alternate-cost"></p></div>
+            <div class="alternate-values">
+              <p id="second-provider"></p>
+              <div class="rank-metrics">
+                <p class="rank-throughput" id="second-throughput"></p>
+                <p class="rank-cache"><span data-i="cacheHitRate">Cache hit rate</span> <span id="second-cache-rate"></span></p>
+              </div>
+              <p id="second-cost" class="alternate-cost"></p>
+            </div>
           </div>
           <div class="alternate-rate" id="third-result" hidden>
             <p class="alternate-label" data-i="thirdLowest">Third-lowest-cost provider</p>
-            <div class="alternate-values"><p id="third-provider"></p><div class="rank-throughput" id="third-throughput"></div><p id="third-cost" class="alternate-cost"></p></div>
+            <div class="alternate-values">
+              <p id="third-provider"></p>
+              <div class="rank-metrics">
+                <p class="rank-throughput" id="third-throughput"></p>
+                <p class="rank-cache"><span data-i="cacheHitRate">Cache hit rate</span> <span id="third-cache-rate"></span></p>
+              </div>
+              <p id="third-cost" class="alternate-cost"></p>
+            </div>
           </div>
 
           <section class="section chart-section" id="chart-section" aria-labelledby="chart-title">
             <div class="section-title"><h3 id="chart-title" data-i="chartTitle">Where the cheapest provider changes</h3><span class="marker-key" id="marker-key"><i></i><span data-i="yourMix">Your mix</span></span></div>
+            <p class="filter-hint" id="shared-cache-hint" data-i="sharedCacheHint" hidden>The chart and formulas explore a shared cache ratio.</p>
             <p class="chart-axis" data-i="cache">Cached / total input</p>
             <div class="chart-plot">
               <canvas id="chart" role="img" aria-label="Lowest-cost provider by output and cache ratio" data-aria="chartAria"></canvas>
@@ -180,6 +207,7 @@
                   <th scope="col"><button type="button" class="rate-sort" data-sort="quantization"><span data-i="quantization">Quantization</span><i aria-hidden="true"></i></button></th>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="policy"><span data-i="dataPolicy">Data policy</span><i aria-hidden="true"></i></button></th>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="throughput"><span id="throughput-column">Throughput (P50)</span><i aria-hidden="true"></i></button></th>
+                  <th scope="col"><button type="button" class="rate-sort" data-sort="cacheHitRate"><span data-i="cacheHitRate">Cache hit rate</span><i aria-hidden="true"></i></button></th>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="input"><span data-i="input">Input</span><i aria-hidden="true"></i></button></th>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="cached"><span data-i="cacheRead">Cache read</span><i aria-hidden="true"></i></button></th>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="output"><span data-i="outputRate">Output</span><i aria-hidden="true"></i></button></th>
@@ -195,7 +223,8 @@
 
     <footer class="footer">
       <p id="pricing-date"></p>
-      <p data-i="method">Text-token estimates use the same cache share for all providers, assume requests meet endpoint limits, and exclude cache-write fees. With no cache-read rate, input is charged at the regular rate.</p>
+      <p data-i="method">Estimates assume requests meet endpoint limits and exclude cache-write fees. Unpriced cache reads use the ordinary input rate. Endpoints whose snapshot status is −5 are omitted.</p>
+      <p data-i="cacheSource">Cache hit rates come from OpenRouter endpoint usage for the UTC day of the snapshot. In Providers Data mode, endpoints without a reported rate show no estimated cost and are excluded from the top three.</p>
       <div class="footer-notices">
         <p><span data-i="dataCredit">Weekly rankings and token usage from</span> <a href="https://openrouter.ai/rankings?models=open&amp;view=week#leaderboard-table">OpenRouter</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> <span data-i="dataSelection">(top 50 eligible open-weight models)</span> <a class="footer-methodology" href="https://openrouter.ai/docs/guides/features/rankings-methodology" target="_blank" rel="noopener" data-i="methodology">Ranking methodology</a></p>
         <p data-i="trademark">OpenRouter is a U.S. registered trademark of OpenRouter, Inc., and trademarks appearing in provider names belong to their respective owners.</p>
