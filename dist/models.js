@@ -20,7 +20,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.93966053850753,
+          "cacheHitRate": 0.939528388008363,
           "streamCancellation": true,
           "throughput": {
             "p50": 142,
@@ -42,7 +42,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8805684720314512,
+          "cacheHitRate": 0.8812922292799207,
           "streamCancellation": true,
           "throughput": {
             "p50": 108,
@@ -64,7 +64,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9428126690580505,
+          "cacheHitRate": 0.9429920318988207,
           "streamCancellation": true,
           "throughput": {
             "p50": 126,
@@ -86,7 +86,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7367665642203508,
+          "cacheHitRate": 0.7365284612372457,
           "streamCancellation": true,
           "throughput": {
             "p50": 148,
@@ -108,7 +108,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "logs",
-          "cacheHitRate": 0.8499001264504539,
+          "cacheHitRate": 0.8497842143145172,
           "streamCancellation": false,
           "throughput": {
             "p50": 87,
@@ -130,7 +130,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9257833994474804,
+          "cacheHitRate": 0.925753265197142,
           "streamCancellation": true,
           "throughput": {
             "p50": 169,
@@ -152,7 +152,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8420433851832122,
+          "cacheHitRate": 0.8428407579545142,
           "streamCancellation": false,
           "throughput": {
             "p50": 143,
@@ -174,7 +174,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9343510539606339,
+          "cacheHitRate": 0.9344350020323686,
           "streamCancellation": true,
           "throughput": {
             "p50": 166,
@@ -196,7 +196,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9490097630676477,
+          "cacheHitRate": 0.9490279575425247,
           "streamCancellation": false,
           "throughput": {
             "p50": 77,
@@ -218,7 +218,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9494752711996159,
+          "cacheHitRate": 0.9492962444932975,
           "streamCancellation": true,
           "throughput": {
             "p50": 122,
@@ -240,7 +240,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9477722876216924,
+          "cacheHitRate": 0.9478599773033506,
           "streamCancellation": true,
           "throughput": {
             "p50": 170,
@@ -262,7 +262,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9751564270122551,
+          "cacheHitRate": 0.9750877858044517,
           "streamCancellation": false,
           "throughput": {
             "p50": 80,
@@ -377,7 +377,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.951472748912795,
+          "cacheHitRate": 0.9513704084691762,
           "streamCancellation": true,
           "throughput": {
             "p50": 120,
@@ -399,7 +399,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9406833047686793,
+          "cacheHitRate": 0.9412832631220854,
           "streamCancellation": true,
           "throughput": {
             "p50": 77,
@@ -421,7 +421,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9182911363035692,
+          "cacheHitRate": 0.918367881844785,
           "streamCancellation": true,
           "throughput": {
             "p50": 141,
@@ -443,7 +443,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9331476967418558,
+          "cacheHitRate": 0.9329481423560512,
           "streamCancellation": true,
           "throughput": {
             "p50": 148,
@@ -465,7 +465,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.970099118159381,
+          "cacheHitRate": 0.9699805255803112,
           "streamCancellation": true,
           "throughput": {
             "p50": 92,
@@ -487,7 +487,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.9512782773041452,
+          "cacheHitRate": 0.9518930238322827,
           "streamCancellation": false,
           "throughput": {
             "p50": 124,
@@ -529,7 +529,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9658951262771787,
+          "cacheHitRate": 0.9657610545232294,
           "streamCancellation": true,
           "throughput": {
             "p50": 32,
@@ -551,7 +551,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9331032556007701,
+          "cacheHitRate": 0.9335379191282537,
           "streamCancellation": true,
           "throughput": {
             "p50": 124,
@@ -573,7 +573,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9334516631687023,
+          "cacheHitRate": 0.9343279428524219,
           "streamCancellation": false,
           "throughput": {
             "p50": 95,
@@ -595,7 +595,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9311006719552674,
+          "cacheHitRate": 0.9312637851148057,
           "streamCancellation": true,
           "throughput": {
             "p50": 131,
@@ -617,7 +617,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9527065755103102,
+          "cacheHitRate": 0.9527915023699232,
           "streamCancellation": false,
           "throughput": {
             "p50": 114,
@@ -639,7 +639,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9420403812306133,
+          "cacheHitRate": 0.9421652542323479,
           "streamCancellation": true,
           "throughput": {
             "p50": 159,
@@ -661,7 +661,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9629173103263768,
+          "cacheHitRate": 0.9630514205259296,
           "streamCancellation": true,
           "throughput": {
             "p50": 29,
@@ -683,7 +683,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.908001364310215,
+          "cacheHitRate": 0.9083998522202072,
           "streamCancellation": true,
           "throughput": {
             "p50": 146,
@@ -705,7 +705,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7807288406950503,
+          "cacheHitRate": 0.7805163600719394,
           "streamCancellation": true,
           "throughput": {
             "p50": 137,
@@ -742,7 +742,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.956443164083273,
+          "cacheHitRate": 0.956913109953236,
           "streamCancellation": false,
           "throughput": {
             "p50": 29,
@@ -764,7 +764,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "train",
-          "cacheHitRate": 0.9869436837278025,
+          "cacheHitRate": 0.9869633625863015,
           "streamCancellation": true,
           "throughput": {
             "p50": 152,
@@ -879,7 +879,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9197320674548618,
+          "cacheHitRate": 0.9199743170687107,
           "streamCancellation": true,
           "throughput": {
             "p50": 128,
@@ -901,7 +901,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9387290541813915,
+          "cacheHitRate": 0.9389737400769089,
           "streamCancellation": true,
           "throughput": {
             "p50": 225,
@@ -923,7 +923,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9401514803003939,
+          "cacheHitRate": 0.9403220451903512,
           "streamCancellation": false,
           "throughput": {
             "p50": 252,
@@ -945,7 +945,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9088900466821356,
+          "cacheHitRate": 0.9083511576031673,
           "streamCancellation": true,
           "throughput": {
             "p50": 177,
@@ -967,7 +967,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9339440560610418,
+          "cacheHitRate": 0.9340734588593343,
           "streamCancellation": false,
           "throughput": {
             "p50": 176,
@@ -989,7 +989,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9563210595435319,
+          "cacheHitRate": 0.9564423399075054,
           "streamCancellation": true,
           "throughput": {
             "p50": 176,
@@ -1011,7 +1011,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.939464263349396,
+          "cacheHitRate": 0.9395411350333396,
           "streamCancellation": true,
           "throughput": {
             "p50": 183,
@@ -1033,7 +1033,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7611761984368771,
+          "cacheHitRate": 0.7610522846366313,
           "streamCancellation": true,
           "throughput": {
             "p50": 75,
@@ -1055,7 +1055,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9794985758681899,
+          "cacheHitRate": 0.9793398600808705,
           "streamCancellation": false,
           "throughput": {
             "p50": 202,
@@ -1077,7 +1077,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9437861273202278,
+          "cacheHitRate": 0.9435690134145206,
           "streamCancellation": true,
           "throughput": {
             "p50": 154,
@@ -1099,7 +1099,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9439442417431558,
+          "cacheHitRate": 0.944070208305835,
           "streamCancellation": false,
           "throughput": {
             "p50": 234,
@@ -1121,7 +1121,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "safety",
-          "cacheHitRate": 0.9194946861095756,
+          "cacheHitRate": 0.9191243447146068,
           "streamCancellation": false,
           "throughput": {
             "p50": 110,
@@ -1143,7 +1143,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9285412892628128,
+          "cacheHitRate": 0.9287009536588224,
           "streamCancellation": true,
           "throughput": {
             "p50": 248,
@@ -1165,7 +1165,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.5611698815331273,
+          "cacheHitRate": 0.5564952631127263,
           "streamCancellation": true,
           "throughput": {
             "p50": 30,
@@ -1187,7 +1187,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9669116465441439,
+          "cacheHitRate": 0.9667696524193976,
           "streamCancellation": true,
           "throughput": {
             "p50": 118.5,
@@ -1209,7 +1209,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9497335556404577,
+          "cacheHitRate": 0.9498442776420452,
           "streamCancellation": false,
           "throughput": {
             "p50": 130,
@@ -1231,7 +1231,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8904440577546766,
+          "cacheHitRate": 0.8891858652675454,
           "streamCancellation": true,
           "throughput": {
             "p50": 240,
@@ -1253,7 +1253,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9572512791941491,
+          "cacheHitRate": 0.9573285732530064,
           "streamCancellation": true,
           "throughput": {
             "p50": 177,
@@ -1275,7 +1275,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9360163475298627,
+          "cacheHitRate": 0.9359158476581341,
           "streamCancellation": true,
           "throughput": {
             "p50": 159,
@@ -1297,7 +1297,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9440343603198694,
+          "cacheHitRate": 0.9439033870037832,
           "streamCancellation": true,
           "throughput": {
             "p50": 137,
@@ -1319,7 +1319,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9185283800645709,
+          "cacheHitRate": 0.9185332974918413,
           "streamCancellation": true,
           "throughput": {
             "p50": 152,
@@ -1341,7 +1341,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9617797138210046,
+          "cacheHitRate": 0.9617281387842377,
           "streamCancellation": true,
           "throughput": {
             "p50": 179,
@@ -1363,7 +1363,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8839989090606358,
+          "cacheHitRate": 0.8848976879446545,
           "streamCancellation": true,
           "throughput": {
             "p50": 178,
@@ -1385,7 +1385,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7987439073781111,
+          "cacheHitRate": 0.7983327750538974,
           "streamCancellation": true,
           "throughput": {
             "p50": 220,
@@ -1407,7 +1407,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.798262432582222,
+          "cacheHitRate": 0.7986460505744769,
           "streamCancellation": true,
           "throughput": {
             "p50": 255,
@@ -1429,7 +1429,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.873101004280133,
+          "cacheHitRate": 0.8734374194623082,
           "streamCancellation": true,
           "throughput": {
             "p50": 513,
@@ -1451,7 +1451,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9597555258926567,
+          "cacheHitRate": 0.9598476478756514,
           "streamCancellation": true,
           "throughput": {
             "p50": 576,
@@ -1481,7 +1481,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9551980450590113,
+          "cacheHitRate": 0.9552304243336311,
           "streamCancellation": false,
           "throughput": {
             "p50": 58,
@@ -1503,7 +1503,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9461830440800273,
+          "cacheHitRate": 0.9460425869926137,
           "streamCancellation": true,
           "throughput": {
             "p50": 146,
@@ -1525,7 +1525,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.942988007573624,
+          "cacheHitRate": 0.9434464638586743,
           "streamCancellation": true,
           "throughput": {
             "p50": 62,
@@ -1555,14 +1555,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8670923859636925,
+          "cacheHitRate": 0.8672638608130813,
           "streamCancellation": true,
           "throughput": {
-            "p50": 100,
-            "p75": 63,
-            "p90": 41,
-            "p95": 33,
-            "p99": 23
+            "p50": 106,
+            "p75": 68,
+            "p90": 46,
+            "p95": 38,
+            "p99": 24
           }
         },
         {
@@ -1577,14 +1577,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9110010144418009,
+          "cacheHitRate": 0.9109609421393429,
           "streamCancellation": true,
           "throughput": {
-            "p50": 181.5,
-            "p75": 133,
-            "p90": 100,
-            "p95": 79,
-            "p99": 33
+            "p50": 151,
+            "p75": 107,
+            "p90": 76,
+            "p95": 61,
+            "p99": 33.91
           }
         },
         {
@@ -1599,14 +1599,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8954139130083213,
+          "cacheHitRate": 0.8960310032008688,
           "streamCancellation": true,
           "throughput": {
-            "p50": 146,
-            "p75": 84,
-            "p90": 52,
-            "p95": 38,
-            "p99": 18
+            "p50": 150,
+            "p75": 87,
+            "p90": 54,
+            "p95": 40,
+            "p99": 19.91
           }
         },
         {
@@ -1621,14 +1621,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.9106254966878281,
+          "cacheHitRate": 0.9100932216085897,
           "streamCancellation": false,
           "throughput": {
-            "p50": 97,
+            "p50": 99,
             "p75": 69,
-            "p90": 50,
-            "p95": 42,
-            "p99": 31
+            "p90": 51,
+            "p95": 43,
+            "p99": 31.91
           },
           "schedule": [
             {
@@ -1663,14 +1663,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.914863285276923,
+          "cacheHitRate": 0.915708143833423,
           "streamCancellation": true,
           "throughput": {
-            "p50": 94.5,
-            "p75": 56.75,
-            "p90": 41,
-            "p95": 35.55,
-            "p99": 23
+            "p50": 97,
+            "p75": 59,
+            "p90": 43,
+            "p95": 36,
+            "p99": 24.64
           }
         },
         {
@@ -1685,14 +1685,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9122489686420399,
+          "cacheHitRate": 0.9125077063079271,
           "streamCancellation": true,
           "throughput": {
             "p50": 133,
             "p75": 105,
-            "p90": 89,
+            "p90": 87,
             "p95": 77,
-            "p99": 47
+            "p99": 49
           }
         },
         {
@@ -1707,14 +1707,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.901123670404988,
+          "cacheHitRate": 0.9015030261341606,
           "streamCancellation": true,
           "throughput": {
-            "p50": 153,
-            "p75": 120,
-            "p90": 93,
-            "p95": 78,
-            "p99": 44
+            "p50": 155,
+            "p75": 122,
+            "p90": 94,
+            "p95": 81,
+            "p99": 49.91
           }
         },
         {
@@ -1729,7 +1729,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9321317636508313,
+          "cacheHitRate": 0.9325433715277565,
           "streamCancellation": true,
           "throughput": {
             "p50": 106,
@@ -1751,14 +1751,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9741213745022802,
+          "cacheHitRate": 0.9740418684150354,
           "streamCancellation": false,
           "throughput": {
-            "p50": 192,
-            "p75": 154,
-            "p90": 108,
+            "p50": 191,
+            "p75": 153,
+            "p90": 106,
             "p95": 85,
-            "p99": 55
+            "p99": 56
           }
         },
         {
@@ -1773,14 +1773,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9150739376667328,
+          "cacheHitRate": 0.9150828344860072,
           "streamCancellation": true,
           "throughput": {
-            "p50": 114,
-            "p75": 85,
-            "p90": 61,
-            "p95": 51,
-            "p99": 34
+            "p50": 107.5,
+            "p75": 80,
+            "p90": 59,
+            "p95": 48.55,
+            "p99": 32
           }
         },
         {
@@ -1795,14 +1795,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8095383220661323,
+          "cacheHitRate": 0.8094132491591738,
           "streamCancellation": true,
           "throughput": {
-            "p50": 106,
-            "p75": 83,
-            "p90": 62,
-            "p95": 51,
-            "p99": 30.91
+            "p50": 109,
+            "p75": 85,
+            "p90": 65,
+            "p95": 54,
+            "p99": 33
           }
         },
         {
@@ -1817,14 +1817,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8868764542624564,
+          "cacheHitRate": 0.8858416241257331,
           "streamCancellation": true,
           "throughput": {
-            "p50": 258,
-            "p75": 150,
+            "p50": 251,
+            "p75": 143.75,
             "p90": 106,
-            "p95": 85,
-            "p99": 64
+            "p95": 84,
+            "p99": 63
           }
         },
         {
@@ -1839,14 +1839,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8941460515810434,
+          "cacheHitRate": 0.8945639606781863,
           "streamCancellation": true,
           "throughput": {
-            "p50": 114,
-            "p75": 81,
-            "p90": 58,
+            "p50": 111,
+            "p75": 79,
+            "p90": 57,
             "p95": 48,
-            "p99": 33
+            "p99": 34
           }
         },
         {
@@ -1861,14 +1861,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9115973411279072,
+          "cacheHitRate": 0.9117109012732346,
           "streamCancellation": true,
           "throughput": {
-            "p50": 82,
-            "p75": 54,
-            "p90": 34,
-            "p95": 23.05,
-            "p99": 11
+            "p50": 84,
+            "p75": 56,
+            "p90": 37,
+            "p95": 28,
+            "p99": 12.71
           }
         },
         {
@@ -1883,12 +1883,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8861690328959184,
+          "cacheHitRate": 0.8859676281442334,
           "streamCancellation": true,
           "throughput": {
-            "p50": 118,
-            "p75": 81,
-            "p90": 53,
+            "p50": 117,
+            "p75": 80,
+            "p90": 52,
             "p95": 38,
             "p99": 19
           }
@@ -1905,14 +1905,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.7358985628243296,
+          "cacheHitRate": 0.7391832531730865,
           "streamCancellation": true,
           "throughput": {
-            "p50": 82,
-            "p75": 70,
+            "p50": 83,
+            "p75": 71,
             "p90": 55,
             "p95": 45,
-            "p99": 26.81
+            "p99": 27.62
           }
         },
         {
@@ -1927,14 +1927,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.952949994179735,
+          "cacheHitRate": 0.952982914985958,
           "streamCancellation": true,
           "throughput": {
-            "p50": 220,
-            "p75": 168,
-            "p90": 126,
-            "p95": 104,
-            "p99": 66.91
+            "p50": 221,
+            "p75": 170,
+            "p90": 127,
+            "p95": 105.55,
+            "p99": 65
           }
         },
         {
@@ -1949,14 +1949,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9185965570742192,
+          "cacheHitRate": 0.918471263323835,
           "streamCancellation": true,
           "throughput": {
-            "p50": 187,
-            "p75": 141,
-            "p90": 109,
-            "p95": 92,
-            "p99": 45
+            "p50": 177,
+            "p75": 133.75,
+            "p90": 104,
+            "p95": 87,
+            "p99": 49
           }
         },
         {
@@ -1971,14 +1971,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9218464270200415,
+          "cacheHitRate": 0.9218623992565662,
           "streamCancellation": true,
           "throughput": {
             "p50": 156,
             "p75": 124,
-            "p90": 94,
-            "p95": 78,
-            "p99": 43.91
+            "p90": 93,
+            "p95": 77,
+            "p99": 46.91
           }
         },
         {
@@ -1993,13 +1993,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8907172231669898,
+          "cacheHitRate": 0.8909764336906277,
           "streamCancellation": true,
           "throughput": {
-            "p50": 128,
-            "p75": 99,
-            "p90": 78,
-            "p95": 65,
+            "p50": 129,
+            "p75": 100,
+            "p90": 79,
+            "p95": 66,
             "p99": 39
           }
         },
@@ -2015,14 +2015,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7867885863358692,
+          "cacheHitRate": 0.7896953293501504,
           "streamCancellation": true,
           "throughput": {
-            "p50": 95,
-            "p75": 84,
-            "p90": 71,
+            "p50": 94,
+            "p75": 82,
+            "p90": 70,
             "p95": 60,
-            "p99": 39.4
+            "p99": 40
           }
         },
         {
@@ -2037,14 +2037,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8161049859433561,
+          "cacheHitRate": 0.8118331952460355,
           "streamCancellation": true,
           "throughput": {
-            "p50": 82,
-            "p75": 64,
-            "p90": 46,
-            "p95": 43,
-            "p99": 38.12
+            "p50": 80,
+            "p75": 62,
+            "p90": 45,
+            "p95": 42,
+            "p99": 35.3
           }
         },
         {
@@ -2059,14 +2059,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9334523830017525,
+          "cacheHitRate": 0.9337633146554661,
           "streamCancellation": true,
           "throughput": {
-            "p50": 184,
-            "p75": 121,
-            "p90": 83,
+            "p50": 182,
+            "p75": 120,
+            "p90": 82,
             "p95": 67,
-            "p99": 39
+            "p99": 36
           }
         },
         {
@@ -2081,11 +2081,11 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8737899396135476,
+          "cacheHitRate": 0.8739479137933466,
           "streamCancellation": false,
           "throughput": {
-            "p50": 158,
-            "p75": 106,
+            "p50": 159,
+            "p75": 107,
             "p90": 72,
             "p95": 55,
             "p99": 25
@@ -2103,14 +2103,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9053903549683114,
+          "cacheHitRate": 0.9053150439949805,
           "streamCancellation": true,
           "throughput": {
-            "p50": 152,
+            "p50": 150,
             "p75": 102,
-            "p90": 62,
-            "p95": 41,
-            "p99": 21
+            "p90": 61.5,
+            "p95": 40,
+            "p99": 20
           }
         },
         {
@@ -2125,7 +2125,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6564564844855458,
+          "cacheHitRate": 0.6576033189428553,
           "streamCancellation": true,
           "throughput": {
             "p50": 93,
@@ -2147,14 +2147,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "safety",
-          "cacheHitRate": 0.7186191334950423,
+          "cacheHitRate": 0.7194248992111323,
           "streamCancellation": false,
           "throughput": {
-            "p50": 55,
-            "p75": 41,
-            "p90": 29,
-            "p95": 23,
-            "p99": 16
+            "p50": 63,
+            "p75": 46,
+            "p90": 32,
+            "p95": 26,
+            "p99": 17
           }
         },
         {
@@ -2169,14 +2169,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.874168173390023,
+          "cacheHitRate": 0.8743979372301074,
           "streamCancellation": true,
           "throughput": {
-            "p50": 228,
-            "p75": 178,
-            "p90": 129,
-            "p95": 105,
-            "p99": 51
+            "p50": 229,
+            "p75": 179,
+            "p90": 130,
+            "p95": 106,
+            "p99": 54
           }
         },
         {
@@ -2191,13 +2191,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8742845945083607,
+          "cacheHitRate": 0.8743941682490839,
           "streamCancellation": true,
           "throughput": {
-            "p50": 284,
-            "p75": 209,
-            "p90": 145,
-            "p95": 105,
+            "p50": 283,
+            "p75": 207,
+            "p90": 143.1,
+            "p95": 109,
             "p99": 52
           }
         },
@@ -2213,12 +2213,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8497706812582382,
+          "cacheHitRate": 0.8494281012258788,
           "streamCancellation": false,
           "throughput": {
             "p50": 36,
             "p75": 29,
-            "p90": 22,
+            "p90": 21,
             "p95": 18,
             "p99": 14
           }
@@ -2235,14 +2235,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9135896430220561,
+          "cacheHitRate": 0.9160034999528881,
           "streamCancellation": true,
           "throughput": {
-            "p50": 147.5,
-            "p75": 110,
-            "p90": 79,
-            "p95": 56.35,
-            "p99": 30.47
+            "p50": 144,
+            "p75": 106.5,
+            "p90": 76.6,
+            "p95": 57.3,
+            "p99": 30.86
           }
         },
         {
@@ -2257,14 +2257,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9334036317553438,
+          "cacheHitRate": 0.933611793314909,
           "streamCancellation": true,
           "throughput": {
-            "p50": 212,
-            "p75": 154,
-            "p90": 110,
+            "p50": 211,
+            "p75": 155,
+            "p90": 111,
             "p95": 85,
-            "p99": 46
+            "p99": 44
           }
         },
         {
@@ -2279,13 +2279,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8983881692990605,
+          "cacheHitRate": 0.8983877777423708,
           "streamCancellation": true,
           "throughput": {
-            "p50": 211,
-            "p75": 149,
+            "p50": 210,
+            "p75": 150,
             "p90": 105,
-            "p95": 83,
+            "p95": 82,
             "p99": 36
           }
         },
@@ -2301,14 +2301,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8911899745318835,
+          "cacheHitRate": 0.8820486822479408,
           "streamCancellation": true,
           "throughput": {
-            "p50": 186,
-            "p75": 143,
-            "p90": 107,
-            "p95": 91,
-            "p99": 63.99
+            "p50": 172,
+            "p75": 131,
+            "p90": 102,
+            "p95": 87,
+            "p99": 62
           }
         },
         {
@@ -2323,14 +2323,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.882309133576721,
+          "cacheHitRate": 0.882877340969436,
           "streamCancellation": true,
           "throughput": {
-            "p50": 177,
-            "p75": 125,
+            "p50": 176,
+            "p75": 124.25,
             "p90": 87,
-            "p95": 69.45,
-            "p99": 39
+            "p95": 69,
+            "p99": 38
           }
         },
         {
@@ -2345,14 +2345,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.887439040370487,
+          "cacheHitRate": 0.8876493356483368,
           "streamCancellation": true,
           "throughput": {
             "p50": 287,
             "p75": 209,
-            "p90": 143,
-            "p95": 104,
-            "p99": 51.91
+            "p90": 140,
+            "p95": 98,
+            "p99": 48
           }
         },
         {
@@ -2367,14 +2367,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7264360203252788,
+          "cacheHitRate": 0.7258739767200342,
           "streamCancellation": true,
           "throughput": {
-            "p50": 234,
-            "p75": 188,
-            "p90": 148,
-            "p95": 127,
-            "p99": 72.99
+            "p50": 232,
+            "p75": 182,
+            "p90": 139,
+            "p95": 115,
+            "p99": 75
           }
         },
         {
@@ -2389,14 +2389,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8909746777442511,
+          "cacheHitRate": 0.891259545053564,
           "streamCancellation": true,
           "throughput": {
-            "p50": 229,
-            "p75": 153,
+            "p50": 224,
+            "p75": 151,
             "p90": 114,
             "p95": 94,
-            "p99": 62
+            "p99": 63
           }
         }
       ]
@@ -2419,7 +2419,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8020194533230212,
+          "cacheHitRate": 0.8029780235175628,
           "streamCancellation": true,
           "throughput": {
             "p50": 86,
@@ -2441,7 +2441,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "logs",
-          "cacheHitRate": 0.8808498105448045,
+          "cacheHitRate": 0.8806358871744476,
           "streamCancellation": false,
           "throughput": {
             "p50": 68,
@@ -2463,7 +2463,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9254311565060607,
+          "cacheHitRate": 0.9256546788855872,
           "streamCancellation": true,
           "throughput": {
             "p50": 121,
@@ -2485,7 +2485,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.8537654571767161,
+          "cacheHitRate": 0.8546027506027942,
           "streamCancellation": true,
           "throughput": {
             "p50": 150,
@@ -2507,7 +2507,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "logs",
-          "cacheHitRate": 0.5277855359338053,
+          "cacheHitRate": 0.5270110062367857,
           "streamCancellation": false,
           "throughput": {
             "p50": 28,
@@ -2529,7 +2529,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.832464929664489,
+          "cacheHitRate": 0.8328985303329268,
           "streamCancellation": true,
           "throughput": {
             "p50": 163,
@@ -2551,7 +2551,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.5418329480776248,
+          "cacheHitRate": 0.5420235573069765,
           "streamCancellation": true,
           "throughput": {
             "p50": 125.5,
@@ -2573,7 +2573,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.607176510954741,
+          "cacheHitRate": 0.6060244724316136,
           "streamCancellation": true,
           "throughput": {
             "p50": 63,
@@ -2595,7 +2595,7 @@ window.OPEN_MODEL_DATA = {
           "status": -2,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8410652529796188,
+          "cacheHitRate": 0.8411168353046722,
           "streamCancellation": true,
           "throughput": {
             "p50": 44,
@@ -2617,7 +2617,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.5920609062589197,
+          "cacheHitRate": 0.5919083943763747,
           "streamCancellation": true,
           "throughput": {
             "p50": 54,
@@ -2639,7 +2639,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7115579767049107,
+          "cacheHitRate": 0.7140744867040776,
           "streamCancellation": true,
           "throughput": {
             "p50": 108,
@@ -2661,7 +2661,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.6259260748651582,
+          "cacheHitRate": 0.634374995809088,
           "streamCancellation": false,
           "throughput": {
             "p50": 32,
@@ -2683,7 +2683,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.6461074176888035,
+          "cacheHitRate": 0.6478124443081629,
           "streamCancellation": true,
           "throughput": {
             "p50": 164,
@@ -2705,7 +2705,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7407125763042378,
+          "cacheHitRate": 0.7418417173989634,
           "streamCancellation": true,
           "throughput": {
             "p50": 119,
@@ -2727,7 +2727,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9085564946228472,
+          "cacheHitRate": 0.9088268387191145,
           "streamCancellation": true,
           "throughput": {
             "p50": 126,
@@ -2749,7 +2749,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7709807940778487,
+          "cacheHitRate": 0.7701465248958494,
           "streamCancellation": true,
           "throughput": {
             "p50": 96,
@@ -2771,7 +2771,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9004042235980568,
+          "cacheHitRate": 0.900525191602348,
           "streamCancellation": true,
           "throughput": {
             "p50": 121,
@@ -2793,7 +2793,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7857159813255165,
+          "cacheHitRate": 0.7867196210476441,
           "streamCancellation": true,
           "throughput": {
             "p50": 133,
@@ -2815,7 +2815,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.6782317824312406,
+          "cacheHitRate": 0.6800553296163506,
           "streamCancellation": true,
           "throughput": {
             "p50": 171,
@@ -2837,7 +2837,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9228266513690327,
+          "cacheHitRate": 0.9224185413235607,
           "streamCancellation": false,
           "throughput": {
             "p50": 119,
@@ -2859,7 +2859,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8327365152394374,
+          "cacheHitRate": 0.8325342562494197,
           "streamCancellation": true,
           "throughput": {
             "p50": 111,
@@ -2881,7 +2881,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9068028375910613,
+          "cacheHitRate": 0.9069361649765392,
           "streamCancellation": true,
           "throughput": {
             "p50": 220,
@@ -2903,7 +2903,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8740719741173749,
+          "cacheHitRate": 0.8736482789892485,
           "streamCancellation": true,
           "throughput": {
             "p50": 120,
@@ -2925,7 +2925,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8481250891442038,
+          "cacheHitRate": 0.8477360394358388,
           "streamCancellation": false,
           "throughput": {
             "p50": 99,
@@ -2947,7 +2947,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.46426069805118075,
+          "cacheHitRate": 0.46219287792629016,
           "streamCancellation": true,
           "throughput": {
             "p50": 48,
@@ -2969,7 +2969,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8351416051834022,
+          "cacheHitRate": 0.8354184166508092,
           "streamCancellation": false,
           "throughput": {
             "p50": 134,
@@ -2991,7 +2991,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.7555859502663471,
+          "cacheHitRate": 0.7554834289821543,
           "streamCancellation": false,
           "throughput": {
             "p50": 147,
@@ -3013,7 +3013,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.31159727215486377,
+          "cacheHitRate": 0.3115911809659671,
           "streamCancellation": false,
           "throughput": {
             "p50": 75,
@@ -3035,7 +3035,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9023707753192618,
+          "cacheHitRate": 0.9026268639127207,
           "streamCancellation": true,
           "throughput": {
             "p50": 125,
@@ -3057,7 +3057,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7412191345062253,
+          "cacheHitRate": 0.7416746143538283,
           "streamCancellation": true,
           "throughput": {
             "p50": 118,
@@ -3079,7 +3079,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.8484184599741132,
+          "cacheHitRate": 0.848979979885688,
           "streamCancellation": true,
           "throughput": {
             "p50": 114,
@@ -3101,7 +3101,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8385225120709013,
+          "cacheHitRate": 0.8385445227856535,
           "streamCancellation": true,
           "throughput": {
             "p50": 170,
@@ -3123,7 +3123,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8098950236985972,
+          "cacheHitRate": 0.8092547454960731,
           "streamCancellation": true,
           "throughput": {
             "p50": 133,
@@ -3145,7 +3145,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7695110445771562,
+          "cacheHitRate": 0.7703263558822611,
           "streamCancellation": true,
           "throughput": {
             "p50": 125,
@@ -3167,7 +3167,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8856404566414153,
+          "cacheHitRate": 0.8855784142024419,
           "streamCancellation": true,
           "throughput": {
             "p50": 131,
@@ -3189,7 +3189,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.5564706270064669,
+          "cacheHitRate": 0.5577046671075516,
           "streamCancellation": true,
           "throughput": {
             "p50": 37,
@@ -3211,7 +3211,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9165770581307285,
+          "cacheHitRate": 0.9164886802559575,
           "streamCancellation": true,
           "throughput": {
             "p50": 65,
@@ -3233,7 +3233,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.3802813073383728,
+          "cacheHitRate": 0.37954996495483506,
           "streamCancellation": true,
           "throughput": {
             "p50": 52,
@@ -3255,7 +3255,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9021642631556448,
+          "cacheHitRate": 0.902176328527508,
           "streamCancellation": true,
           "throughput": {
             "p50": 182,
@@ -3277,7 +3277,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.22410521534743486,
+          "cacheHitRate": 0.22152289313996273,
           "streamCancellation": true,
           "throughput": {
             "p50": 20,
@@ -3299,7 +3299,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.838202447427118,
+          "cacheHitRate": 0.8391026606982517,
           "streamCancellation": true,
           "throughput": {
             "p50": 134,
@@ -3329,13 +3329,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9207714037394599,
+          "cacheHitRate": 0.9198325510533306,
           "streamCancellation": true,
           "throughput": {
-            "p50": 74,
-            "p75": 55,
-            "p90": 37,
-            "p95": 27,
+            "p50": 72,
+            "p75": 54,
+            "p90": 35,
+            "p95": 26,
             "p99": 12
           }
         },
@@ -3351,14 +3351,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9159710180837423,
+          "cacheHitRate": 0.9150132830637648,
           "streamCancellation": true,
           "throughput": {
-            "p50": 84,
-            "p75": 67,
-            "p90": 48,
-            "p95": 36,
-            "p99": 22
+            "p50": 82,
+            "p75": 65,
+            "p90": 47,
+            "p95": 35,
+            "p99": 21
           }
         },
         {
@@ -3388,14 +3388,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.6562403945681795,
+          "cacheHitRate": 0.6548971115029064,
           "streamCancellation": false,
           "throughput": {
-            "p50": 38,
+            "p50": 37,
             "p75": 32,
-            "p90": 26,
-            "p95": 23,
-            "p99": 15
+            "p90": 25,
+            "p95": 22,
+            "p99": 13
           }
         },
         {
@@ -3410,13 +3410,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8578188796364291,
+          "cacheHitRate": 0.854104361537208,
           "streamCancellation": true,
           "throughput": {
-            "p50": 21,
-            "p75": 11,
+            "p50": 22,
+            "p75": 12,
             "p90": 7,
-            "p95": 5,
+            "p95": 6,
             "p99": 4
           }
         },
@@ -3432,13 +3432,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "logs",
-          "cacheHitRate": 0.9125868552834514,
+          "cacheHitRate": 0.9122779262960762,
           "streamCancellation": false,
           "throughput": {
             "p50": 44,
             "p75": 36,
-            "p90": 27,
-            "p95": 20,
+            "p90": 28,
+            "p95": 21,
             "p99": 10
           }
         },
@@ -3469,13 +3469,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.4891704180094804,
+          "cacheHitRate": 0.4792240940228513,
           "streamCancellation": true,
           "throughput": {
             "p50": 21,
             "p75": 17,
             "p90": 14,
-            "p95": 12.3,
+            "p95": 12,
             "p99": 9
           }
         },
@@ -3491,14 +3491,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9212384372616319,
+          "cacheHitRate": 0.9207102699373678,
           "streamCancellation": true,
           "throughput": {
             "p50": 93,
-            "p75": 65,
+            "p75": 64,
             "p90": 35,
-            "p95": 25,
-            "p99": 13
+            "p95": 24,
+            "p99": 12
           }
         },
         {
@@ -3513,13 +3513,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9400001172597173,
+          "cacheHitRate": 0.9399142719594326,
           "streamCancellation": true,
           "throughput": {
             "p50": 36,
             "p75": 24,
-            "p90": 14.4,
-            "p95": 11,
+            "p90": 14,
+            "p95": 9.35,
             "p99": 6
           }
         },
@@ -3535,12 +3535,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.8870974000009281,
+          "cacheHitRate": 0.8824044347032868,
           "streamCancellation": true,
           "throughput": {
-            "p50": 36,
-            "p75": 26,
-            "p90": 20,
+            "p50": 34,
+            "p75": 25,
+            "p90": 19.1,
             "p95": 16,
             "p99": 10
           }
@@ -3557,13 +3557,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.6892598618378437,
+          "cacheHitRate": 0.6804639250978486,
           "streamCancellation": true,
           "throughput": {
-            "p50": 5,
-            "p75": 2,
+            "p50": 4,
+            "p75": 1,
             "p90": 1,
-            "p95": 1,
+            "p95": 0,
             "p99": 0
           }
         },
@@ -3579,13 +3579,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8550025473781591,
+          "cacheHitRate": 0.8513038789663996,
           "streamCancellation": true,
           "throughput": {
-            "p50": 41,
+            "p50": 40,
             "p75": 31,
-            "p90": 19,
-            "p95": 14,
+            "p90": 20,
+            "p95": 15,
             "p99": 9
           }
         },
@@ -3601,13 +3601,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8737691957859458,
+          "cacheHitRate": 0.8700819269281085,
           "streamCancellation": true,
           "throughput": {
-            "p50": 19,
+            "p50": 18,
             "p75": 16,
-            "p90": 13,
-            "p95": 11,
+            "p90": 12,
+            "p95": 9.95,
             "p99": 6
           }
         },
@@ -3623,14 +3623,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7894167331201228,
+          "cacheHitRate": 0.7853927425331401,
           "streamCancellation": true,
           "throughput": {
-            "p50": 41,
+            "p50": 39,
             "p75": 26,
-            "p90": 18,
-            "p95": 14,
-            "p99": 9
+            "p90": 17,
+            "p95": 13,
+            "p99": 8
           }
         },
         {
@@ -3645,12 +3645,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8619618435196373,
+          "cacheHitRate": 0.8579210446120116,
           "streamCancellation": false,
           "throughput": {
-            "p50": 39,
-            "p75": 23,
-            "p90": 13,
+            "p50": 38,
+            "p75": 24,
+            "p90": 14,
             "p95": 10,
             "p99": 7
           }
@@ -3667,14 +3667,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.925595572635626,
+          "cacheHitRate": 0.9253502428776839,
           "streamCancellation": false,
           "throughput": {
-            "p50": 74,
-            "p75": 56,
-            "p90": 36.4,
-            "p95": 26,
-            "p99": 9.84
+            "p50": 71,
+            "p75": 52,
+            "p90": 35,
+            "p95": 24,
+            "p99": 9.14
           }
         },
         {
@@ -3689,14 +3689,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.5569883154003679,
+          "cacheHitRate": 0.5386425129653628,
           "streamCancellation": false,
           "throughput": {
-            "p50": 38,
-            "p75": 30,
-            "p90": 20,
-            "p95": 14,
-            "p99": 8
+            "p50": 37,
+            "p75": 28,
+            "p90": 18,
+            "p95": 13,
+            "p99": 7
           }
         },
         {
@@ -3711,14 +3711,14 @@ window.OPEN_MODEL_DATA = {
           "status": -2,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9419666087041072,
+          "cacheHitRate": 0.9417761606863155,
           "streamCancellation": true,
           "throughput": {
-            "p50": 16,
-            "p75": 12,
-            "p90": 7,
-            "p95": 5,
-            "p99": 2.11
+            "p50": 15,
+            "p75": 11,
+            "p90": 6.9,
+            "p95": 4,
+            "p99": 1.59
           }
         },
         {
@@ -3733,13 +3733,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.818177837147343,
+          "cacheHitRate": 0.8139551204594173,
           "streamCancellation": false,
           "throughput": {
-            "p50": 67,
-            "p75": 51,
-            "p90": 31,
-            "p95": 22.85,
+            "p50": 66,
+            "p75": 50,
+            "p90": 30,
+            "p95": 20,
             "p99": 8
           }
         },
@@ -3755,12 +3755,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7541345707682012,
+          "cacheHitRate": 0.7480936231086558,
           "streamCancellation": true,
           "throughput": {
-            "p50": 20,
+            "p50": 19,
             "p75": 15,
-            "p90": 12,
+            "p90": 11,
             "p95": 9,
             "p99": 5
           }
@@ -3777,14 +3777,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.7652729531564532,
+          "cacheHitRate": 0.7580970503818218,
           "streamCancellation": true,
           "throughput": {
-            "p50": 63,
-            "p75": 48,
+            "p50": 61,
+            "p75": 47,
             "p90": 33,
             "p95": 25,
-            "p99": 15.91
+            "p99": 15
           }
         },
         {
@@ -3799,14 +3799,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.08984990771389419,
+          "cacheHitRate": 0.08464559150666967,
           "streamCancellation": true,
           "throughput": {
-            "p50": 32,
+            "p50": 31,
             "p75": 27,
             "p90": 21,
             "p95": 17,
-            "p99": 12
+            "p99": 11
           }
         },
         {
@@ -3821,10 +3821,10 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "logs",
-          "cacheHitRate": 0.9290187653193559,
+          "cacheHitRate": 0.9291339806555093,
           "streamCancellation": true,
           "throughput": {
-            "p50": 19,
+            "p50": 21,
             "p75": 11,
             "p90": 8,
             "p95": 7,
@@ -3843,13 +3843,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.9373401730537788,
+          "cacheHitRate": 0.9367878584442351,
           "streamCancellation": false,
           "throughput": {
-            "p50": 52,
-            "p75": 41,
-            "p90": 29,
-            "p95": 20.4,
+            "p50": 49,
+            "p75": 37.75,
+            "p90": 27.1,
+            "p95": 19,
             "p99": 15
           }
         },
@@ -3865,14 +3865,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7840235236292741,
+          "cacheHitRate": 0.7843525078335982,
           "streamCancellation": true,
           "throughput": {
-            "p50": 59,
+            "p50": 58,
             "p75": 47,
-            "p90": 30,
-            "p95": 21,
-            "p99": 7
+            "p90": 32,
+            "p95": 23,
+            "p99": 10
           }
         },
         {
@@ -3887,14 +3887,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9434257022933892,
+          "cacheHitRate": 0.9431686074782989,
           "streamCancellation": true,
           "throughput": {
-            "p50": 79,
-            "p75": 51,
-            "p90": 22,
-            "p95": 12,
-            "p99": 4
+            "p50": 81,
+            "p75": 54,
+            "p90": 24,
+            "p95": 13,
+            "p99": 5
           }
         },
         {
@@ -3909,14 +3909,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.94435855568244,
+          "cacheHitRate": 0.9442183583529499,
           "streamCancellation": true,
           "throughput": {
-            "p50": 72,
-            "p75": 44,
-            "p90": 20,
-            "p95": 12,
-            "p99": 4.33
+            "p50": 78,
+            "p75": 52,
+            "p90": 24,
+            "p95": 14,
+            "p99": 5
           }
         },
         {
@@ -3931,14 +3931,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.6681300910505809,
+          "cacheHitRate": 0.680103569831237,
           "streamCancellation": false,
           "throughput": {
-            "p50": 71,
-            "p75": 49,
+            "p50": 70,
+            "p75": 48,
             "p90": 29,
-            "p95": 21.1,
-            "p99": 11.82
+            "p95": 22.9,
+            "p99": 12.18
           },
           "write": 5
         },
@@ -3954,7 +3954,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "logs",
-          "cacheHitRate": 0.9181518524637694,
+          "cacheHitRate": 0.9181423859980887,
           "streamCancellation": true,
           "throughput": {
             "p50": 61,
@@ -3976,14 +3976,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.934539549954019,
+          "cacheHitRate": 0.9342910137409325,
           "streamCancellation": false,
           "throughput": {
-            "p50": 104,
-            "p75": 82,
-            "p90": 59,
-            "p95": 46,
-            "p99": 24
+            "p50": 105,
+            "p75": 83,
+            "p90": 60,
+            "p95": 47,
+            "p99": 25
           },
           "write": 5.5
         },
@@ -3999,14 +3999,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.9322532733414131,
+          "cacheHitRate": 0.9328773420776563,
           "streamCancellation": false,
           "throughput": {
-            "p50": 45,
-            "p75": 28,
-            "p90": 19,
-            "p95": 14,
-            "p99": 9.57
+            "p50": 59,
+            "p75": 38,
+            "p90": 22.7,
+            "p95": 19,
+            "p99": 13.17
           }
         },
         {
@@ -4021,14 +4021,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8544088116747935,
+          "cacheHitRate": 0.854385177612886,
           "streamCancellation": true,
           "throughput": {
-            "p50": 55,
+            "p50": 56,
             "p75": 33,
-            "p90": 17,
-            "p95": 14,
-            "p99": 7
+            "p90": 18,
+            "p95": 13,
+            "p99": 6
           }
         }
       ]
@@ -4051,14 +4051,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.6357539719048624,
+          "cacheHitRate": 0.637866448705804,
           "streamCancellation": false,
           "throughput": {
-            "p50": 185,
-            "p75": 124,
-            "p90": 105,
-            "p95": 86,
-            "p99": 48
+            "p50": 184,
+            "p75": 123,
+            "p90": 103,
+            "p95": 80,
+            "p99": 39.91
           }
         },
         {
@@ -4073,13 +4073,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.8659334386092746,
+          "cacheHitRate": 0.8667405435312879,
           "streamCancellation": true,
           "throughput": {
-            "p50": 213,
-            "p75": 154,
-            "p90": 104,
-            "p95": 73,
+            "p50": 210,
+            "p75": 152,
+            "p90": 102.9,
+            "p95": 70,
             "p99": 29
           }
         },
@@ -4095,14 +4095,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.34989700089305253,
+          "cacheHitRate": 0.35001164926706224,
           "streamCancellation": true,
           "throughput": {
-            "p50": 116,
-            "p75": 98,
-            "p90": 86,
-            "p95": 79,
-            "p99": 47
+            "p50": 115,
+            "p75": 96,
+            "p90": 82,
+            "p95": 59,
+            "p99": 18
           }
         },
         {
@@ -4117,7 +4117,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7824459146628081,
+          "cacheHitRate": 0.782436831043559,
           "streamCancellation": true,
           "throughput": {
             "p50": 61,
@@ -4139,14 +4139,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9213862774809197,
+          "cacheHitRate": 0.9214209814382824,
           "streamCancellation": true,
           "throughput": {
-            "p50": 182,
-            "p75": 140,
-            "p90": 78.5,
-            "p95": 59.75,
-            "p99": 38.75
+            "p50": 183,
+            "p75": 116,
+            "p90": 76.2,
+            "p95": 56.2,
+            "p99": 40.76
           }
         },
         {
@@ -4161,14 +4161,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.48956307963516876,
+          "cacheHitRate": 0.4904538467150442,
           "streamCancellation": false,
           "throughput": {
-            "p50": 185.5,
-            "p75": 143,
-            "p90": 112,
-            "p95": 97,
-            "p99": 75.09
+            "p50": 164,
+            "p75": 124,
+            "p90": 98,
+            "p95": 83.2,
+            "p99": 55.88
           }
         },
         {
@@ -4183,7 +4183,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.2546546805439099,
+          "cacheHitRate": 0.2545583775715176,
           "streamCancellation": false,
           "throughput": {
             "p50": 59,
@@ -4205,11 +4205,11 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.6101264379922889,
+          "cacheHitRate": 0.6098256979634175,
           "streamCancellation": true,
           "throughput": {
             "p50": 87,
-            "p75": 27,
+            "p75": 26,
             "p90": 13,
             "p95": 9,
             "p99": 4
@@ -4227,14 +4227,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8277376962877666,
+          "cacheHitRate": 0.8302901609503823,
           "streamCancellation": true,
           "throughput": {
             "p50": 179,
-            "p75": 113,
-            "p90": 73,
-            "p95": 50.3,
-            "p99": 22.06
+            "p75": 120,
+            "p90": 78,
+            "p95": 56,
+            "p99": 23
           }
         },
         {
@@ -4249,14 +4249,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7895637168763688,
+          "cacheHitRate": 0.7889922516980703,
           "streamCancellation": true,
           "throughput": {
             "p50": 67,
             "p75": 46,
             "p90": 31,
             "p95": 23,
-            "p99": 8
+            "p99": 8.3
           }
         },
         {
@@ -4271,14 +4271,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.4269973878171857,
+          "cacheHitRate": 0.42720150911644805,
           "streamCancellation": true,
           "throughput": {
-            "p50": 136,
-            "p75": 104,
-            "p90": 79.7,
-            "p95": 64.7,
-            "p99": 12.85
+            "p50": 141,
+            "p75": 105,
+            "p90": 80,
+            "p95": 59,
+            "p99": 18.2
           }
         }
       ]
@@ -4307,7 +4307,7 @@ window.OPEN_MODEL_DATA = {
             "p50": 38,
             "p75": 28,
             "p90": 20,
-            "p95": 15,
+            "p95": 14,
             "p99": 6
           }
         }
@@ -4331,7 +4331,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8044008279471859,
+          "cacheHitRate": 0.7970370868135692,
           "streamCancellation": true,
           "throughput": {
             "p50": 24,
@@ -4353,7 +4353,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8476824084917421,
+          "cacheHitRate": 0.8466303623196398,
           "streamCancellation": true,
           "throughput": {
             "p50": 74,
@@ -4375,7 +4375,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.910025286692602,
+          "cacheHitRate": 0.9100132041132258,
           "streamCancellation": true,
           "throughput": {
             "p50": 85,
@@ -4397,7 +4397,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9295063260366209,
+          "cacheHitRate": 0.9301744439511168,
           "streamCancellation": true,
           "throughput": {
             "p50": 82,
@@ -4419,7 +4419,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7737682191456876,
+          "cacheHitRate": 0.7564798875013782,
           "streamCancellation": true,
           "throughput": {
             "p50": 24,
@@ -4441,7 +4441,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7397423101590406,
+          "cacheHitRate": 0.7405773172728433,
           "streamCancellation": true,
           "throughput": {
             "p50": 77,
@@ -4463,7 +4463,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.1438696035151876,
+          "cacheHitRate": 0.14029014446140173,
           "streamCancellation": true,
           "throughput": {
             "p50": 32,
@@ -4485,7 +4485,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.6114486936660914,
+          "cacheHitRate": 0.5939148358500804,
           "streamCancellation": true,
           "throughput": {
             "p50": 7,
@@ -4507,7 +4507,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7813879542204316,
+          "cacheHitRate": 0.7703831693088112,
           "streamCancellation": true,
           "throughput": {
             "p50": 74,
@@ -4529,7 +4529,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8708724977609783,
+          "cacheHitRate": 0.8703443872747493,
           "streamCancellation": true,
           "throughput": {
             "p50": 39,
@@ -4551,7 +4551,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.14689950176086636,
+          "cacheHitRate": 0.1379119024569644,
           "streamCancellation": false,
           "throughput": {
             "p50": 51,
@@ -4573,7 +4573,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9095938668538445,
+          "cacheHitRate": 0.9092902109799282,
           "streamCancellation": false,
           "throughput": {
             "p50": 94,
@@ -4595,7 +4595,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9268804843116383,
+          "cacheHitRate": 0.9264425466419687,
           "streamCancellation": true,
           "throughput": {
             "p50": 53,
@@ -4617,7 +4617,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.6983767962104762,
+          "cacheHitRate": 0.695333865320198,
           "streamCancellation": false,
           "throughput": {
             "p50": 52,
@@ -4639,7 +4639,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.11732952492706122,
+          "cacheHitRate": 0.11740362299742366,
           "streamCancellation": true,
           "throughput": {
             "p50": 13.5,
@@ -4661,7 +4661,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.20214491994856548,
+          "cacheHitRate": 0.19234454032332465,
           "streamCancellation": true,
           "throughput": {
             "p50": 48,
@@ -4683,7 +4683,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.6934547641220731,
+          "cacheHitRate": 0.6982057047015502,
           "streamCancellation": false,
           "throughput": {
             "p50": 186,
@@ -4705,7 +4705,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9000321211027087,
+          "cacheHitRate": 0.9001611707789595,
           "streamCancellation": true,
           "throughput": {
             "p50": 110,
@@ -4742,7 +4742,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7402920514810872,
+          "cacheHitRate": 0.7417294536329903,
           "streamCancellation": false,
           "throughput": {
             "p50": 70,
@@ -4764,7 +4764,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9100392648228153,
+          "cacheHitRate": 0.9095498761434962,
           "streamCancellation": true,
           "throughput": {
             "p50": 97,
@@ -4786,7 +4786,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9155480665916536,
+          "cacheHitRate": 0.9160473794657041,
           "streamCancellation": false,
           "throughput": {
             "p50": 108,
@@ -4808,7 +4808,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9125400242029509,
+          "cacheHitRate": 0.9126616893278737,
           "streamCancellation": true,
           "throughput": {
             "p50": 78,
@@ -4844,7 +4844,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7110325870550666,
+          "cacheHitRate": 0.7061590780960405,
           "streamCancellation": false,
           "throughput": {
             "p50": 87,
@@ -4866,7 +4866,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.49619150456273875,
+          "cacheHitRate": 0.49605372192345387,
           "streamCancellation": true,
           "throughput": {
             "p50": 50,
@@ -4888,7 +4888,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.7252760330994745,
+          "cacheHitRate": 0.7229497365784562,
           "streamCancellation": false,
           "throughput": {
             "p50": 52,
@@ -4910,7 +4910,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9030329384438213,
+          "cacheHitRate": 0.9016636733263989,
           "streamCancellation": true,
           "throughput": {
             "p50": 62,
@@ -4932,7 +4932,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.6236376944039147,
+          "cacheHitRate": 0.6246113514389566,
           "streamCancellation": true,
           "throughput": {
             "p50": 70,
@@ -4954,7 +4954,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7432611123017212,
+          "cacheHitRate": 0.7458809609778224,
           "streamCancellation": false,
           "throughput": {
             "p50": 109,
@@ -4976,7 +4976,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.42278232369971797,
+          "cacheHitRate": 0.41604925717381386,
           "streamCancellation": true,
           "throughput": {
             "p50": 69,
@@ -4998,7 +4998,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.06748825505702,
+          "cacheHitRate": 0.06743046618242375,
           "streamCancellation": false,
           "throughput": {
             "p50": 51,
@@ -5020,7 +5020,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.8986120605994881,
+          "cacheHitRate": 0.8986220749819065,
           "streamCancellation": false,
           "throughput": {
             "p50": 73,
@@ -5042,7 +5042,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9044576363885107,
+          "cacheHitRate": 0.9043711336955149,
           "streamCancellation": true,
           "throughput": {
             "p50": 78.5,
@@ -5064,7 +5064,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.6229483619571612,
+          "cacheHitRate": 0.6225057110712439,
           "streamCancellation": true,
           "throughput": {
             "p50": 113,
@@ -5086,7 +5086,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9681041620992767,
+          "cacheHitRate": 0.9679386644039021,
           "streamCancellation": true,
           "throughput": {
             "p50": 100,
@@ -5108,7 +5108,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8082928865066751,
+          "cacheHitRate": 0.8086343148001374,
           "streamCancellation": true,
           "throughput": {
             "p50": 123,
@@ -5130,7 +5130,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8857310280473653,
+          "cacheHitRate": 0.8849421316132975,
           "streamCancellation": true,
           "throughput": {
             "p50": 115,
@@ -5152,7 +5152,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.928931872154832,
+          "cacheHitRate": 0.9291276928055048,
           "streamCancellation": true,
           "throughput": {
             "p50": 83,
@@ -5174,7 +5174,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9142153668981543,
+          "cacheHitRate": 0.9141700812349626,
           "streamCancellation": true,
           "throughput": {
             "p50": 76,
@@ -5196,7 +5196,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9154942099750837,
+          "cacheHitRate": 0.9157650197248607,
           "streamCancellation": true,
           "throughput": {
             "p50": 55,
@@ -5218,7 +5218,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8206345778502223,
+          "cacheHitRate": 0.8200213466670622,
           "streamCancellation": true,
           "throughput": {
             "p50": 100,
@@ -5240,7 +5240,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9782710818443895,
+          "cacheHitRate": 0.9782977705693411,
           "streamCancellation": false,
           "throughput": {
             "p50": 85,
@@ -5262,7 +5262,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9846761119620323,
+          "cacheHitRate": 0.9845508203803521,
           "streamCancellation": false,
           "throughput": {
             "p50": 62,
@@ -5285,7 +5285,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.8698496765903434,
+          "cacheHitRate": 0.869830194585287,
           "streamCancellation": false,
           "throughput": {
             "p50": 99,
@@ -5307,7 +5307,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.6671790748622595,
+          "cacheHitRate": 0.6646679942688039,
           "streamCancellation": true,
           "throughput": {
             "p50": 67,
@@ -5329,7 +5329,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9376946975545339,
+          "cacheHitRate": 0.9372715426604007,
           "streamCancellation": true,
           "throughput": {
             "p50": 130.5,
@@ -5351,7 +5351,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8921142745898114,
+          "cacheHitRate": 0.892096135964448,
           "streamCancellation": true,
           "throughput": {
             "p50": 141,
@@ -5373,7 +5373,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7274764058142139,
+          "cacheHitRate": 0.7285850441123431,
           "streamCancellation": true,
           "throughput": {
             "p50": 90,
@@ -5395,7 +5395,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8699031360784021,
+          "cacheHitRate": 0.8688284765320633,
           "streamCancellation": true,
           "throughput": {
             "p50": 215,
@@ -5417,7 +5417,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8422552495036666,
+          "cacheHitRate": 0.8420479339593637,
           "streamCancellation": true,
           "throughput": {
             "p50": 205,
@@ -5447,7 +5447,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.9034641526868114,
+          "cacheHitRate": 0.9032289068274356,
           "streamCancellation": true,
           "throughput": {
             "p50": 96,
@@ -5507,7 +5507,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.7902456457702128,
+          "cacheHitRate": 0.7900566498259439,
           "streamCancellation": true,
           "throughput": {
             "p50": 100,
@@ -5529,7 +5529,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.5859496617935328,
+          "cacheHitRate": 0.585557106464439,
           "streamCancellation": true,
           "throughput": {
             "p50": 97,
@@ -5566,7 +5566,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5288488676123908,
+          "cacheHitRate": 0.5283353621109103,
           "streamCancellation": true,
           "throughput": {
             "p50": 67,
@@ -5588,7 +5588,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8018883797362237,
+          "cacheHitRate": 0.8010351634068317,
           "streamCancellation": true,
           "throughput": {
             "p50": 160,
@@ -5610,7 +5610,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8578056882284228,
+          "cacheHitRate": 0.8576307509292602,
           "streamCancellation": true,
           "throughput": {
             "p50": 106,
@@ -5632,7 +5632,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5857673436025798,
+          "cacheHitRate": 0.5859473079894881,
           "streamCancellation": true,
           "throughput": {
             "p50": 106,
@@ -5654,7 +5654,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6924927814010198,
+          "cacheHitRate": 0.6905314365216627,
           "streamCancellation": true,
           "throughput": {
             "p50": 147,
@@ -5676,7 +5676,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8074096672067813,
+          "cacheHitRate": 0.8124243819979877,
           "streamCancellation": true,
           "throughput": {
             "p50": 155,
@@ -5698,7 +5698,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.5262451058953423,
+          "cacheHitRate": 0.5251792487476411,
           "streamCancellation": true,
           "throughput": {
             "p50": 140,
@@ -5720,7 +5720,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5936589770681734,
+          "cacheHitRate": 0.592267693567065,
           "streamCancellation": true,
           "throughput": {
             "p50": 163,
@@ -5742,7 +5742,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp32",
           "privacy": "private",
-          "cacheHitRate": 0.6279411825730281,
+          "cacheHitRate": 0.6240501469330452,
           "streamCancellation": true,
           "throughput": {
             "p50": 151,
@@ -5764,7 +5764,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8086002823043648,
+          "cacheHitRate": 0.8088912648057942,
           "streamCancellation": true,
           "throughput": {
             "p50": 161,
@@ -5786,7 +5786,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6135272177709191,
+          "cacheHitRate": 0.6122140020016502,
           "streamCancellation": true,
           "throughput": {
             "p50": 92,
@@ -5808,7 +5808,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9170142561459816,
+          "cacheHitRate": 0.916618774817994,
           "streamCancellation": false,
           "throughput": {
             "p50": 46.5,
@@ -5830,7 +5830,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.819069235210553,
+          "cacheHitRate": 0.8191577965199696,
           "streamCancellation": false,
           "throughput": {
             "p50": 136,
@@ -5852,7 +5852,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.31595927678812286,
+          "cacheHitRate": 0.3179874708061861,
           "streamCancellation": true,
           "throughput": {
             "p50": 94,
@@ -5874,7 +5874,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5648987011904548,
+          "cacheHitRate": 0.5641755517689665,
           "streamCancellation": true,
           "throughput": {
             "p50": 47,
@@ -5896,7 +5896,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7149422807630359,
+          "cacheHitRate": 0.7147096217855796,
           "streamCancellation": true,
           "throughput": {
             "p50": 44,
@@ -5918,7 +5918,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.622995831523736,
+          "cacheHitRate": 0.6207150257081105,
           "streamCancellation": true,
           "throughput": {
             "p50": 83,
@@ -5940,7 +5940,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.891941159845073,
+          "cacheHitRate": 0.887074162233827,
           "streamCancellation": false,
           "throughput": {
             "p50": 133.5,
@@ -5982,7 +5982,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.8696455497833048,
+          "cacheHitRate": 0.8689054305979317,
           "streamCancellation": false,
           "throughput": {
             "p50": 115,
@@ -6024,7 +6024,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9620253258319111,
+          "cacheHitRate": 0.9619120356933014,
           "streamCancellation": false,
           "throughput": {
             "p50": 40.5,
@@ -6046,7 +6046,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.46887843165038484,
+          "cacheHitRate": 0.46878896181002583,
           "streamCancellation": true,
           "throughput": {
             "p50": 60,
@@ -6068,7 +6068,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.4807594481608549,
+          "cacheHitRate": 0.48411616161955595,
           "streamCancellation": true,
           "throughput": {
             "p50": 39,
@@ -6098,14 +6098,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7552568543119693,
+          "cacheHitRate": 0.7552882444855058,
           "streamCancellation": true,
           "throughput": {
-            "p50": 170,
-            "p75": 104,
-            "p90": 62,
+            "p50": 168,
+            "p75": 102,
+            "p90": 60,
             "p95": 45,
-            "p99": 28
+            "p99": 26
           }
         },
         {
@@ -6120,13 +6120,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.7150545414759721,
+          "cacheHitRate": 0.7141733954936956,
           "streamCancellation": true,
           "throughput": {
-            "p50": 85,
-            "p75": 71,
-            "p90": 57,
-            "p95": 50,
+            "p50": 84,
+            "p75": 70,
+            "p90": 56,
+            "p95": 49,
             "p99": 38
           }
         },
@@ -6142,7 +6142,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.6509593115156013,
+          "cacheHitRate": 0.6513310099182407,
           "streamCancellation": true,
           "throughput": {
             "p50": 59,
@@ -6164,7 +6164,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.5543853201136751,
+          "cacheHitRate": 0.5564460078743577,
           "streamCancellation": true,
           "throughput": {
             "p50": 5,
@@ -6186,7 +6186,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6500320605014324,
+          "cacheHitRate": 0.6479825409859973,
           "streamCancellation": true,
           "throughput": {
             "p50": 70,
@@ -6208,14 +6208,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5549272682894778,
+          "cacheHitRate": 0.5541791567991066,
           "streamCancellation": true,
           "throughput": {
-            "p50": 64,
-            "p75": 42,
+            "p50": 65,
+            "p75": 43,
             "p90": 29,
             "p95": 23,
-            "p99": 16
+            "p99": 17
           }
         },
         {
@@ -6230,14 +6230,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.6698734341589339,
+          "cacheHitRate": 0.669427652670841,
           "streamCancellation": true,
           "throughput": {
-            "p50": 162,
-            "p75": 121,
+            "p50": 164,
+            "p75": 123,
             "p90": 99,
-            "p95": 87,
-            "p99": 63
+            "p95": 86,
+            "p99": 62.91
           }
         },
         {
@@ -6252,14 +6252,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.656694652275197,
+          "cacheHitRate": 0.6545545651242219,
           "streamCancellation": false,
           "throughput": {
-            "p50": 103,
-            "p75": 87,
-            "p90": 59.3,
-            "p95": 50,
-            "p99": 35
+            "p50": 104,
+            "p75": 90,
+            "p90": 57,
+            "p95": 48,
+            "p99": 33.42
           }
         },
         {
@@ -6274,14 +6274,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5466427022924513,
+          "cacheHitRate": 0.5470785987439172,
           "streamCancellation": true,
           "throughput": {
-            "p50": 60,
-            "p75": 45,
-            "p90": 31,
-            "p95": 25,
-            "p99": 18
+            "p50": 62,
+            "p75": 46,
+            "p90": 32,
+            "p95": 26,
+            "p99": 18.64
           }
         },
         {
@@ -6296,11 +6296,11 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.4044309977930387,
+          "cacheHitRate": 0.4028288478567891,
           "streamCancellation": true,
           "throughput": {
-            "p50": 50,
-            "p75": 34,
+            "p50": 51,
+            "p75": 35,
             "p90": 23,
             "p95": 19,
             "p99": 14
@@ -6318,14 +6318,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7349605511019736,
+          "cacheHitRate": 0.7348224627837565,
           "streamCancellation": true,
           "throughput": {
-            "p50": 59,
+            "p50": 58,
             "p75": 41,
             "p90": 29,
             "p95": 22,
-            "p99": 9
+            "p99": 8.91
           }
         },
         {
@@ -6340,13 +6340,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.46061698889642716,
+          "cacheHitRate": 0.462689166519546,
           "streamCancellation": true,
           "throughput": {
             "p50": 111,
-            "p75": 80,
-            "p90": 56,
-            "p95": 46,
+            "p75": 81,
+            "p90": 58,
+            "p95": 47,
             "p99": 29
           }
         },
@@ -6362,14 +6362,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.40018321645536653,
+          "cacheHitRate": 0.3986737478337222,
           "streamCancellation": true,
           "throughput": {
-            "p50": 59,
-            "p75": 44,
-            "p90": 33,
-            "p95": 28,
-            "p99": 21.45
+            "p50": 60,
+            "p75": 48.5,
+            "p90": 34.6,
+            "p95": 31,
+            "p99": 21.78
           }
         },
         {
@@ -6384,14 +6384,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7779663207190513,
+          "cacheHitRate": 0.7767200605968094,
           "streamCancellation": true,
           "throughput": {
             "p50": 117,
-            "p75": 77,
+            "p75": 79,
             "p90": 49,
-            "p95": 40,
-            "p99": 24
+            "p95": 39.1,
+            "p99": 27.08
           }
         }
       ]
@@ -6414,14 +6414,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "logs",
-          "cacheHitRate": 0.147156170541999,
+          "cacheHitRate": 0.1480107907123573,
           "streamCancellation": false,
           "throughput": {
             "p50": 20,
-            "p75": 14,
-            "p90": 10,
+            "p75": 15,
+            "p90": 11,
             "p95": 8,
-            "p99": 4
+            "p99": 4.2
           }
         },
         {
@@ -6436,14 +6436,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7728592296439292,
+          "cacheHitRate": 0.7734803073666978,
           "streamCancellation": true,
           "throughput": {
-            "p50": 73,
-            "p75": 48,
-            "p90": 31,
-            "p95": 21.3,
-            "p99": 9
+            "p50": 68,
+            "p75": 45,
+            "p90": 30,
+            "p95": 21,
+            "p99": 8
           }
         },
         {
@@ -6458,11 +6458,11 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7260772754363781,
+          "cacheHitRate": 0.7275334872240339,
           "streamCancellation": true,
           "throughput": {
-            "p50": 58,
-            "p75": 33,
+            "p50": 65,
+            "p75": 34,
             "p90": 21,
             "p95": 17,
             "p99": 11
@@ -6480,7 +6480,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9586298454505437,
+          "cacheHitRate": 0.9588047235147611,
           "streamCancellation": true,
           "throughput": {
             "p50": 47,
@@ -6502,14 +6502,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7504035390774163,
+          "cacheHitRate": 0.7512984437141617,
           "streamCancellation": true,
           "throughput": {
             "p50": 60,
             "p75": 37,
-            "p90": 17.4,
-            "p95": 11,
-            "p99": 4
+            "p90": 16,
+            "p95": 10,
+            "p99": 5
           }
         },
         {
@@ -6524,12 +6524,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9418617654774353,
+          "cacheHitRate": 0.9419362487391741,
           "streamCancellation": false,
           "throughput": {
             "p50": 33,
-            "p75": 26,
-            "p90": 19,
+            "p75": 27,
+            "p90": 20,
             "p95": 15,
             "p99": 8
           }
@@ -6546,14 +6546,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.25293760742110655,
+          "cacheHitRate": 0.2526910098734862,
           "streamCancellation": true,
           "throughput": {
             "p50": 203,
-            "p75": 109.25,
+            "p75": 110.25,
             "p90": 53,
             "p95": 38,
-            "p99": 7.89
+            "p99": 7.85
           }
         },
         {
@@ -6568,14 +6568,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6991254429179374,
+          "cacheHitRate": 0.7030739920517788,
           "streamCancellation": false,
           "throughput": {
-            "p50": 48,
-            "p75": 26,
-            "p90": 21,
+            "p50": 53,
+            "p75": 27,
+            "p90": 22,
             "p95": 19,
-            "p99": 15.85
+            "p99": 16
           }
         }
       ]
@@ -6598,14 +6598,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "logs",
-          "cacheHitRate": 0.9637820387409035,
+          "cacheHitRate": 0.9636829869727551,
           "streamCancellation": false,
           "throughput": {
-            "p50": 58,
+            "p50": 59,
             "p75": 36,
-            "p90": 21.6,
-            "p95": 16,
-            "p99": 10
+            "p90": 19,
+            "p95": 15,
+            "p99": 9
           }
         },
         {
@@ -6620,14 +6620,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9470299251894494,
+          "cacheHitRate": 0.9467196173927536,
           "streamCancellation": true,
           "throughput": {
-            "p50": 57,
-            "p75": 45,
-            "p90": 34,
+            "p50": 58,
+            "p75": 46,
+            "p90": 35,
             "p95": 27,
-            "p99": 16
+            "p99": 15.07
           }
         },
         {
@@ -6642,14 +6642,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9463170964559923,
+          "cacheHitRate": 0.9460075060985631,
           "streamCancellation": true,
           "throughput": {
-            "p50": 85,
+            "p50": 86,
             "p75": 71,
-            "p90": 57,
-            "p95": 46,
-            "p99": 24.53
+            "p90": 56,
+            "p95": 44,
+            "p99": 20.09
           }
         }
       ]
@@ -6672,7 +6672,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.870007967343242,
+          "cacheHitRate": 0.8699538151622374,
           "streamCancellation": false,
           "throughput": {
             "p50": 63,
@@ -6694,7 +6694,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.8926978561551078,
+          "cacheHitRate": 0.8930788942193779,
           "streamCancellation": false,
           "throughput": {
             "p50": 77,
@@ -6717,7 +6717,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9246689191127687,
+          "cacheHitRate": 0.923572684693827,
           "streamCancellation": true,
           "throughput": {
             "p50": 36,
@@ -6747,14 +6747,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7404623391266534,
+          "cacheHitRate": 0.7400395367443282,
           "streamCancellation": true,
           "throughput": {
             "p50": 107,
             "p75": 86,
-            "p90": 67,
+            "p90": 67.1,
             "p95": 58,
-            "p99": 44
+            "p99": 43
           }
         },
         {
@@ -6769,13 +6769,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8823326339925646,
+          "cacheHitRate": 0.8833192547688985,
           "streamCancellation": true,
           "throughput": {
-            "p50": 163,
-            "p75": 124,
-            "p90": 85,
-            "p95": 59,
+            "p50": 162,
+            "p75": 125,
+            "p90": 86,
+            "p95": 60,
             "p99": 27
           }
         },
@@ -6791,13 +6791,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8290534471955336,
+          "cacheHitRate": 0.8291409294424119,
           "streamCancellation": true,
           "throughput": {
             "p50": 58,
             "p75": 52,
             "p90": 44,
-            "p95": 38,
+            "p95": 37,
             "p99": 24
           }
         },
@@ -6813,14 +6813,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.906547470506699,
+          "cacheHitRate": 0.9062288847841676,
           "streamCancellation": true,
           "throughput": {
-            "p50": 155,
-            "p75": 118.5,
-            "p90": 82.2,
-            "p95": 61.2,
-            "p99": 32.64
+            "p50": 150,
+            "p75": 118,
+            "p90": 83,
+            "p95": 61,
+            "p99": 29.2
           }
         },
         {
@@ -6835,12 +6835,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9059480133165634,
+          "cacheHitRate": 0.9059539944870172,
           "streamCancellation": true,
           "throughput": {
             "p50": 51,
             "p75": 40,
-            "p90": 26,
+            "p90": 27,
             "p95": 21,
             "p99": 12
           }
@@ -6857,13 +6857,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.582981913981285,
+          "cacheHitRate": 0.5822262797769271,
           "streamCancellation": true,
           "throughput": {
             "p50": 58,
             "p75": 42,
             "p90": 28,
-            "p95": 19.25,
+            "p95": 20,
             "p99": 10
           }
         },
@@ -6879,14 +6879,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7621959379348664,
+          "cacheHitRate": 0.761354366015784,
           "streamCancellation": true,
           "throughput": {
             "p50": 43,
             "p75": 27,
-            "p90": 14.5,
-            "p95": 10,
-            "p99": 4
+            "p90": 15.2,
+            "p95": 11,
+            "p99": 4.64
           }
         },
         {
@@ -6901,14 +6901,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7733967078907935,
+          "cacheHitRate": 0.7726669455648915,
           "streamCancellation": true,
           "throughput": {
-            "p50": 217,
-            "p75": 160,
-            "p90": 111,
+            "p50": 222,
+            "p75": 165,
+            "p90": 114,
             "p95": 70,
-            "p99": 50
+            "p99": 51
           }
         },
         {
@@ -6923,14 +6923,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8026437263032226,
+          "cacheHitRate": 0.802297114185818,
           "streamCancellation": true,
           "throughput": {
-            "p50": 78,
-            "p75": 63,
-            "p90": 50.2,
-            "p95": 41,
-            "p99": 30.96
+            "p50": 76,
+            "p75": 61,
+            "p90": 47,
+            "p95": 40,
+            "p99": 29
           }
         },
         {
@@ -6945,13 +6945,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.817716464250822,
+          "cacheHitRate": 0.8176298134380908,
           "streamCancellation": false,
           "throughput": {
             "p50": 67,
-            "p75": 62,
+            "p75": 61,
             "p90": 57,
-            "p95": 54,
+            "p95": 53,
             "p99": 47
           }
         },
@@ -6967,14 +6967,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8126244256177202,
+          "cacheHitRate": 0.8141452902527356,
           "streamCancellation": true,
           "throughput": {
             "p50": 99,
-            "p75": 76,
+            "p75": 75,
             "p90": 55,
-            "p95": 46,
-            "p99": 24.2
+            "p95": 44.35,
+            "p99": 24.87
           }
         },
         {
@@ -6989,14 +6989,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.6575098669863625,
+          "cacheHitRate": 0.6571540042720635,
           "streamCancellation": true,
           "throughput": {
             "p50": 90,
-            "p75": 83,
-            "p90": 76,
-            "p95": 70.6,
-            "p99": 26.72
+            "p75": 82,
+            "p90": 73.5,
+            "p95": 68.25,
+            "p99": 26.85
           }
         },
         {
@@ -7011,14 +7011,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.6406457727257775,
+          "cacheHitRate": 0.6400067474862022,
           "streamCancellation": true,
           "throughput": {
             "p50": 60,
             "p75": 36,
             "p90": 22,
             "p95": 15,
-            "p99": 7.48
+            "p99": 7.46
           }
         },
         {
@@ -7033,14 +7033,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.6309234024615584,
+          "cacheHitRate": 0.6300438936361602,
           "streamCancellation": true,
           "throughput": {
-            "p50": 53.5,
-            "p75": 31.75,
-            "p90": 21.5,
+            "p50": 50,
+            "p75": 28.75,
+            "p90": 20,
             "p95": 14,
-            "p99": 7.9
+            "p99": 7.74
           }
         },
         {
@@ -7055,7 +7055,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8888813933751325,
+          "cacheHitRate": 0.8883183670141331,
           "streamCancellation": false,
           "throughput": {
             "p50": 60,
@@ -7077,7 +7077,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8419043130979048,
+          "cacheHitRate": 0.8411832014392013,
           "streamCancellation": false,
           "throughput": {
             "p50": 58,
@@ -7099,11 +7099,11 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5506056929325812,
+          "cacheHitRate": 0.5491967324605878,
           "streamCancellation": false,
           "throughput": {
-            "p50": 87,
-            "p75": 67,
+            "p50": 88,
+            "p75": 68,
             "p90": 50,
             "p95": 36,
             "p99": 9
@@ -7121,14 +7121,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.6809331017658332,
+          "cacheHitRate": 0.679968133112273,
           "streamCancellation": false,
           "throughput": {
-            "p50": 87.5,
-            "p75": 54.25,
-            "p90": 36.9,
-            "p95": 27.45,
-            "p99": 18.18
+            "p50": 89.5,
+            "p75": 55.25,
+            "p90": 34.5,
+            "p95": 27,
+            "p99": 16.1
           }
         },
         {
@@ -7143,14 +7143,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8422736401512387,
+          "cacheHitRate": 0.8413724227252073,
           "streamCancellation": true,
           "throughput": {
-            "p50": 74.5,
-            "p75": 56,
-            "p90": 39.5,
-            "p95": 31.75,
-            "p99": 18.95
+            "p50": 78.5,
+            "p75": 57.75,
+            "p90": 37.3,
+            "p95": 31.55,
+            "p99": 19.51
           }
         },
         {
@@ -7165,14 +7165,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8450519089190077,
+          "cacheHitRate": 0.8444959489091661,
           "streamCancellation": true,
           "throughput": {
-            "p50": 146,
+            "p50": 147,
             "p75": 120,
             "p90": 96,
             "p95": 83,
-            "p99": 55
+            "p99": 56
           }
         },
         {
@@ -7187,14 +7187,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6125976420050695,
+          "cacheHitRate": 0.6122982717049418,
           "streamCancellation": true,
           "throughput": {
-            "p50": 75,
+            "p50": 74,
             "p75": 60,
-            "p90": 48,
-            "p95": 41,
-            "p99": 31
+            "p90": 47,
+            "p95": 40,
+            "p99": 29.3
           }
         },
         {
@@ -7209,14 +7209,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5307712850074038,
+          "cacheHitRate": 0.5268656152033251,
           "streamCancellation": true,
           "throughput": {
-            "p50": 70,
+            "p50": 71,
             "p75": 54,
             "p90": 41,
-            "p95": 33,
-            "p99": 19.95
+            "p95": 33.95,
+            "p99": 23
           }
         },
         {
@@ -7231,14 +7231,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.552804035026668,
+          "cacheHitRate": 0.5527681956464187,
           "streamCancellation": true,
           "throughput": {
-            "p50": 122.5,
-            "p75": 94,
+            "p50": 123,
+            "p75": 95,
             "p90": 72,
             "p95": 63,
-            "p99": 23.83
+            "p99": 24.4
           }
         },
         {
@@ -7253,14 +7253,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.8422218958515815,
+          "cacheHitRate": 0.8418585010622858,
           "streamCancellation": true,
           "throughput": {
-            "p50": 138,
-            "p75": 110,
+            "p50": 134,
+            "p75": 107,
             "p90": 86,
-            "p95": 73.6,
-            "p99": 50.72
+            "p95": 73.75,
+            "p99": 52.65
           }
         },
         {
@@ -7275,14 +7275,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9341047367159532,
+          "cacheHitRate": 0.9347901292954965,
           "streamCancellation": true,
           "throughput": {
             "p50": 43,
             "p75": 34,
-            "p90": 21,
-            "p95": 16,
-            "p99": 7
+            "p90": 22,
+            "p95": 17,
+            "p99": 6.84
           }
         },
         {
@@ -7319,14 +7319,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.811892259232873,
+          "cacheHitRate": 0.812570772670392,
           "streamCancellation": true,
           "throughput": {
-            "p50": 265,
-            "p75": 182,
-            "p90": 142.5,
-            "p95": 127.75,
-            "p99": 95.95
+            "p50": 257,
+            "p75": 174,
+            "p90": 141,
+            "p95": 127,
+            "p99": 96.3
           }
         },
         {
@@ -7341,14 +7341,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7202182690924398,
+          "cacheHitRate": 0.7188052943901004,
           "streamCancellation": true,
           "throughput": {
-            "p50": 417,
-            "p75": 288,
-            "p90": 189.7,
-            "p95": 157.35,
-            "p99": 107.07
+            "p50": 391,
+            "p75": 270,
+            "p90": 175,
+            "p95": 143.5,
+            "p99": 94
           }
         },
         {
@@ -7363,14 +7363,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8126938354585366,
+          "cacheHitRate": 0.81318038676048,
           "streamCancellation": false,
           "throughput": {
-            "p50": 124,
-            "p75": 102.25,
-            "p90": 60,
-            "p95": 49.9,
-            "p99": 30.91
+            "p50": 120.5,
+            "p75": 100,
+            "p90": 61.5,
+            "p95": 49.75,
+            "p99": 31.15
           }
         }
       ]
@@ -7393,14 +7393,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "logs",
-          "cacheHitRate": 0.289520821599034,
+          "cacheHitRate": 0.29234264668161775,
           "streamCancellation": false,
           "throughput": {
-            "p50": 43,
-            "p75": 28,
+            "p50": 46,
+            "p75": 30,
             "p90": 22,
-            "p95": 16,
-            "p99": 4
+            "p95": 17,
+            "p99": 5.69
           }
         },
         {
@@ -7415,13 +7415,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.7392517589252563,
+          "cacheHitRate": 0.7395038767399176,
           "streamCancellation": true,
           "throughput": {
-            "p50": 38,
-            "p75": 31,
-            "p90": 26,
-            "p95": 23,
+            "p50": 42,
+            "p75": 34,
+            "p90": 28,
+            "p95": 24,
             "p99": 17
           }
         },
@@ -7437,14 +7437,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7620040767279345,
+          "cacheHitRate": 0.7626128582520618,
           "streamCancellation": true,
           "throughput": {
-            "p50": 92,
+            "p50": 95,
             "p75": 50,
-            "p90": 30,
-            "p95": 22,
-            "p99": 10
+            "p90": 31,
+            "p95": 23,
+            "p99": 12
           }
         },
         {
@@ -7459,14 +7459,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6841182231535289,
+          "cacheHitRate": 0.6861106465948736,
           "streamCancellation": true,
           "throughput": {
             "p50": 63,
-            "p75": 53,
+            "p75": 52,
             "p90": 45,
             "p95": 41,
-            "p99": 29.34
+            "p99": 26.84
           }
         },
         {
@@ -7481,14 +7481,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8619140132327879,
+          "cacheHitRate": 0.8621733141078476,
           "streamCancellation": true,
           "throughput": {
-            "p50": 105.5,
-            "p75": 71.25,
-            "p90": 57,
-            "p95": 43.3,
-            "p99": 21.58
+            "p50": 110,
+            "p75": 78.75,
+            "p90": 60.1,
+            "p95": 53,
+            "p99": 27.46
           }
         },
         {
@@ -7503,14 +7503,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6460848750342459,
+          "cacheHitRate": 0.6436269761159769,
           "streamCancellation": false,
           "throughput": {
-            "p50": 199,
-            "p75": 158,
-            "p90": 138,
-            "p95": 126,
-            "p99": 109.32
+            "p50": 202,
+            "p75": 167,
+            "p90": 145.8,
+            "p95": 133.4,
+            "p99": 114.92
           }
         },
         {
@@ -7525,14 +7525,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7351724693813667,
+          "cacheHitRate": 0.7366990201417933,
           "streamCancellation": true,
           "throughput": {
-            "p50": 429.5,
-            "p75": 270,
-            "p90": 160,
-            "p95": 120,
-            "p99": 77
+            "p50": 440,
+            "p75": 284.75,
+            "p90": 167,
+            "p95": 124,
+            "p99": 79.91
           }
         },
         {
@@ -7547,14 +7547,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.20441981976524445,
+          "cacheHitRate": 0.218994100743211,
           "streamCancellation": false,
           "throughput": {
-            "p50": 120,
-            "p75": 71.5,
-            "p90": 42,
+            "p50": 117.5,
+            "p75": 67,
+            "p90": 41,
             "p95": 28,
-            "p99": 18
+            "p99": 17.07
           }
         },
         {
@@ -7569,14 +7569,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.024605967852499876,
+          "cacheHitRate": 0.024583362152037325,
           "streamCancellation": true,
           "throughput": {
-            "p50": 65,
-            "p75": 51,
-            "p90": 39,
-            "p95": 30.25,
-            "p99": 22.1
+            "p50": 62,
+            "p75": 45.5,
+            "p90": 33.5,
+            "p95": 29,
+            "p99": 22
           }
         },
         {
@@ -7591,14 +7591,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7978949698063444,
+          "cacheHitRate": 0.7961092423884323,
           "streamCancellation": false,
           "throughput": {
-            "p50": 119,
-            "p75": 91,
-            "p90": 65,
+            "p50": 116,
+            "p75": 88,
+            "p90": 64,
             "p95": 50,
-            "p99": 26.33
+            "p99": 27
           }
         },
         {
@@ -7613,14 +7613,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7070199374284298,
+          "cacheHitRate": 0.7057869741734392,
           "streamCancellation": true,
           "throughput": {
-            "p50": 47,
+            "p50": 48,
             "p75": 41,
-            "p90": 37,
-            "p95": 34,
-            "p99": 27
+            "p90": 36,
+            "p95": 33,
+            "p99": 25
           }
         },
         {
@@ -7635,14 +7635,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.3140764182364891,
+          "cacheHitRate": 0.3127658849129193,
           "streamCancellation": true,
           "throughput": {
-            "p50": 84,
-            "p75": 60.25,
-            "p90": 36.7,
-            "p95": 22.8,
-            "p99": 10.29
+            "p50": 79.5,
+            "p75": 53.25,
+            "p90": 33.9,
+            "p95": 23.35,
+            "p99": 10.49
           }
         },
         {
@@ -7657,14 +7657,14 @@ window.OPEN_MODEL_DATA = {
           "status": -2,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7905462498464022,
+          "cacheHitRate": 0.789720837030184,
           "streamCancellation": true,
           "throughput": {
-            "p50": 208,
-            "p75": 144.5,
-            "p90": 112,
-            "p95": 98.5,
-            "p99": 72.5
+            "p50": 210,
+            "p75": 150,
+            "p90": 110,
+            "p95": 94.5,
+            "p99": 66.9
           }
         },
         {
@@ -7679,14 +7679,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.4510684671608671,
+          "cacheHitRate": 0.45090662910216195,
           "streamCancellation": true,
           "throughput": {
             "p50": 39,
             "p75": 34,
             "p90": 30,
             "p95": 29,
-            "p99": 24.48
+            "p99": 24.35
           }
         },
         {
@@ -7701,14 +7701,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6500968308050256,
+          "cacheHitRate": 0.64979838068513,
           "streamCancellation": false,
           "throughput": {
-            "p50": 123,
-            "p75": 85,
-            "p90": 55.2,
-            "p95": 48,
-            "p99": 35.04
+            "p50": 104.5,
+            "p75": 65,
+            "p90": 48,
+            "p95": 40.05,
+            "p99": 26
           }
         },
         {
@@ -7723,14 +7723,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.445737632530308,
+          "cacheHitRate": 0.4446799555929905,
           "streamCancellation": true,
           "throughput": {
-            "p50": 99,
-            "p75": 74,
-            "p90": 49.8,
-            "p95": 41,
-            "p99": 29
+            "p50": 102,
+            "p75": 75,
+            "p90": 52,
+            "p95": 42,
+            "p99": 30.48
           }
         },
         {
@@ -7745,14 +7745,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.09395028315532646,
+          "cacheHitRate": 0.10279987004131703,
           "streamCancellation": true,
           "throughput": {
-            "p50": 65,
-            "p75": 55,
+            "p50": 66,
+            "p75": 56,
             "p90": 49,
-            "p95": 45,
-            "p99": 35.7
+            "p95": 46,
+            "p99": 36.25
           }
         },
         {
@@ -7767,7 +7767,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.03741719143022654,
+          "cacheHitRate": 0.036968794726261106,
           "streamCancellation": false,
           "throughput": {
             "p50": 22,
@@ -7789,14 +7789,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.46392988706860006,
+          "cacheHitRate": 0.4668391348325593,
           "streamCancellation": false,
           "throughput": {
-            "p50": 72,
-            "p75": 55.5,
-            "p90": 41,
+            "p50": 71.5,
+            "p75": 54,
+            "p90": 40.9,
             "p95": 31,
-            "p99": 15.74
+            "p99": 14.89
           },
           "write": 0.53125
         },
@@ -7812,14 +7812,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9381561540596689,
+          "cacheHitRate": 0.938473639169105,
           "streamCancellation": false,
           "throughput": {
-            "p50": 224,
-            "p75": 159,
-            "p90": 113,
-            "p95": 77,
-            "p99": 39
+            "p50": 219,
+            "p75": 157,
+            "p90": 110.9,
+            "p95": 72,
+            "p99": 37
           }
         },
         {
@@ -7834,14 +7834,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.40208865460484866,
+          "cacheHitRate": 0.40177076603230205,
           "streamCancellation": false,
           "throughput": {
-            "p50": 224,
-            "p75": 131,
-            "p90": 84,
-            "p95": 71,
-            "p99": 48.4
+            "p50": 250.5,
+            "p75": 160.75,
+            "p90": 94.3,
+            "p95": 73.15,
+            "p99": 50.09
           }
         },
         {
@@ -7859,11 +7859,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 29.5,
+            "p50": 30,
             "p75": 23,
-            "p90": 13.1,
+            "p90": 14,
             "p95": 10.1,
-            "p99": 4
+            "p99": 4.66
           }
         },
         {
@@ -7878,14 +7878,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.2591029581772475,
+          "cacheHitRate": 0.25884963078113743,
           "streamCancellation": true,
           "throughput": {
-            "p50": 263,
-            "p75": 183.25,
-            "p90": 106,
-            "p95": 90.1,
-            "p99": 45.93
+            "p50": 271,
+            "p75": 249,
+            "p90": 193.8,
+            "p95": 133.8,
+            "p99": 50.44
           }
         },
         {
@@ -7900,14 +7900,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp16",
           "privacy": "private",
-          "cacheHitRate": 0.48791066522990567,
+          "cacheHitRate": 0.4878021056348674,
           "streamCancellation": true,
           "throughput": {
-            "p50": 575,
-            "p75": 304,
-            "p90": 195.8,
-            "p95": 158.9,
-            "p99": 97.78
+            "p50": 775,
+            "p75": 381.5,
+            "p90": 211.4,
+            "p95": 165.3,
+            "p99": 98.04
           }
         }
       ]
@@ -7930,14 +7930,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8870189951944384,
+          "cacheHitRate": 0.8872942801123224,
           "streamCancellation": true,
           "throughput": {
-            "p50": 61,
-            "p75": 19,
-            "p90": 11,
+            "p50": 62,
+            "p75": 20,
+            "p90": 11.5,
             "p95": 9,
-            "p99": 3.57
+            "p99": 3.85
           }
         },
         {
@@ -7952,14 +7952,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.939298624646267,
+          "cacheHitRate": 0.939310305952482,
           "streamCancellation": true,
           "throughput": {
-            "p50": 102,
-            "p75": 80,
-            "p90": 50,
-            "p95": 36,
-            "p99": 20
+            "p50": 107,
+            "p75": 76,
+            "p90": 46,
+            "p95": 33,
+            "p99": 17.73
           }
         },
         {
@@ -7974,14 +7974,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9433966119351352,
+          "cacheHitRate": 0.9434190263963458,
           "streamCancellation": true,
           "throughput": {
-            "p50": 61,
-            "p75": 41,
-            "p90": 27,
-            "p95": 20,
-            "p99": 8.4
+            "p50": 55,
+            "p75": 39,
+            "p90": 24.2,
+            "p95": 19.1,
+            "p99": 6.66
           }
         },
         {
@@ -7996,14 +7996,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9434694988834991,
+          "cacheHitRate": 0.9434463367376329,
           "streamCancellation": true,
           "throughput": {
             "p50": 41,
-            "p75": 29,
+            "p75": 28,
             "p90": 23,
-            "p95": 19,
-            "p99": 14.6
+            "p95": 18.6,
+            "p99": 14.36
           }
         },
         {
@@ -8018,14 +8018,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9430560258700025,
+          "cacheHitRate": 0.9431327443458922,
           "streamCancellation": true,
           "throughput": {
-            "p50": 120,
-            "p75": 45,
-            "p90": 30.5,
-            "p95": 25,
-            "p99": 15.25
+            "p50": 85,
+            "p75": 41,
+            "p90": 28,
+            "p95": 23,
+            "p99": 15.38
           }
         },
         {
@@ -8040,7 +8040,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.7938995823106086,
+          "cacheHitRate": 0.7947760351918548,
           "streamCancellation": false,
           "throughput": {
             "p50": 9,
@@ -8062,14 +8062,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.9608869610002724,
+          "cacheHitRate": 0.9608270880999913,
           "streamCancellation": true,
           "throughput": {
-            "p50": 101,
-            "p75": 80,
-            "p90": 55,
-            "p95": 38,
-            "p99": 22
+            "p50": 105,
+            "p75": 81,
+            "p90": 53,
+            "p95": 37,
+            "p99": 21
           }
         },
         {
@@ -8099,14 +8099,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9530323235181812,
+          "cacheHitRate": 0.9529984846034552,
           "streamCancellation": true,
           "throughput": {
-            "p50": 64.5,
-            "p75": 45.75,
-            "p90": 37,
-            "p95": 31.15,
-            "p99": 23.43
+            "p50": 60,
+            "p75": 44,
+            "p90": 35.5,
+            "p95": 31,
+            "p99": 23.25
           }
         },
         {
@@ -8121,14 +8121,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9225487950894221,
+          "cacheHitRate": 0.9226697201807286,
           "streamCancellation": true,
           "throughput": {
-            "p50": 81.5,
-            "p75": 50.25,
-            "p90": 36.7,
-            "p95": 30.85,
-            "p99": 22.08
+            "p50": 65,
+            "p75": 47,
+            "p90": 35,
+            "p95": 30,
+            "p99": 20.28
           }
         },
         {
@@ -8143,14 +8143,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7254872495225542,
+          "cacheHitRate": 0.7254936338124282,
           "streamCancellation": true,
           "throughput": {
-            "p50": 33,
-            "p75": 22,
-            "p90": 17,
-            "p95": 12.05,
-            "p99": 7.01
+            "p50": 28.5,
+            "p75": 19,
+            "p90": 16.3,
+            "p95": 10,
+            "p99": 7
           }
         },
         {
@@ -8165,14 +8165,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "logs",
-          "cacheHitRate": 0.05812203323000699,
+          "cacheHitRate": 0.058086639403310956,
           "streamCancellation": true,
           "throughput": {
-            "p50": 29,
-            "p75": 25,
-            "p90": 21,
-            "p95": 18,
-            "p99": 13
+            "p50": 26,
+            "p75": 24,
+            "p90": 23,
+            "p95": 22,
+            "p99": 16.86
           }
         },
         {
@@ -8187,14 +8187,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8583814441662133,
+          "cacheHitRate": 0.858314428878422,
           "streamCancellation": true,
           "throughput": {
-            "p50": 29,
+            "p50": 27.5,
             "p75": 20,
             "p90": 18,
             "p95": 16,
-            "p99": 14
+            "p99": 13.9
           }
         },
         {
@@ -8209,13 +8209,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.8052177341414507,
+          "cacheHitRate": 0.8051262984075327,
           "streamCancellation": true,
           "throughput": {
-            "p50": 24,
+            "p50": 25,
             "p75": 6,
             "p90": 5,
-            "p95": 4.25,
+            "p95": 5,
             "p99": 4
           }
         },
@@ -8231,14 +8231,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8544491910978753,
+          "cacheHitRate": 0.8560503324823151,
           "streamCancellation": false,
           "throughput": {
             "p50": 75,
             "p75": 59,
-            "p90": 26,
-            "p95": 19,
-            "p99": 12
+            "p90": 25.3,
+            "p95": 18.65,
+            "p99": 11.93
           }
         },
         {
@@ -8253,14 +8253,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.28453949581114546,
+          "cacheHitRate": 0.28792209390680484,
           "streamCancellation": false,
           "throughput": {
-            "p50": 224,
-            "p75": 173,
-            "p90": 121,
-            "p95": 88.5,
-            "p99": 57.7
+            "p50": 225,
+            "p75": 174.5,
+            "p90": 123.6,
+            "p95": 88.3,
+            "p99": 56.26
           }
         },
         {
@@ -8275,14 +8275,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8601403648913815,
+          "cacheHitRate": 0.8597808716114297,
           "streamCancellation": false,
           "throughput": {
-            "p50": 85,
-            "p75": 59,
-            "p90": 42,
-            "p95": 32,
-            "p99": 21
+            "p50": 89,
+            "p75": 60,
+            "p90": 41,
+            "p95": 30,
+            "p99": 17.54
           },
           "write": 3.75
         },
@@ -8298,13 +8298,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.38043734179693006,
+          "cacheHitRate": 0.38028166910717975,
           "streamCancellation": true,
           "throughput": {
             "p50": 49,
             "p75": 41,
-            "p90": 32,
-            "p95": 17,
+            "p90": 33,
+            "p95": 19,
             "p99": 6
           }
         },
@@ -8320,14 +8320,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.7461117428810753,
+          "cacheHitRate": 0.7458263263057187,
           "streamCancellation": true,
           "throughput": {
-            "p50": 69,
-            "p75": 57,
-            "p90": 50,
+            "p50": 68,
+            "p75": 55,
+            "p90": 49,
             "p95": 41,
-            "p99": 27.21
+            "p99": 28.6
           }
         },
         {
@@ -8342,13 +8342,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7255760260155897,
+          "cacheHitRate": 0.7252714409104934,
           "streamCancellation": true,
           "throughput": {
-            "p50": 57,
+            "p50": 54,
             "p75": 42,
             "p90": 34,
-            "p95": 29,
+            "p95": 28,
             "p99": 19
           }
         },
@@ -8364,14 +8364,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.6400179174317404,
+          "cacheHitRate": 0.6399362429794684,
           "streamCancellation": true,
           "throughput": {
-            "p50": 51,
-            "p75": 43.75,
-            "p90": 32.1,
+            "p50": 50,
+            "p75": 42,
+            "p90": 32,
             "p95": 24,
-            "p99": 10.71
+            "p99": 9.66
           }
         },
         {
@@ -8386,14 +8386,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8287196448541941,
+          "cacheHitRate": 0.8291724693109098,
           "streamCancellation": true,
           "throughput": {
-            "p50": 170,
-            "p75": 132.5,
-            "p90": 98.8,
-            "p95": 62.3,
-            "p99": 22.86
+            "p50": 168.5,
+            "p75": 130.75,
+            "p90": 88,
+            "p95": 62.35,
+            "p99": 22.87
           }
         },
         {
@@ -8408,10 +8408,10 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.8615786809215067,
+          "cacheHitRate": 0.856519306985772,
           "streamCancellation": true,
           "throughput": {
-            "p50": 34,
+            "p50": 33,
             "p75": 25,
             "p90": 18,
             "p95": 15,
@@ -8430,13 +8430,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9467062035131116,
+          "cacheHitRate": 0.9475141526477489,
           "streamCancellation": false,
           "throughput": {
-            "p50": 79,
-            "p75": 58,
-            "p90": 41,
-            "p95": 32,
+            "p50": 84,
+            "p75": 61,
+            "p90": 43,
+            "p95": 35,
             "p99": 20
           },
           "write": 4.125
@@ -8453,14 +8453,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.7122441852147602,
+          "cacheHitRate": 0.7108043643815667,
           "streamCancellation": false,
           "throughput": {
             "p50": 46,
             "p75": 38,
             "p90": 31,
             "p95": 28,
-            "p99": 19.96
+            "p99": 20.54
           }
         },
         {
@@ -8475,13 +8475,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.06042500696216016,
+          "cacheHitRate": 0.06014816862342341,
           "streamCancellation": true,
           "throughput": {
             "p50": 88,
             "p75": 60,
             "p90": 42,
-            "p95": 34.3,
+            "p95": 35,
             "p99": 24
           }
         },
@@ -8497,14 +8497,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.6742936330185239,
+          "cacheHitRate": 0.6719155687127586,
           "streamCancellation": true,
           "throughput": {
-            "p50": 70,
-            "p75": 56.25,
-            "p90": 42.5,
-            "p95": 31,
-            "p99": 10
+            "p50": 71,
+            "p75": 59,
+            "p90": 45,
+            "p95": 34.95,
+            "p99": 10.57
           }
         },
         {
@@ -8523,10 +8523,10 @@ window.OPEN_MODEL_DATA = {
           "streamCancellation": true,
           "throughput": {
             "p50": 67,
-            "p75": 53,
+            "p75": 52,
             "p90": 30,
             "p95": 21,
-            "p99": 15.34
+            "p99": 15.3
           }
         }
       ]
@@ -8579,7 +8579,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.5465103259040692,
+          "cacheHitRate": 0.5449164395140745,
           "streamCancellation": false,
           "throughput": {
             "p50": 162.5,
@@ -8601,7 +8601,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "int4",
           "privacy": "logs",
-          "cacheHitRate": 0.05890080071727341,
+          "cacheHitRate": 0.05890569934021799,
           "streamCancellation": false,
           "throughput": {
             "p50": 65,
@@ -8623,7 +8623,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.18083231644079673,
+          "cacheHitRate": 0.18207429038235903,
           "streamCancellation": true,
           "throughput": {
             "p50": 76,
@@ -8645,7 +8645,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.22761385445213958,
+          "cacheHitRate": 0.22733529472357938,
           "streamCancellation": false,
           "throughput": {
             "p50": 127,
@@ -8667,7 +8667,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.21287599311950056,
+          "cacheHitRate": 0.21093806620103622,
           "streamCancellation": true,
           "throughput": {
             "p50": 134,
@@ -8711,7 +8711,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.16773640461767833,
+          "cacheHitRate": 0.16748170466877085,
           "streamCancellation": true,
           "throughput": {
             "p50": 114,
@@ -8733,7 +8733,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.021662342974565523,
+          "cacheHitRate": 0.021580820153039186,
           "streamCancellation": false,
           "throughput": {
             "p50": 115,
@@ -8755,7 +8755,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.33249926759311293,
+          "cacheHitRate": 0.3315153876788034,
           "streamCancellation": true,
           "throughput": {
             "p50": 100,
@@ -8777,7 +8777,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.061960924745759524,
+          "cacheHitRate": 0.06171306505872119,
           "streamCancellation": true,
           "throughput": {
             "p50": 47,
@@ -8799,7 +8799,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.09828097821336385,
+          "cacheHitRate": 0.09784344260482991,
           "streamCancellation": true,
           "throughput": {
             "p50": 60,
@@ -8821,7 +8821,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.23865111153878057,
+          "cacheHitRate": 0.23792410270425293,
           "streamCancellation": true,
           "throughput": {
             "p50": 71,
@@ -8843,7 +8843,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.11609230468619074,
+          "cacheHitRate": 0.11576059986622639,
           "streamCancellation": false,
           "throughput": {
             "p50": 83,
@@ -8865,7 +8865,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "safety",
-          "cacheHitRate": 0.5333655589109753,
+          "cacheHitRate": 0.5350878813883388,
           "streamCancellation": false,
           "throughput": {
             "p50": 37,
@@ -8887,7 +8887,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.20550094280509762,
+          "cacheHitRate": 0.20363486258717137,
           "streamCancellation": false,
           "throughput": {
             "p50": 106,
@@ -8917,14 +8917,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.6549985148297075,
+          "cacheHitRate": 0.6542762382889967,
           "streamCancellation": true,
           "throughput": {
-            "p50": 89,
-            "p75": 69,
-            "p90": 54,
-            "p95": 44,
-            "p99": 25
+            "p50": 88,
+            "p75": 68,
+            "p90": 52,
+            "p95": 42,
+            "p99": 23
           }
         },
         {
@@ -8939,14 +8939,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.7608745527577429,
+          "cacheHitRate": 0.7637807926350676,
           "streamCancellation": true,
           "throughput": {
-            "p50": 96,
-            "p75": 66,
-            "p90": 47,
-            "p95": 36,
-            "p99": 18
+            "p50": 91,
+            "p75": 62,
+            "p90": 44,
+            "p95": 33,
+            "p99": 16
           }
         },
         {
@@ -8961,14 +8961,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "mxfp4",
           "privacy": "private",
-          "cacheHitRate": 0.7763412395008249,
+          "cacheHitRate": 0.7766037716653524,
           "streamCancellation": true,
           "throughput": {
-            "p50": 182,
-            "p75": 117.5,
-            "p90": 87,
-            "p95": 74.5,
-            "p99": 48.1
+            "p50": 209,
+            "p75": 130,
+            "p90": 92.7,
+            "p95": 78.35,
+            "p99": 49.41
           }
         },
         {
@@ -8983,14 +8983,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.7889667459681003,
+          "cacheHitRate": 0.8044732159075475,
           "streamCancellation": false,
           "throughput": {
-            "p50": 48,
-            "p75": 42,
+            "p50": 49,
+            "p75": 43,
             "p90": 35,
-            "p95": 30,
-            "p99": 21.98
+            "p95": 29,
+            "p99": 19.12
           },
           "schedule": [
             {
@@ -9025,14 +9025,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.7984287780749257,
+          "cacheHitRate": 0.7976011022656769,
           "streamCancellation": true,
           "throughput": {
             "p50": 42,
-            "p75": 29,
+            "p75": 28,
             "p90": 25,
             "p95": 23,
-            "p99": 20
+            "p99": 19
           }
         },
         {
@@ -9047,14 +9047,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.9491764041732271,
+          "cacheHitRate": 0.949161017951807,
           "streamCancellation": false,
           "throughput": {
-            "p50": 47,
-            "p75": 40.5,
-            "p90": 32.4,
-            "p95": 20.9,
-            "p99": 18.74
+            "p50": 45,
+            "p75": 38,
+            "p90": 26,
+            "p95": 21,
+            "p99": 16
           },
           "schedule": [
             {
@@ -9089,11 +9089,11 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.7575981451343327,
+          "cacheHitRate": 0.75715144296648,
           "streamCancellation": true,
           "throughput": {
             "p50": 33,
-            "p75": 27,
+            "p75": 28,
             "p90": 24,
             "p95": 21,
             "p99": 17
@@ -9111,14 +9111,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "train",
-          "cacheHitRate": 0.8644781166100985,
+          "cacheHitRate": 0.8644985227742986,
           "streamCancellation": true,
           "throughput": {
-            "p50": 51,
+            "p50": 52,
             "p75": 42,
-            "p90": 34,
-            "p95": 30,
-            "p99": 23
+            "p90": 33,
+            "p95": 29,
+            "p99": 20
           },
           "schedule": [
             {
@@ -9227,14 +9227,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "cacheHitRate": 0.9227284888726409,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 51,
-            "p75": 37,
-            "p90": 28,
-            "p95": 22.4,
-            "p99": 10
-          }
+          "streamCancellation": true
         },
         {
           "provider": "Pearl Research",
@@ -9248,14 +9241,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9545335844029289,
+          "cacheHitRate": 0.9544899592875195,
           "streamCancellation": false,
           "throughput": {
-            "p50": 71,
-            "p75": 48,
-            "p90": 30,
-            "p95": 23,
-            "p99": 11
+            "p50": 98,
+            "p75": 78,
+            "p90": 51.2,
+            "p95": 36.6,
+            "p99": 13.56
           }
         },
         {
@@ -9270,13 +9263,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9110493087108616,
+          "cacheHitRate": 0.9101154527253132,
           "streamCancellation": true,
           "throughput": {
-            "p50": 46,
-            "p75": 36,
-            "p90": 28,
-            "p95": 19,
+            "p50": 47,
+            "p75": 38,
+            "p90": 29,
+            "p95": 21.15,
             "p99": 8
           }
         },
@@ -9295,11 +9288,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0.8133594909431977,
           "streamCancellation": true,
           "throughput": {
-            "p50": 63.5,
-            "p75": 56.25,
-            "p90": 18.1,
-            "p95": 14,
-            "p99": 12.57
+            "p50": 64,
+            "p75": 44,
+            "p90": 31,
+            "p95": 24,
+            "p99": 13
           }
         },
         {
@@ -9314,14 +9307,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8458968291845842,
+          "cacheHitRate": 0.8462503385151682,
           "streamCancellation": true,
           "throughput": {
-            "p50": 76,
-            "p75": 50,
-            "p90": 30,
-            "p95": 20,
-            "p99": 9
+            "p50": 59,
+            "p75": 32,
+            "p90": 19,
+            "p95": 14,
+            "p99": 8
           }
         },
         {
@@ -9336,14 +9329,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.2810603703574635,
+          "cacheHitRate": 0.28181166163604043,
           "streamCancellation": true,
           "throughput": {
             "p50": 64,
             "p75": 55,
             "p90": 46,
-            "p95": 40,
-            "p99": 35
+            "p95": 41,
+            "p99": 33.06
           }
         },
         {
@@ -9358,14 +9351,14 @@ window.OPEN_MODEL_DATA = {
           "status": -2,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8431194772605751,
+          "cacheHitRate": 0.8429954806414366,
           "streamCancellation": false,
           "throughput": {
-            "p50": 71.5,
-            "p75": 54,
-            "p90": 40,
-            "p95": 20.5,
-            "p99": 4.15
+            "p50": 85,
+            "p75": 68,
+            "p90": 47.6,
+            "p95": 40.65,
+            "p99": 24.52
           }
         },
         {
@@ -9380,14 +9373,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8735276296024399,
+          "cacheHitRate": 0.872661230273828,
           "streamCancellation": true,
           "throughput": {
-            "p50": 33,
-            "p75": 29,
-            "p90": 20.5,
-            "p95": 11.25,
-            "p99": 4.05
+            "p50": 37,
+            "p75": 32,
+            "p90": 26,
+            "p95": 16.8,
+            "p99": 5.64
           }
         },
         {
@@ -9402,14 +9395,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.5505139914542895,
+          "cacheHitRate": 0.5506290248860566,
           "streamCancellation": true,
           "throughput": {
-            "p50": 69,
-            "p75": 53,
-            "p90": 42,
-            "p95": 36,
-            "p99": 21
+            "p50": 71,
+            "p75": 55,
+            "p90": 45,
+            "p95": 38,
+            "p99": 27.94
           }
         },
         {
@@ -9424,13 +9417,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7016846949001175,
+          "cacheHitRate": 0.704357471566308,
           "streamCancellation": true,
           "throughput": {
             "p50": 123,
             "p75": 110,
-            "p90": 91,
-            "p95": 73,
+            "p90": 92,
+            "p95": 74,
             "p99": 41
           }
         },
@@ -9446,10 +9439,10 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.37259262514488056,
+          "cacheHitRate": 0.37218965387115027,
           "streamCancellation": false,
           "throughput": {
-            "p50": 49,
+            "p50": 50,
             "p75": 41,
             "p90": 25,
             "p95": 23,
@@ -9483,12 +9476,12 @@ window.OPEN_MODEL_DATA = {
           "status": -5,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8037667040515926,
+          "cacheHitRate": 0.8040454891741785,
           "streamCancellation": true,
           "throughput": {
-            "p50": 53,
-            "p75": 35,
-            "p90": 7,
+            "p50": 52,
+            "p75": 34,
+            "p90": 6,
             "p95": 3,
             "p99": 2
           }
@@ -9505,14 +9498,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.9399955607457083,
+          "cacheHitRate": 0.9396502492902963,
           "streamCancellation": true,
           "throughput": {
-            "p50": 76.5,
-            "p75": 67,
-            "p90": 61.8,
-            "p95": 55,
-            "p99": 43.38
+            "p50": 75,
+            "p75": 67.5,
+            "p90": 63,
+            "p95": 55.1,
+            "p99": 43.66
           }
         }
       ]
@@ -9535,7 +9528,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5924573378400454,
+          "cacheHitRate": 0.5912181977668023,
           "streamCancellation": true,
           "throughput": {
             "p50": 24,
@@ -9557,7 +9550,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8888304937021451,
+          "cacheHitRate": 0.8891375692655885,
           "streamCancellation": false,
           "throughput": {
             "p50": 32,
@@ -9579,7 +9572,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7645628863596461,
+          "cacheHitRate": 0.769661600767537,
           "streamCancellation": false,
           "throughput": {
             "p50": 153,
@@ -9609,7 +9602,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8173546806631669,
+          "cacheHitRate": 0.8187126289108052,
           "streamCancellation": true,
           "throughput": {
             "p50": 57,
@@ -9631,7 +9624,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8492789863666004,
+          "cacheHitRate": 0.8493641170660405,
           "streamCancellation": true,
           "throughput": {
             "p50": 42,
@@ -9653,7 +9646,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.87546782650213,
+          "cacheHitRate": 0.8756732076292002,
           "streamCancellation": true,
           "throughput": {
             "p50": 156,
@@ -9675,7 +9668,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8334513559319112,
+          "cacheHitRate": 0.8332789372768332,
           "streamCancellation": false,
           "throughput": {
             "p50": 38,
@@ -9697,7 +9690,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7487101947492293,
+          "cacheHitRate": 0.748060945976176,
           "streamCancellation": true,
           "throughput": {
             "p50": 51,
@@ -9719,7 +9712,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.7406438829370173,
+          "cacheHitRate": 0.7408769772425927,
           "streamCancellation": true,
           "throughput": {
             "p50": 64,
@@ -9741,7 +9734,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7030256312263171,
+          "cacheHitRate": 0.7027432549755217,
           "streamCancellation": true,
           "throughput": {
             "p50": 49,
@@ -9763,7 +9756,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8340060263500638,
+          "cacheHitRate": 0.8338097219534598,
           "streamCancellation": false,
           "throughput": {
             "p50": 39,
@@ -9785,7 +9778,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8082033425072304,
+          "cacheHitRate": 0.814972346686539,
           "streamCancellation": false,
           "throughput": {
             "p50": 38,
@@ -9807,7 +9800,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7328822483972918,
+          "cacheHitRate": 0.7338589305733226,
           "streamCancellation": true,
           "throughput": {
             "p50": 39,
@@ -9829,7 +9822,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.8697702758666254,
+          "cacheHitRate": 0.8694793283384924,
           "streamCancellation": true,
           "throughput": {
             "p50": 90,
@@ -9851,7 +9844,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.810594591895111,
+          "cacheHitRate": 0.8095651851756689,
           "streamCancellation": true,
           "throughput": {
             "p50": 40,
@@ -9881,7 +9874,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "logs",
-          "cacheHitRate": 0.18618354609989812,
+          "cacheHitRate": 0.18587321707604304,
           "streamCancellation": false,
           "throughput": {
             "p50": 49,
@@ -9903,7 +9896,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8766375521836997,
+          "cacheHitRate": 0.876089238593204,
           "streamCancellation": false,
           "throughput": {
             "p50": 252,
@@ -9947,7 +9940,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.5964082521401154,
+          "cacheHitRate": 0.5955983475298545,
           "streamCancellation": false,
           "throughput": {
             "p50": 91,
@@ -9969,7 +9962,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.09485022871674847,
+          "cacheHitRate": 0.09651721998213081,
           "streamCancellation": true,
           "throughput": {
             "p50": 146,
@@ -9991,7 +9984,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.07169075122454398,
+          "cacheHitRate": 0.07127454335195169,
           "streamCancellation": true,
           "throughput": {
             "p50": 71,
@@ -10013,7 +10006,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5355191813263505,
+          "cacheHitRate": 0.5339175293975891,
           "streamCancellation": true,
           "throughput": {
             "p50": 158,
@@ -10035,7 +10028,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.6987500152892361,
+          "cacheHitRate": 0.6975502388663096,
           "streamCancellation": true,
           "throughput": {
             "p50": 135.5,
@@ -10057,7 +10050,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7791235649876753,
+          "cacheHitRate": 0.7781469875291318,
           "streamCancellation": false,
           "throughput": {
             "p50": 233,
@@ -10079,7 +10072,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.4400634125242709,
+          "cacheHitRate": 0.4389698262993229,
           "streamCancellation": true,
           "throughput": {
             "p50": 167.5,
@@ -10101,7 +10094,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8021467322467515,
+          "cacheHitRate": 0.8028149650984644,
           "streamCancellation": false,
           "throughput": {
             "p50": 110.5,
@@ -10153,13 +10146,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.19658204356287318,
+          "cacheHitRate": 0.19607617347176665,
           "streamCancellation": false,
           "throughput": {
-            "p50": 95,
-            "p75": 57,
+            "p50": 92,
+            "p75": 56,
             "p90": 33,
-            "p95": 21,
+            "p95": 22,
             "p99": 9
           }
         },
@@ -10175,14 +10168,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5878994230874622,
+          "cacheHitRate": 0.585098114903252,
           "streamCancellation": true,
           "throughput": {
             "p50": 61,
             "p75": 47,
             "p90": 36,
             "p95": 29,
-            "p99": 17
+            "p99": 16
           }
         },
         {
@@ -10197,14 +10190,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.39655522268562615,
+          "cacheHitRate": 0.3956466906258425,
           "streamCancellation": true,
           "throughput": {
             "p50": 39,
-            "p75": 29,
-            "p90": 22,
+            "p75": 30,
+            "p90": 23,
             "p95": 18,
-            "p99": 11
+            "p99": 12
           }
         },
         {
@@ -10219,14 +10212,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "logs",
-          "cacheHitRate": 0.5321990555537847,
+          "cacheHitRate": 0.5323537212027847,
           "streamCancellation": true,
           "throughput": {
             "p50": 23,
             "p75": 20,
             "p90": 17,
             "p95": 15,
-            "p99": 8.27
+            "p99": 9.72
           }
         },
         {
@@ -10241,12 +10234,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.2581108783962933,
+          "cacheHitRate": 0.25815905176280085,
           "streamCancellation": false,
           "throughput": {
             "p50": 85,
-            "p75": 64,
-            "p90": 49,
+            "p75": 63,
+            "p90": 48,
             "p95": 40,
             "p99": 22
           }
@@ -10263,13 +10256,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.4620069826461765,
+          "cacheHitRate": 0.46117226496270197,
           "streamCancellation": true,
           "throughput": {
             "p50": 48,
-            "p75": 38,
-            "p90": 30,
-            "p95": 26,
+            "p75": 39,
+            "p90": 31,
+            "p95": 27,
             "p99": 16
           }
         },
@@ -10285,13 +10278,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.2632948502283592,
+          "cacheHitRate": 0.26153477697937016,
           "streamCancellation": true,
           "throughput": {
-            "p50": 35,
-            "p75": 23,
-            "p90": 15,
-            "p95": 11,
+            "p50": 36,
+            "p75": 24,
+            "p90": 16,
+            "p95": 12,
             "p99": 6
           }
         },
@@ -10307,13 +10300,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.14414727598129695,
+          "cacheHitRate": 0.1435998152487363,
           "streamCancellation": true,
           "throughput": {
-            "p50": 65,
-            "p75": 38,
-            "p90": 22,
-            "p95": 15,
+            "p50": 68,
+            "p75": 40,
+            "p90": 23,
+            "p95": 16,
             "p99": 8
           }
         },
@@ -10329,14 +10322,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.3153064905799593,
+          "cacheHitRate": 0.31568275975939425,
           "streamCancellation": true,
           "throughput": {
-            "p50": 45,
-            "p75": 35,
-            "p90": 27,
-            "p95": 22,
-            "p99": 13
+            "p50": 48,
+            "p75": 38,
+            "p90": 29,
+            "p95": 24,
+            "p99": 15
           }
         },
         {
@@ -10354,11 +10347,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 30,
-            "p75": 23,
-            "p90": 19.5,
-            "p95": 16,
-            "p99": 9.75
+            "p50": 31,
+            "p75": 24,
+            "p90": 20,
+            "p95": 18,
+            "p99": 10.89
           }
         },
         {
@@ -10373,12 +10366,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.3517879153447778,
+          "cacheHitRate": 0.3489375785584265,
           "streamCancellation": false,
           "throughput": {
-            "p50": 21,
-            "p75": 11,
-            "p90": 7,
+            "p50": 23,
+            "p75": 12,
+            "p90": 8,
             "p95": 5,
             "p99": 3
           }
@@ -10400,8 +10393,8 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 24,
             "p75": 19,
-            "p90": 14,
-            "p95": 12,
+            "p90": 15,
+            "p95": 13,
             "p99": 8
           }
         },
@@ -10420,11 +10413,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 27,
-            "p75": 21,
-            "p90": 16,
-            "p95": 13,
-            "p99": 8
+            "p50": 30,
+            "p75": 23,
+            "p90": 17,
+            "p95": 14,
+            "p99": 7.64
           }
         },
         {
@@ -10439,14 +10432,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.29077089330305284,
+          "cacheHitRate": 0.2894514928291815,
           "streamCancellation": true,
           "throughput": {
             "p50": 125,
-            "p75": 98,
-            "p90": 75,
-            "p95": 62,
-            "p99": 39
+            "p75": 99,
+            "p90": 77,
+            "p95": 65,
+            "p99": 40.77
           }
         },
         {
@@ -10465,10 +10458,10 @@ window.OPEN_MODEL_DATA = {
           "streamCancellation": false,
           "throughput": {
             "p50": 163,
-            "p75": 110.5,
-            "p90": 69,
-            "p95": 49,
-            "p99": 30.18
+            "p75": 112.25,
+            "p90": 70.1,
+            "p95": 51,
+            "p99": 30.21
           }
         },
         {
@@ -10483,14 +10476,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5634236122261894,
+          "cacheHitRate": 0.5627188942730302,
           "streamCancellation": true,
           "throughput": {
-            "p50": 213,
+            "p50": 212,
             "p75": 182,
             "p90": 146,
-            "p95": 119,
-            "p99": 79
+            "p95": 121,
+            "p99": 80.23
           }
         },
         {
@@ -10505,14 +10498,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.14630431298086155,
+          "cacheHitRate": 0.14659224120686343,
           "streamCancellation": false,
           "throughput": {
             "p50": 47,
-            "p75": 41,
-            "p90": 36,
-            "p95": 34,
-            "p99": 25.41
+            "p75": 41.75,
+            "p90": 37.7,
+            "p95": 34.35,
+            "p99": 28.41
           }
         }
       ]
@@ -10535,14 +10528,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5842079960178888,
+          "cacheHitRate": 0.5858143197993522,
           "streamCancellation": false,
           "throughput": {
-            "p50": 133,
-            "p75": 103,
-            "p90": 69.9,
-            "p95": 48.95,
-            "p99": 34
+            "p50": 136,
+            "p75": 109,
+            "p90": 74.7,
+            "p95": 51.35,
+            "p99": 35
           }
         },
         {
@@ -10557,12 +10550,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9639085143131942,
+          "cacheHitRate": 0.9643379366763999,
           "streamCancellation": false,
           "throughput": {
-            "p50": 90,
-            "p75": 72,
-            "p90": 58,
+            "p50": 86,
+            "p75": 69,
+            "p90": 57,
             "p95": 50,
             "p99": 36
           }
@@ -10579,13 +10572,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9448330859025422,
+          "cacheHitRate": 0.9457824532403569,
           "streamCancellation": true,
           "throughput": {
-            "p50": 74,
+            "p50": 71,
             "p75": 52,
-            "p90": 36,
-            "p95": 27,
+            "p90": 37,
+            "p95": 28,
             "p99": 18
           }
         },
@@ -10601,14 +10594,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9619733642026269,
+          "cacheHitRate": 0.962337834230558,
           "streamCancellation": false,
           "throughput": {
-            "p50": 109,
-            "p75": 89,
+            "p50": 107,
+            "p75": 88,
             "p90": 74,
-            "p95": 66,
-            "p99": 49
+            "p95": 67,
+            "p99": 52
           }
         },
         {
@@ -10623,14 +10616,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.8908453857798958,
+          "cacheHitRate": 0.8934778922882841,
           "streamCancellation": true,
           "throughput": {
-            "p50": 165,
-            "p75": 138,
-            "p90": 117,
-            "p95": 103,
-            "p99": 57
+            "p50": 161,
+            "p75": 135,
+            "p90": 114,
+            "p95": 100,
+            "p99": 52
           }
         },
         {
@@ -10645,14 +10638,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5111641678922265,
+          "cacheHitRate": 0.5551379440935087,
           "streamCancellation": false,
           "throughput": {
-            "p50": 106,
-            "p75": 88,
-            "p90": 74,
-            "p95": 67,
-            "p99": 50
+            "p50": 92,
+            "p75": 69,
+            "p90": 50,
+            "p95": 40,
+            "p99": 20
           }
         },
         {
@@ -10667,14 +10660,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.6066304819027019,
+          "cacheHitRate": 0.6114985768785888,
           "streamCancellation": true,
           "throughput": {
-            "p50": 150,
-            "p75": 117,
-            "p90": 94,
-            "p95": 81,
-            "p99": 52
+            "p50": 146,
+            "p75": 114,
+            "p90": 93,
+            "p95": 80,
+            "p99": 50
           }
         },
         {
@@ -10689,14 +10682,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.932571734110187,
+          "cacheHitRate": 0.933127633770502,
           "streamCancellation": true,
           "throughput": {
-            "p50": 66,
+            "p50": 65,
             "p75": 31,
             "p90": 19,
             "p95": 15,
-            "p99": 10
+            "p99": 9.91
           }
         }
       ]
@@ -10719,14 +10712,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "logs",
-          "cacheHitRate": 0.5439656198339957,
+          "cacheHitRate": 0.545343777975831,
           "streamCancellation": false,
           "throughput": {
-            "p50": 34.5,
+            "p50": 34,
             "p75": 24,
             "p90": 14,
-            "p95": 11,
-            "p99": 6
+            "p95": 10,
+            "p99": 6.89
           }
         },
         {
@@ -10741,14 +10734,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9137033369194395,
+          "cacheHitRate": 0.9136257871640899,
           "streamCancellation": false,
           "throughput": {
-            "p50": 193,
-            "p75": 139,
-            "p90": 98,
-            "p95": 71,
-            "p99": 21
+            "p50": 190,
+            "p75": 137,
+            "p90": 96,
+            "p95": 68,
+            "p99": 20.71
           }
         },
         {
@@ -10763,12 +10756,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9205543731006336,
+          "cacheHitRate": 0.9207266684757931,
           "streamCancellation": false,
           "throughput": {
-            "p50": 124,
-            "p75": 52,
-            "p90": 9,
+            "p50": 129,
+            "p75": 58,
+            "p90": 8.1,
             "p95": 5,
             "p99": 3
           }
@@ -10785,14 +10778,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9292704133911937,
+          "cacheHitRate": 0.9291040175940688,
           "streamCancellation": true,
           "throughput": {
             "p50": 139,
-            "p75": 91,
-            "p90": 67,
-            "p95": 57,
-            "p99": 40
+            "p75": 88,
+            "p90": 66,
+            "p95": 56,
+            "p99": 39.88
           }
         },
         {
@@ -10807,14 +10800,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.5461184527849021,
+          "cacheHitRate": 0.546049373014947,
           "streamCancellation": true,
           "throughput": {
-            "p50": 104,
-            "p75": 63,
-            "p90": 46,
-            "p95": 41,
-            "p99": 26.4
+            "p50": 104.5,
+            "p75": 64,
+            "p90": 45.7,
+            "p95": 40.4,
+            "p99": 26.28
           }
         },
         {
@@ -10829,14 +10822,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8797639723131139,
+          "cacheHitRate": 0.8810577411274767,
           "streamCancellation": false,
           "throughput": {
-            "p50": 215,
-            "p75": 103,
+            "p50": 216,
+            "p75": 106,
             "p90": 61,
             "p95": 48,
-            "p99": 31
+            "p99": 30.66
           }
         }
       ]
@@ -10859,14 +10852,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8441270034933918,
+          "cacheHitRate": 0.8436205415294636,
           "streamCancellation": true,
           "throughput": {
-            "p50": 24,
-            "p75": 16,
-            "p90": 6,
-            "p95": 4,
-            "p99": 2
+            "p50": 22,
+            "p75": 11,
+            "p90": 4,
+            "p95": 2,
+            "p99": 1
           }
         },
         {
@@ -10881,14 +10874,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8168371604895288,
+          "cacheHitRate": 0.8165691356659568,
           "streamCancellation": true,
           "throughput": {
-            "p50": 170,
-            "p75": 123,
-            "p90": 88,
-            "p95": 72,
-            "p99": 36
+            "p50": 171,
+            "p75": 121.25,
+            "p90": 87,
+            "p95": 70,
+            "p99": 39.89
           }
         },
         {
@@ -10903,14 +10896,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8366533517858251,
+          "cacheHitRate": 0.8351948008930916,
           "streamCancellation": true,
           "throughput": {
-            "p50": 38,
-            "p75": 28,
-            "p90": 17,
-            "p95": 11,
-            "p99": 4
+            "p50": 32,
+            "p75": 21,
+            "p90": 12,
+            "p95": 8,
+            "p99": 3
           }
         },
         {
@@ -10925,13 +10918,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.776167932828079,
+          "cacheHitRate": 0.7741350732477634,
           "streamCancellation": true,
           "throughput": {
-            "p50": 34,
+            "p50": 38,
             "p75": 18,
             "p90": 9,
-            "p95": 5,
+            "p95": 6,
             "p99": 3
           }
         },
@@ -10947,14 +10940,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.7849863381348806,
+          "cacheHitRate": 0.7894440825182996,
           "streamCancellation": true,
           "throughput": {
-            "p50": 87,
-            "p75": 43,
-            "p90": 20,
-            "p95": 14,
-            "p99": 9
+            "p50": 82,
+            "p75": 56.5,
+            "p90": 31,
+            "p95": 16,
+            "p99": 10
           }
         },
         {
@@ -10969,14 +10962,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8716459123246836,
+          "cacheHitRate": 0.8694252596112523,
           "streamCancellation": true,
           "throughput": {
-            "p50": 77,
-            "p75": 38,
-            "p90": 24,
-            "p95": 18,
-            "p99": 5
+            "p50": 70,
+            "p75": 40,
+            "p90": 24.2,
+            "p95": 16,
+            "p99": 2.02
           }
         }
       ]
@@ -10999,14 +10992,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.524713543643742,
+          "cacheHitRate": 0.52359545873806,
           "streamCancellation": true,
           "throughput": {
             "p50": 48,
             "p75": 40,
             "p90": 33,
             "p95": 27,
-            "p99": 13
+            "p99": 12.91
           }
         },
         {
@@ -11024,11 +11017,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 38,
-            "p75": 29,
-            "p90": 15.2,
-            "p95": 10,
-            "p99": 8.82
+            "p50": 36.5,
+            "p75": 28,
+            "p90": 13,
+            "p95": 9.15,
+            "p99": 7.83
           }
         },
         {
@@ -11046,8 +11039,8 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 29,
-            "p75": 15,
+            "p50": 24,
+            "p75": 13,
             "p90": 10,
             "p95": 9,
             "p99": 8
@@ -11065,14 +11058,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "int4",
           "privacy": "private",
-          "cacheHitRate": 0.37870833715649366,
+          "cacheHitRate": 0.37723998120902213,
           "streamCancellation": false,
           "throughput": {
-            "p50": 39,
-            "p75": 34,
+            "p50": 40,
+            "p75": 35,
             "p90": 29,
-            "p95": 24,
-            "p99": 10
+            "p95": 25,
+            "p99": 12
           }
         },
         {
@@ -11087,13 +11080,13 @@ window.OPEN_MODEL_DATA = {
           "status": -2,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.10636358776997683,
+          "cacheHitRate": 0.10612616292002784,
           "streamCancellation": true,
           "throughput": {
-            "p50": 31,
-            "p75": 25,
-            "p90": 20,
-            "p95": 14.4,
+            "p50": 30,
+            "p75": 24,
+            "p90": 19,
+            "p95": 13.85,
             "p99": 7
           }
         },
@@ -11109,14 +11102,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.7956919741528589,
+          "cacheHitRate": 0.7949288930437862,
           "streamCancellation": false,
           "throughput": {
             "p50": 108,
             "p75": 85,
-            "p90": 67,
-            "p95": 54.2,
-            "p99": 33.64
+            "p90": 68.8,
+            "p95": 56,
+            "p99": 37.74
           }
         }
       ]
@@ -11139,7 +11132,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.3509416095482772,
+          "cacheHitRate": 0.36016721979945404,
           "streamCancellation": true,
           "throughput": {
             "p50": 45,
@@ -11161,7 +11154,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "int4",
           "privacy": "private",
-          "cacheHitRate": 0.8852361768369508,
+          "cacheHitRate": 0.8853597457507943,
           "streamCancellation": true,
           "throughput": {
             "p50": 22,
@@ -11183,7 +11176,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.18205876896204426,
+          "cacheHitRate": 0.18252622809821745,
           "streamCancellation": true,
           "throughput": {
             "p50": 94,
@@ -11205,7 +11198,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.28010208341421244,
+          "cacheHitRate": 0.28127651452564306,
           "streamCancellation": true,
           "throughput": {
             "p50": 91,
@@ -11227,7 +11220,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.4160814498875206,
+          "cacheHitRate": 0.415224671883819,
           "streamCancellation": true,
           "throughput": {
             "p50": 17,
@@ -11249,7 +11242,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.45153394900724264,
+          "cacheHitRate": 0.4511014617950048,
           "streamCancellation": true,
           "throughput": {
             "p50": 200,
@@ -11271,7 +11264,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.4602651470589642,
+          "cacheHitRate": 0.4612414455616297,
           "streamCancellation": true,
           "throughput": {
             "p50": 61,
@@ -11293,7 +11286,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.15807201364445758,
+          "cacheHitRate": 0.1722707906269855,
           "streamCancellation": true,
           "throughput": {
             "p50": 72,
@@ -11315,7 +11308,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "safety",
-          "cacheHitRate": 0.486795643497933,
+          "cacheHitRate": 0.48524524852581163,
           "streamCancellation": false,
           "throughput": {
             "p50": 217,
@@ -11337,7 +11330,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5496267021475008,
+          "cacheHitRate": 0.5481623689924234,
           "streamCancellation": true,
           "throughput": {
             "p50": 197,
@@ -11359,7 +11352,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.43177480016719655,
+          "cacheHitRate": 0.4305592824095887,
           "streamCancellation": true,
           "throughput": {
             "p50": 192,
@@ -11381,7 +11374,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5590899977035674,
+          "cacheHitRate": 0.5576764306796993,
           "streamCancellation": true,
           "throughput": {
             "p50": 163,
@@ -11461,7 +11454,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7249184453313589,
+          "cacheHitRate": 0.7246923639913967,
           "streamCancellation": false,
           "throughput": {
             "p50": 195,
@@ -11527,7 +11520,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.5223545209657243,
+          "cacheHitRate": 0.5226050539718874,
           "streamCancellation": true,
           "throughput": {
             "p50": 129,
@@ -11549,7 +11542,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.3430958810968879,
+          "cacheHitRate": 0.34333702899479174,
           "streamCancellation": false,
           "throughput": {
             "p50": 333,
@@ -11571,7 +11564,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.3852781488632491,
+          "cacheHitRate": 0.3842756057507826,
           "streamCancellation": true,
           "throughput": {
             "p50": 224,
@@ -11593,7 +11586,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5987525261436542,
+          "cacheHitRate": 0.598810227413514,
           "streamCancellation": false,
           "throughput": {
             "p50": 126.5,
@@ -11615,7 +11608,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp16",
           "privacy": "private",
-          "cacheHitRate": 0.6094931600759248,
+          "cacheHitRate": 0.6087047529291508,
           "streamCancellation": true,
           "throughput": {
             "p50": 584,
@@ -11645,14 +11638,14 @@ window.OPEN_MODEL_DATA = {
           "status": -5,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.6219203512724778,
+          "cacheHitRate": 0.6214801115772313,
           "streamCancellation": false,
           "throughput": {
             "p50": 15,
             "p75": 12,
-            "p90": 8,
-            "p95": 6,
-            "p99": 3
+            "p90": 9,
+            "p95": 7,
+            "p99": 4
           }
         },
         {
@@ -11667,14 +11660,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.6057499447019887,
+          "cacheHitRate": 0.6046457386204781,
           "streamCancellation": true,
           "throughput": {
-            "p50": 19,
-            "p75": 16,
-            "p90": 13,
-            "p95": 11,
-            "p99": 8
+            "p50": 18,
+            "p75": 15,
+            "p90": 12,
+            "p95": 10,
+            "p99": 7
           }
         },
         {
@@ -11689,14 +11682,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7350864668702506,
+          "cacheHitRate": 0.7347494214425747,
           "streamCancellation": true,
           "throughput": {
-            "p50": 20,
-            "p75": 16,
-            "p90": 13,
-            "p95": 11,
-            "p99": 8
+            "p50": 19,
+            "p75": 15,
+            "p90": 12,
+            "p95": 9,
+            "p99": 6
           }
         },
         {
@@ -11711,7 +11704,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.6498578062360431,
+          "cacheHitRate": 0.6497429729534159,
           "streamCancellation": true,
           "throughput": {
             "p50": 30,
@@ -11733,13 +11726,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5490003706748223,
+          "cacheHitRate": 0.5535631390383604,
           "streamCancellation": true,
           "throughput": {
-            "p50": 43,
-            "p75": 29,
-            "p90": 19,
-            "p95": 13,
+            "p50": 48,
+            "p75": 31,
+            "p90": 20,
+            "p95": 12,
             "p99": 6
           }
         }
@@ -11766,11 +11759,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0.6134695271875883,
           "streamCancellation": false,
           "throughput": {
-            "p50": 52,
-            "p75": 38,
-            "p90": 27,
+            "p50": 51,
+            "p75": 37,
+            "p90": 26,
             "p95": 21,
-            "p99": 13
+            "p99": 12
           }
         }
       ]
@@ -11796,11 +11789,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0.7788494712675385,
           "streamCancellation": true,
           "throughput": {
-            "p50": 87,
-            "p75": 64,
-            "p90": 43,
-            "p95": 34,
-            "p99": 16
+            "p50": 86,
+            "p75": 62,
+            "p90": 42,
+            "p95": 33,
+            "p99": 17
           }
         }
       ]
@@ -11823,12 +11816,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "logs",
-          "cacheHitRate": 0.22953622701882753,
+          "cacheHitRate": 0.23080899114246964,
           "streamCancellation": false,
           "throughput": {
             "p50": 71,
-            "p75": 54,
-            "p90": 35,
+            "p75": 55,
+            "p90": 36,
             "p95": 25,
             "p99": 11
           }
@@ -11845,10 +11838,10 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.3424942804767784,
+          "cacheHitRate": 0.34188190212309205,
           "streamCancellation": true,
           "throughput": {
-            "p50": 69,
+            "p50": 68,
             "p75": 56,
             "p90": 44,
             "p95": 39,
@@ -11867,13 +11860,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.23543718837407274,
+          "cacheHitRate": 0.21931389300936965,
           "streamCancellation": true,
           "throughput": {
             "p50": 75,
             "p75": 53,
-            "p90": 42.4,
-            "p95": 33.6,
+            "p90": 42.6,
+            "p95": 33.9,
             "p99": 30
           }
         },
@@ -11889,10 +11882,10 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.1520106939728371,
+          "cacheHitRate": 0.1518798965719359,
           "streamCancellation": true,
           "throughput": {
-            "p50": 62,
+            "p50": 63,
             "p75": 56,
             "p90": 52,
             "p95": 49,
@@ -11911,14 +11904,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.4379521928045331,
+          "cacheHitRate": 0.43728529875357874,
           "streamCancellation": true,
           "throughput": {
-            "p50": 73,
+            "p50": 74,
             "p75": 57,
-            "p90": 42,
-            "p95": 34,
-            "p99": 19
+            "p90": 41,
+            "p95": 32,
+            "p99": 18.12
           }
         },
         {
@@ -11933,14 +11926,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.4863658210296313,
+          "cacheHitRate": 0.4861509289960891,
           "streamCancellation": true,
           "throughput": {
-            "p50": 19,
+            "p50": 18,
             "p75": 12,
             "p90": 9,
             "p95": 8,
-            "p99": 6.48
+            "p99": 6.31
           }
         },
         {
@@ -11958,7 +11951,7 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 51.5,
+            "p50": 50,
             "p75": 28,
             "p90": 25,
             "p95": 23,
@@ -11980,11 +11973,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 149,
-            "p75": 106,
-            "p90": 71.1,
-            "p95": 53,
-            "p99": 28
+            "p50": 140,
+            "p75": 95,
+            "p90": 58,
+            "p95": 40,
+            "p99": 25
           }
         },
         {
@@ -12002,11 +11995,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 395.5,
-            "p75": 356.25,
-            "p90": 295.6,
-            "p95": 252.65,
-            "p99": 83.93
+            "p50": 398,
+            "p75": 360.5,
+            "p90": 296.4,
+            "p95": 248.8,
+            "p99": 89.83
           }
         },
         {
@@ -12021,14 +12014,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.3209719939971211,
+          "cacheHitRate": 0.32119101586434123,
           "streamCancellation": false,
           "throughput": {
-            "p50": 420,
-            "p75": 253.75,
-            "p90": 156,
-            "p95": 120,
-            "p99": 67
+            "p50": 429,
+            "p75": 264,
+            "p90": 160,
+            "p95": 121,
+            "p99": 69
           }
         },
         {
@@ -12043,14 +12036,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.42698137266168773,
+          "cacheHitRate": 0.4272406973012135,
           "streamCancellation": false,
           "throughput": {
-            "p50": 210,
+            "p50": 215,
             "p75": 162,
-            "p90": 132.5,
-            "p95": 118.25,
-            "p99": 85.45
+            "p90": 132.7,
+            "p95": 115,
+            "p99": 55.88
           }
         }
       ]
@@ -12073,13 +12066,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "logs",
-          "cacheHitRate": 0.04935025947429111,
+          "cacheHitRate": 0.06092796422253264,
           "streamCancellation": false,
           "throughput": {
             "p50": 20,
-            "p75": 14,
+            "p75": 15,
             "p90": 8,
-            "p95": 6.4,
+            "p95": 7,
             "p99": 4
           }
         },
@@ -12095,12 +12088,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.3534446224138843,
+          "cacheHitRate": 0.3528721307713392,
           "streamCancellation": true,
           "throughput": {
-            "p50": 155,
-            "p75": 116,
-            "p90": 80,
+            "p50": 152,
+            "p75": 114,
+            "p90": 79,
             "p95": 69,
             "p99": 50
           }
@@ -12117,14 +12110,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.46997290332226993,
+          "cacheHitRate": 0.45515773952916766,
           "streamCancellation": false,
           "throughput": {
-            "p50": 63,
-            "p75": 45,
-            "p90": 33.6,
-            "p95": 26.5,
-            "p99": 18.96
+            "p50": 61.5,
+            "p75": 45.75,
+            "p90": 38.3,
+            "p95": 34,
+            "p99": 28.15
           }
         },
         {
@@ -12139,14 +12132,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.7536531500863253,
+          "cacheHitRate": 0.7575330142062093,
           "streamCancellation": true,
           "throughput": {
-            "p50": 299,
-            "p75": 193.75,
-            "p90": 100,
-            "p95": 85.35,
-            "p99": 48.69
+            "p50": 292,
+            "p75": 170.5,
+            "p90": 99,
+            "p95": 87,
+            "p99": 63.78
           }
         },
         {
@@ -12161,14 +12154,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.7901106100089212,
+          "cacheHitRate": 0.7877588464819979,
           "streamCancellation": false,
           "throughput": {
-            "p50": 196,
-            "p75": 133,
-            "p90": 87,
-            "p95": 66,
-            "p99": 29
+            "p50": 197,
+            "p75": 134,
+            "p90": 88,
+            "p95": 67,
+            "p99": 31
           }
         },
         {
@@ -12183,14 +12176,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.4752019093710701,
+          "cacheHitRate": 0.47598138269096973,
           "streamCancellation": true,
           "throughput": {
-            "p50": 297,
-            "p75": 210,
-            "p90": 125,
-            "p95": 86.2,
-            "p99": 45.56
+            "p50": 305.5,
+            "p75": 228,
+            "p90": 132,
+            "p95": 111.3,
+            "p99": 64
           }
         },
         {
@@ -12205,14 +12198,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5800092491321932,
+          "cacheHitRate": 0.5823093431066646,
           "streamCancellation": true,
           "throughput": {
-            "p50": 131,
+            "p50": 128.5,
             "p75": 110,
-            "p90": 72,
-            "p95": 49.15,
-            "p99": 25.26
+            "p90": 75.4,
+            "p95": 53,
+            "p99": 32.37
           }
         },
         {
@@ -12227,14 +12220,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.6897062361474495,
+          "cacheHitRate": 0.705534444770064,
           "streamCancellation": true,
           "throughput": {
-            "p50": 127,
+            "p50": 125,
             "p75": 98,
-            "p90": 69,
+            "p90": 69.2,
             "p95": 52,
-            "p99": 26.92
+            "p99": 26
           }
         },
         {
@@ -12249,14 +12242,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8064696452688709,
+          "cacheHitRate": 0.8081140933941822,
           "streamCancellation": true,
           "throughput": {
-            "p50": 446,
-            "p75": 355.75,
-            "p90": 262.5,
-            "p95": 160.75,
-            "p99": 45.25
+            "p50": 424,
+            "p75": 315,
+            "p90": 272,
+            "p95": 234.15,
+            "p99": 107.61
           }
         },
         {
@@ -12271,14 +12264,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5369801326430922,
+          "cacheHitRate": 0.5378980341942791,
           "streamCancellation": false,
           "throughput": {
-            "p50": 289,
+            "p50": 288,
             "p75": 185,
             "p90": 118,
-            "p95": 89,
-            "p99": 45
+            "p95": 90,
+            "p99": 45.91
           }
         },
         {
@@ -12293,14 +12286,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.7161148124532452,
+          "cacheHitRate": 0.7188837531423878,
           "streamCancellation": true,
           "throughput": {
-            "p50": 158.5,
-            "p75": 123.25,
-            "p90": 80,
-            "p95": 65.75,
-            "p99": 45.75
+            "p50": 159,
+            "p75": 141,
+            "p90": 119,
+            "p95": 103.8,
+            "p99": 64
           }
         }
       ]
@@ -12330,13 +12323,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.497860501802212,
+          "cacheHitRate": 0.4977574318490934,
           "streamCancellation": false,
           "throughput": {
             "p50": 98,
-            "p75": 82,
+            "p75": 83,
             "p90": 67,
-            "p95": 55,
+            "p95": 56,
             "p99": 40
           }
         },
@@ -12352,14 +12345,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.40950868353301656,
+          "cacheHitRate": 0.41031334199715375,
           "streamCancellation": true,
           "throughput": {
-            "p50": 119,
-            "p75": 89,
-            "p90": 65,
-            "p95": 53,
-            "p99": 38
+            "p50": 124,
+            "p75": 91,
+            "p90": 68,
+            "p95": 56,
+            "p99": 40
           }
         }
       ]
@@ -12382,11 +12375,11 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.964984807557844,
+          "cacheHitRate": 0.9649558604969316,
           "streamCancellation": false,
           "throughput": {
             "p50": 74,
-            "p75": 53,
+            "p75": 52,
             "p90": 33,
             "p95": 22,
             "p99": 9
@@ -12404,14 +12397,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9507571405882371,
+          "cacheHitRate": 0.9508500677207388,
           "streamCancellation": false,
           "throughput": {
-            "p50": 73,
-            "p75": 51,
+            "p50": 74,
+            "p75": 52,
             "p90": 35,
-            "p95": 22,
-            "p99": 8
+            "p95": 23,
+            "p99": 10
           }
         }
       ]
@@ -12434,14 +12427,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "int4",
           "privacy": "logs",
-          "cacheHitRate": 0.5318898630486858,
+          "cacheHitRate": 0.5362222594350524,
           "streamCancellation": true,
           "throughput": {
-            "p50": 40,
-            "p75": 32,
+            "p50": 39,
+            "p75": 31,
             "p90": 24,
             "p95": 20,
-            "p99": 14
+            "p99": 12.96
           }
         },
         {
@@ -12456,14 +12449,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.5718073971244287,
+          "cacheHitRate": 0.5673585957000471,
           "streamCancellation": true,
           "throughput": {
-            "p50": 40,
-            "p75": 35,
-            "p90": 29,
-            "p95": 24.6,
-            "p99": 20.04
+            "p50": 39,
+            "p75": 34.25,
+            "p90": 28.3,
+            "p95": 24,
+            "p99": 19.66
           }
         },
         {
@@ -12478,14 +12471,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.1824717420226256,
+          "cacheHitRate": 0.1977106153894668,
           "streamCancellation": true,
           "throughput": {
             "p50": 47,
-            "p75": 36,
+            "p75": 34.75,
             "p90": 29,
             "p95": 27,
-            "p99": 20.7
+            "p99": 19.55
           }
         },
         {
@@ -12515,10 +12508,10 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "int4",
           "privacy": "private",
-          "cacheHitRate": 0.6048425062060309,
+          "cacheHitRate": 0.6095012298560794,
           "streamCancellation": false,
           "throughput": {
-            "p50": 59,
+            "p50": 58,
             "p75": 46,
             "p90": 36,
             "p95": 28,
@@ -12537,14 +12530,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.5719236730720663,
+          "cacheHitRate": 0.5765991507354963,
           "streamCancellation": true,
           "throughput": {
             "p50": 91,
-            "p75": 65,
-            "p90": 48,
-            "p95": 39,
-            "p99": 26
+            "p75": 64,
+            "p90": 47,
+            "p95": 38,
+            "p99": 25
           }
         },
         {
@@ -12559,14 +12552,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.4853173354199122,
+          "cacheHitRate": 0.49155892199800366,
           "streamCancellation": true,
           "throughput": {
-            "p50": 55,
-            "p75": 45,
+            "p50": 56,
+            "p75": 46,
             "p90": 38,
-            "p95": 32.5,
-            "p99": 23.7
+            "p95": 33,
+            "p99": 25
           }
         },
         {
@@ -12581,14 +12574,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7530616748888646,
+          "cacheHitRate": 0.7526938908489168,
           "streamCancellation": true,
           "throughput": {
-            "p50": 41,
-            "p75": 19.25,
+            "p50": 53,
+            "p75": 24,
             "p90": 16,
             "p95": 15,
-            "p99": 12
+            "p99": 13
           }
         },
         {
@@ -12603,7 +12596,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "int4",
           "privacy": "private",
-          "cacheHitRate": 0.4846491357178033,
+          "cacheHitRate": 0.4830441898916272,
           "streamCancellation": true,
           "throughput": {
             "p50": 39,
@@ -12625,14 +12618,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "int4",
           "privacy": "private",
-          "cacheHitRate": 0.48003492394668673,
+          "cacheHitRate": 0.48113088890792566,
           "streamCancellation": true,
           "throughput": {
-            "p50": 36,
-            "p75": 25,
-            "p90": 17.4,
-            "p95": 11.2,
-            "p99": 7.26
+            "p50": 38,
+            "p75": 28,
+            "p90": 22,
+            "p95": 15,
+            "p99": 8.2
           }
         },
         {
@@ -12647,14 +12640,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.553649930184135,
+          "cacheHitRate": 0.5547219610178448,
           "streamCancellation": false,
           "throughput": {
-            "p50": 22,
+            "p50": 21.5,
             "p75": 19,
-            "p90": 17,
-            "p95": 16,
-            "p99": 8.62
+            "p90": 16,
+            "p95": 15.25,
+            "p99": 8.3
           }
         },
         {
@@ -12669,14 +12662,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.7344151483893133,
+          "cacheHitRate": 0.7348766426189365,
           "streamCancellation": true,
           "throughput": {
             "p50": 29,
             "p75": 24,
             "p90": 19,
             "p95": 16,
-            "p99": 11.72
+            "p99": 11
           }
         },
         {
@@ -12691,14 +12684,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.6335853647432235,
+          "cacheHitRate": 0.6378414106668663,
           "streamCancellation": true,
           "throughput": {
-            "p50": 58,
-            "p75": 42.25,
-            "p90": 28.8,
-            "p95": 20.9,
-            "p99": 15.29
+            "p50": 59,
+            "p75": 41,
+            "p90": 27,
+            "p95": 23.35,
+            "p99": 17.27
           }
         }
       ]
@@ -12766,14 +12759,14 @@ window.OPEN_MODEL_DATA = {
           "status": -2,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8733517378695816,
+          "cacheHitRate": 0.8733114019097391,
           "streamCancellation": true,
           "throughput": {
             "p50": 24,
-            "p75": 12.25,
+            "p75": 12,
             "p90": 6,
             "p95": 5,
-            "p99": 3.37
+            "p99": 3.36
           }
         },
         {
@@ -12785,10 +12778,10 @@ window.OPEN_MODEL_DATA = {
             0.01029,
             0.9702
           ],
-          "status": -2,
+          "status": -5,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.8431762132829673,
+          "cacheHitRate": 0.8432895827364737,
           "streamCancellation": true,
           "throughput": {
             "p50": 10,
@@ -12818,7 +12811,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "int4",
           "privacy": "private",
-          "cacheHitRate": 0.8224998949519944,
+          "cacheHitRate": 0.822025394394442,
           "streamCancellation": true,
           "throughput": {
             "p50": 108,
@@ -12840,7 +12833,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "int4",
           "privacy": "private",
-          "cacheHitRate": 0.7995064170449231,
+          "cacheHitRate": 0.8036266701375141,
           "streamCancellation": false,
           "throughput": {
             "p50": 59,
@@ -12862,7 +12855,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.8841377124929767,
+          "cacheHitRate": 0.8842397701929726,
           "streamCancellation": true,
           "throughput": {
             "p50": 80,
@@ -12884,7 +12877,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8867908309134155,
+          "cacheHitRate": 0.8835869605901825,
           "streamCancellation": false,
           "throughput": {
             "p50": 23,
@@ -12906,7 +12899,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8763942259203572,
+          "cacheHitRate": 0.8762258971290439,
           "streamCancellation": false,
           "throughput": {
             "p50": 84,
@@ -12928,7 +12921,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.8185573072165452,
+          "cacheHitRate": 0.8184967187763468,
           "streamCancellation": true,
           "throughput": {
             "p50": 86,
@@ -12950,7 +12943,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.8416469363880329,
+          "cacheHitRate": 0.8417433461969029,
           "streamCancellation": true,
           "throughput": {
             "p50": 146,
@@ -12980,12 +12973,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.47145072376269287,
+          "cacheHitRate": 0.4715303520652396,
           "streamCancellation": true,
           "throughput": {
-            "p50": 30,
-            "p75": 18,
-            "p90": 10,
+            "p50": 32,
+            "p75": 19,
+            "p90": 11,
             "p95": 8,
             "p99": 6
           }
@@ -13002,14 +12995,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.640866359332015,
+          "cacheHitRate": 0.6419459735570009,
           "streamCancellation": false,
           "throughput": {
-            "p50": 18,
-            "p75": 16,
+            "p50": 20,
+            "p75": 17,
             "p90": 14,
             "p95": 12,
-            "p99": 10.19
+            "p99": 8
           }
         },
         {
@@ -13024,7 +13017,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.661288607356265,
+          "cacheHitRate": 0.6622351520337609,
           "streamCancellation": true,
           "throughput": {
             "p50": 74,
@@ -13054,7 +13047,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9219093055508951,
+          "cacheHitRate": 0.9222531889478566,
           "streamCancellation": true,
           "throughput": {
             "p50": 205,
@@ -13076,7 +13069,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.9460765147250868,
+          "cacheHitRate": 0.946326026351603,
           "streamCancellation": true,
           "throughput": {
             "p50": 92,
@@ -13098,7 +13091,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.7789159508319322,
+          "cacheHitRate": 0.7767601827953848,
           "streamCancellation": false,
           "throughput": {
             "p50": 131,
@@ -13120,7 +13113,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.624715928425306,
+          "cacheHitRate": 0.624370828020751,
           "streamCancellation": true,
           "throughput": {
             "p50": 188,
@@ -13142,7 +13135,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8706060478393689,
+          "cacheHitRate": 0.869648572191651,
           "streamCancellation": true,
           "throughput": {
             "p50": 360,
@@ -13175,8 +13168,8 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 20,
-            "p75": 14.25,
+            "p50": 19,
+            "p75": 14,
             "p90": 10,
             "p95": 9,
             "p99": 7
@@ -13197,9 +13190,9 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 17,
+            "p50": 16,
             "p75": 13,
-            "p90": 11,
+            "p90": 10,
             "p95": 8,
             "p99": 4
           }
@@ -13221,9 +13214,9 @@ window.OPEN_MODEL_DATA = {
           "throughput": {
             "p50": 16,
             "p75": 13,
-            "p90": 10.3,
+            "p90": 11,
             "p95": 7,
-            "p99": 3.83
+            "p99": 4
           }
         },
         {
@@ -13238,7 +13231,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.5332697984183632,
+          "cacheHitRate": 0.5311686310750795,
           "streamCancellation": true,
           "throughput": {
             "p50": 36,
@@ -13260,13 +13253,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.39825582318701985,
+          "cacheHitRate": 0.3956422512627285,
           "streamCancellation": true,
           "throughput": {
-            "p50": 27,
-            "p75": 16,
-            "p90": 13,
-            "p95": 11,
+            "p50": 21,
+            "p75": 14,
+            "p90": 12,
+            "p95": 10,
             "p99": 8
           }
         }
@@ -13290,12 +13283,12 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.8790912532631519,
+          "cacheHitRate": 0.8785839272845117,
           "streamCancellation": false,
           "throughput": {
-            "p50": 83,
-            "p75": 65,
-            "p90": 45,
+            "p50": 80.5,
+            "p75": 57,
+            "p90": 42,
             "p95": 34,
             "p99": 27
           }
@@ -13342,7 +13335,7 @@ window.OPEN_MODEL_DATA = {
             "p75": 53,
             "p90": 51,
             "p95": 50,
-            "p99": 48
+            "p99": 46.12
           }
         },
         {
@@ -13357,14 +13350,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.4865616816062898,
+          "cacheHitRate": 0.48589022024358414,
           "streamCancellation": true,
           "throughput": {
-            "p50": 53,
-            "p75": 48,
-            "p90": 44,
-            "p95": 41,
-            "p99": 30
+            "p50": 48,
+            "p75": 43,
+            "p90": 39,
+            "p95": 38,
+            "p99": 29.68
           }
         },
         {
@@ -13379,14 +13372,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.25367224696960605,
+          "cacheHitRate": 0.2537708384581926,
           "streamCancellation": true,
           "throughput": {
-            "p50": 87,
-            "p75": 80,
-            "p90": 67,
-            "p95": 57,
-            "p99": 41.71
+            "p50": 91,
+            "p75": 83,
+            "p90": 68,
+            "p95": 58,
+            "p99": 43.07
           }
         },
         {
@@ -13401,13 +13394,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "logs",
-          "cacheHitRate": 0.03425652939944345,
+          "cacheHitRate": 0.035461456432639045,
           "streamCancellation": true,
           "throughput": {
             "p50": 36,
             "p75": 26,
             "p90": 17,
-            "p95": 14.55,
+            "p95": 15,
             "p99": 4
           }
         },
@@ -13423,13 +13416,13 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "cacheHitRate": 0.3208505804692005,
+          "cacheHitRate": 0.3210800145480739,
           "streamCancellation": true,
           "throughput": {
-            "p50": 52,
-            "p75": 46.75,
-            "p90": 40,
-            "p95": 36,
+            "p50": 48,
+            "p75": 42,
+            "p90": 38,
+            "p95": 35,
             "p99": 28
           }
         },
@@ -13445,7 +13438,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.38790432337891173,
+          "cacheHitRate": 0.3873972365144692,
           "streamCancellation": true,
           "throughput": {
             "p50": 45,
@@ -13475,7 +13468,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9363295018196988,
+          "cacheHitRate": 0.9374450418069937,
           "streamCancellation": false,
           "throughput": {
             "p50": 71,
@@ -13497,7 +13490,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.9069869240554354,
+          "cacheHitRate": 0.9090372312091467,
           "streamCancellation": false,
           "throughput": {
             "p50": 32,
@@ -13539,7 +13532,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.9431762758579341,
+          "cacheHitRate": 0.9437420914187932,
           "streamCancellation": true,
           "throughput": {
             "p50": 53,
@@ -13606,7 +13599,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "logs",
-          "cacheHitRate": 0.5848703188759985,
+          "cacheHitRate": 0.5846781234179873,
           "streamCancellation": false,
           "throughput": {
             "p50": 62.5,
@@ -13628,7 +13621,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.5862482540204158,
+          "cacheHitRate": 0.5875410792448565,
           "streamCancellation": false,
           "throughput": {
             "p50": 193,
@@ -13650,7 +13643,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
-          "cacheHitRate": 0.008400008487600247,
+          "cacheHitRate": 0.010610798031746546,
           "streamCancellation": false,
           "throughput": {
             "p50": 31,
@@ -13694,7 +13687,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.16062997596404155,
+          "cacheHitRate": 0.16068338537766727,
           "streamCancellation": true,
           "throughput": {
             "p50": 92,
@@ -13738,7 +13731,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
-          "cacheHitRate": 0.042128711008905646,
+          "cacheHitRate": 0.04180967455453443,
           "streamCancellation": false,
           "throughput": {
             "p50": 244.5,
@@ -13760,7 +13753,7 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.673460752768027,
+          "cacheHitRate": 0.6723831724044981,
           "streamCancellation": true,
           "throughput": {
             "p50": 78,
@@ -13790,14 +13783,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.8720177026204746,
+          "cacheHitRate": 0.875569378701405,
           "streamCancellation": false,
           "throughput": {
-            "p50": 149,
-            "p75": 73.5,
-            "p90": 40,
-            "p95": 26,
-            "p99": 22.3
+            "p50": 155,
+            "p75": 83.5,
+            "p90": 42.2,
+            "p95": 33,
+            "p99": 22.82
           }
         },
         {
@@ -13812,14 +13805,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
-          "cacheHitRate": 0.938637078346912,
+          "cacheHitRate": 0.9407962876126867,
           "streamCancellation": true,
           "throughput": {
-            "p50": 101,
-            "p75": 68,
-            "p90": 49,
-            "p95": 41,
-            "p99": 32
+            "p50": 99,
+            "p75": 64,
+            "p90": 47,
+            "p95": 38,
+            "p99": 31.27
           }
         },
         {
@@ -13834,14 +13827,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "unknown",
           "privacy": "private",
-          "cacheHitRate": 0.783139176055297,
+          "cacheHitRate": 0.7831356139367011,
           "streamCancellation": true,
           "throughput": {
-            "p50": 99,
-            "p75": 68,
-            "p90": 54.2,
-            "p95": 47.7,
-            "p99": 39.58
+            "p50": 172,
+            "p75": 122,
+            "p90": 88,
+            "p95": 66,
+            "p99": 35.11
           }
         },
         {
@@ -13856,14 +13849,14 @@ window.OPEN_MODEL_DATA = {
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
-          "cacheHitRate": 0.23717546256970862,
+          "cacheHitRate": 0.23604728613440942,
           "streamCancellation": true,
           "throughput": {
-            "p50": 484,
+            "p50": 485,
             "p75": 394,
-            "p90": 333,
-            "p95": 293,
-            "p99": 200
+            "p90": 334,
+            "p95": 294,
+            "p99": 205.54
           }
         },
         {
@@ -13881,15 +13874,15 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0.6821602631285276,
           "streamCancellation": true,
           "throughput": {
-            "p50": 266,
-            "p75": 199,
-            "p90": 155,
-            "p95": 132,
-            "p99": 76
+            "p50": 265,
+            "p75": 198,
+            "p90": 154,
+            "p95": 131.55,
+            "p99": 78
           }
         }
       ]
     }
   ],
-  "refreshedAt": "2026-11-28T15:01:04.422Z"
+  "refreshedAt": "2026-11-28T15:02:32.759Z"
 };
