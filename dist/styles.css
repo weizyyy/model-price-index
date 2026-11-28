@@ -207,6 +207,12 @@ th { color: var(--muted); }
 .rate-sort i::after { border-top: .23rem solid currentColor; }
 th[aria-sort] .rate-sort i { opacity: 1; }
 th[aria-sort='ascending'] .rate-sort i::after, th[aria-sort='descending'] .rate-sort i::before { opacity: .22; }
+.endpoint-name { display: flex; align-items: center; gap: .16rem; }
+.endpoint-name > span:first-child { min-width: 0; }
+.endpoint-link { display: grid; place-items: center; flex: 0 0 auto; width: max(1.5rem, .95em); min-height: 1em; border-radius: 4px; color: var(--muted); }
+.endpoint-link:hover, .endpoint-link:focus-visible { color: var(--green); }
+.endpoint-link svg { width: .8em; height: .8em; transform: translateY(.06em); fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.endpoint-rank { margin-inline-start: .12rem; padding: .08rem .28rem; border-radius: 4px; background: var(--soft); color: var(--green); font: 650 .7rem/1.35 var(--mono); }
 td small, .endpoint-tag { display: block; color: var(--muted); font-size: .77rem; }
 .endpoint-tag { display: flex; align-items: center; gap: .1rem; font-weight: 400; }
 .endpoint-tag span { min-width: 0; }

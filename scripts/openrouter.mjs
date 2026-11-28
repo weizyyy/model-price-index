@@ -206,6 +206,7 @@ async function modelPrices(model) {
     if (!row.provider_name || !row.tag || !pricing) throw new Error(`Incomplete endpoint data for ${model.id}.`);
     const detail = details.get(row.tag);
     const endpoint = { provider: row.provider_name, tag: row.tag, tier: row.service_tier ?? null, rates: tokenRates(pricing), status: row.status ?? null, quantization: row.quantization ?? null, privacy: detail?.privacy ?? 'unreported' };
+    if (detail?.id) endpoint.endpointId = detail.id;
     const cacheHitRate = cacheHitRates.get(detail?.id);
     if (cacheHitRate !== undefined) endpoint.cacheHitRate = cacheHitRate;
     if (typeof detail?.streamCancellation === 'boolean') endpoint.streamCancellation = detail.streamCancellation;

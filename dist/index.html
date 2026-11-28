@@ -141,13 +141,12 @@
           <p id="no-eligible" class="no-eligible" role="status" data-i="noEligible" hidden>No eligible endpoints match these filters.</p>
           <p id="input-error" class="input-error" role="alert" data-i="inputError" hidden>Enter a non-negative output ratio and a cache ratio between 0% and 100%.</p>
           <div class="cache-notice" id="cache-notice" hidden>
-            <p id="cache-warning" role="status" data-i="cacheWarning">Highlighted providers may fall short of your target. Their observed cache hit rates are more than 3 percentage points below it.</p>
-            <label class="tick"><input id="exclude-cache-shortfall" type="checkbox"><span data-i="excludeCacheShortfall">Exclude endpoints below the cache threshold from the top three</span></label>
+            <p id="cache-warning" role="status">Some endpoints may fall short of your target. Their observed cache hit rates are more than 3 percentage points below it.</p>
+            <label class="tick"><input id="exclude-cache-shortfall" type="checkbox"><span data-i="excludeCacheShortfall">Exclude endpoints below the cache threshold</span></label>
           </div>
-          <p id="no-ranked" class="no-eligible" role="status" hidden></p>
           <div class="result" id="result" aria-live="polite">
             <div>
-              <p class="result-label" id="winner-label" data-i="cheapest">Lowest-cost provider</p>
+              <p class="result-label" id="winner-label" data-i="cheapestEndpoint">Lowest-cost endpoint</p>
               <div class="rank-endpoints" id="winner"></div>
             </div>
             <div class="rank-metrics">
@@ -157,7 +156,7 @@
             <div class="result-amount"><p class="amount" id="cost"></p><p class="result-unit" data-i="unit">Total cost / 1M tokens</p></div>
           </div>
           <div class="alternate-rate" id="second-result" hidden>
-            <p class="alternate-label" data-i="secondLowest">Second-lowest-cost provider</p>
+            <p class="alternate-label" data-i="secondEndpoint">Second-lowest-cost endpoint</p>
             <div class="alternate-values">
               <div class="rank-endpoints" id="second-provider"></div>
               <div class="rank-metrics">
@@ -168,7 +167,7 @@
             </div>
           </div>
           <div class="alternate-rate" id="third-result" hidden>
-            <p class="alternate-label" data-i="thirdLowest">Third-lowest-cost provider</p>
+            <p class="alternate-label" data-i="thirdEndpoint">Third-lowest-cost endpoint</p>
             <div class="alternate-values">
               <div class="rank-endpoints" id="third-provider"></div>
               <div class="rank-metrics">
@@ -227,7 +226,7 @@
     <footer class="footer">
       <p id="pricing-date"></p>
       <p data-i="method">Estimates assume requests meet endpoint limits and exclude cache-write fees. Unpriced cache reads use the ordinary input rate. Endpoints whose snapshot status is −5 are omitted.</p>
-      <p data-i="cacheSource">Cache hit rates come from OpenRouter endpoint usage for the UTC day of the snapshot. In Providers Data mode, endpoints without a reported rate show no estimated cost and are excluded from the top three.</p>
+      <p data-i="cacheSource">Cache hit rates come from OpenRouter endpoint usage for the UTC day of the snapshot. Providers Data mode includes endpoints with a reported cache hit rate.</p>
       <div class="footer-notices">
         <p><span data-i="dataCredit">Weekly rankings and token usage from</span> <a href="https://openrouter.ai/rankings?models=open&amp;view=week#leaderboard-table">OpenRouter</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> <span data-i="dataSelection">(top 50 eligible open-weight models)</span> <a class="footer-methodology" href="https://openrouter.ai/docs/guides/features/rankings-methodology" target="_blank" rel="noopener" data-i="methodology">Ranking methodology</a></p>
         <p data-i="trademark">OpenRouter is a U.S. registered trademark of OpenRouter, Inc., and trademarks appearing in provider names belong to their respective owners.</p>
@@ -241,6 +240,13 @@
     </footer>
   </main>
   <p id="endpoint-copy-status" class="sr-only" role="status"></p>
+  <template id="endpoint-details-link">
+    <a class="endpoint-link" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+        <path d="M9 2.5h4.5V7M13.5 2.5l-6 6M6.5 4.5H4A1.5 1.5 0 0 0 2.5 6v6A1.5 1.5 0 0 0 4 13.5h6a1.5 1.5 0 0 0 1.5-1.5V9.5"/>
+      </svg>
+    </a>
+  </template>
   <template id="endpoint-copy-button">
     <button class="endpoint-copy" type="button">
       <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">

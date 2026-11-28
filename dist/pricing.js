@@ -155,25 +155,15 @@ window.PriceIndex = (() => {
     return [...new Set(quotes.map((quote) => name(quote, byEndpoint)))].sort((a, b) => a.localeCompare(b, 'en'));
   }
 
-  function providerRanks(quotes, r, c, byEndpoint) {
-    const bestByKey = new Map();
-    for (const quote of quotes) {
-      const total = estimatedCost(quote, r, c);
-      if (total === null) continue;
-      const key = byEndpoint ? quote.tag : quote.provider;
-      const current = bestByKey.get(key);
-      if (!current || total < current.total - epsilon || (Math.abs(total - current.total) <= epsilon && current.quote.tier && !quote.tier)) {
-        bestByKey.set(key, { quote, total });
-      }
-    }
-    const ranked = [...bestByKey.values()].sort((a, b) => a.total - b.total);
+  function endpointRanks(offers) {
+    const ranked = offers.filter(({ total }) => total !== null).sort((a, b) => a.total - b.total);
     const levels = [];
     for (const { quote, total } of ranked) {
       const previous = levels.at(-1);
       if (previous && Math.abs(total - previous.total) <= epsilon) previous.quotes.push(quote);
       else levels.push({ total, quotes: [quote] });
     }
-    return levels.map((level) => ({ ...level, names: distinctNames(level.quotes, byEndpoint) }));
+    return levels;
   }
 
   function groupQuotes(quotes, byEndpoint) {
@@ -247,5 +237,5 @@ window.PriceIndex = (() => {
     }).sort((a, b) => a.start - b.start || a.end - b.end);
   }
 
-  return { listed, comparesEndpoints, fixedType, eligibleEndpoints, currentRates, periodsFor, includesTime, shiftWindows, quotesFor, cost, estimatedCost, cacheShortfall, name, providerRanks, groupQuotes, chartLimit, regionsFor, intervalsFor };
+  return { listed, comparesEndpoints, fixedType, eligibleEndpoints, currentRates, periodsFor, includesTime, shiftWindows, quotesFor, cost, estimatedCost, cacheShortfall, name, endpointRanks, groupQuotes, chartLimit, regionsFor, intervalsFor };
 })();

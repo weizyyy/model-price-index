@@ -5,6 +5,7 @@ const destination = new URL('../dist/models.js', import.meta.url);
 const pending = new URL(`./models.js.${process.pid}.tmp`, destination);
 const scriptPrefix = 'window.OPEN_MODEL_DATA = ';
 const datePattern = /^\d{4}-\d{2}-\d{2}$/;
+const endpointIdPattern = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 
 async function readSnapshot() {
   let script;
@@ -29,6 +30,8 @@ function verify(snapshot) {
     throw new Error(`The snapshot must contain a weekly ranking date and endpoint results for ${weeklyModelLimit} distinct models.`);
   }
   const endpoints = snapshot.models.flatMap(({ endpoints }) => endpoints).filter(({ status }) => status !== -5);
+  const missingEndpointId = endpoints.find(({ endpointId }) => !endpointIdPattern.test(endpointId ?? ''));
+  if (missingEndpointId) throw new Error(`Missing or invalid OpenRouter endpoint ID for ${missingEndpointId.tag}.`);
   const coverage = Object.fromEntries(throughputPercentiles.map((key) => [
     key, endpoints.filter(({ throughput }) => Number.isFinite(throughput?.[key])).length,
   ]));

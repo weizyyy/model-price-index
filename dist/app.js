@@ -8,10 +8,11 @@
       models: 'Open-weight models', search: 'Find a model', noModels: 'No models match your search.', modelSource: 'Source prices', workload: 'Workload',
       output: 'Output / total input', cache: 'Cached / total input', outputPct: 'Output / total input (%)', cachePct: 'Cached / total input (%)',
       cacheHitRate: 'Cache hit rate', providersData: 'Providers Data',
-      cacheWarning: 'Highlighted providers may fall short of your target. Their observed cache hit rates are more than 3 percentage points below it.',
-      excludeCacheShortfall: 'Exclude endpoints below the cache threshold from the top three',
-      noCacheRanks: 'No eligible endpoints have a reported cache hit rate.',
-      noRanksAfterExclusion: 'No eligible endpoints remain after the cache hit rate exclusion.',
+      cacheWarning: 'Some endpoints may fall short of your target. Their observed cache hit rates are more than 3 percentage points below it.',
+      cacheExcluded: 'Endpoints with observed cache hit rates more than 3 percentage points below your target have been excluded.',
+      excludeCacheShortfall: 'Exclude endpoints below the cache threshold',
+      noCacheData: 'No eligible endpoints have a reported cache hit rate.',
+      noCacheMatches: 'No eligible endpoints remain after the cache hit rate exclusion.',
       sharedCacheHint: 'The chart and formulas explore a shared cache ratio.',
       includeTiers: 'Include non-standard endpoints', streamCancellation: 'Stream cancellation', pricingPeriod: 'Pricing period', utcOffset: 'UTC offset', daily: 'Every day', dayRange: (a, b) => `${a}–${b}`,
       weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], inputError: 'Enter a non-negative output ratio and a cache ratio between 0% and 100%.', outputError: 'Enter a non-negative output ratio.',
@@ -22,19 +23,19 @@
       throughputHint: 'From the OpenRouter snapshot. Setting a threshold excludes endpoints with missing speed data.', throughputError: 'Enter a non-negative throughput.',
       theme: 'Appearance', themeSystem: 'System', themeLight: 'Light', themeDark: 'Dark',
       noEligible: 'No eligible endpoints match these filters.', noPrices: 'No current endpoint prices on OpenRouter.',
-      cheapest: 'Lowest-cost provider', tied: 'Tied for lowest cost', unit: 'Total cost / 1M tokens', chartTitle: 'Where the cheapest provider changes',
-      secondLowest: 'Second-lowest-cost provider', thirdLowest: 'Third-lowest-cost provider',
+      tied: 'Tied for lowest cost', unit: 'Total cost / 1M tokens', chartTitle: 'Where the cheapest provider changes',
       cheapestEndpoint: 'Lowest-cost endpoint', secondEndpoint: 'Second-lowest-cost endpoint', thirdEndpoint: 'Third-lowest-cost endpoint',
       endpointChartTitle: 'Where the cheapest endpoint changes', endpointChartAria: 'Lowest-cost endpoint by output and cache ratio',
       yourMix: 'Your mix', chartAria: 'Lowest-cost provider by output and cache ratio', legend: 'Chart legend', outside: 'Output / total input · your mix is beyond this range',
       atOutput: (r) => `At ${r} output, by cache share`, across: 'All cache shares', formulaTitle: 'Cost formulas', formulaUnit: 'USD per 1M total input',
       formulaKey: 'Use decimal ratios: r = output / total input, c = cached / total input. The lowest formula wins.',
       allRates: 'All eligible endpoint rates', provider: 'Endpoint', input: 'Input', cacheRead: 'Cache read', outputRate: 'Output', estimated: 'Est. cost',
+      endpointDetails: (tag) => `Open ${tag} on OpenRouter (new tab)`, endpointRank: (rank) => `Price rank #${rank}`,
       copyEndpoint: (tag) => `Copy ${tag}`, copiedEndpoint: (tag) => `Copied ${tag}`, copyEndpointError: (tag) => `Could not copy ${tag}`,
       fixedCash: 'per 1M tokens',
       write: (price) => `Cache write ${price} / 1M`, costTime: (date) => `OpenRouter pricing snapshot · ${date}`,
       method: 'Estimates assume requests meet endpoint limits and exclude cache-write fees. Unpriced cache reads use the ordinary input rate. Endpoints whose snapshot status is −5 are omitted.',
-      cacheSource: 'Cache hit rates come from OpenRouter endpoint usage for the UTC day of the snapshot. In Providers Data mode, endpoints without a reported rate show no estimated cost and are excluded from the top three.',
+      cacheSource: 'Cache hit rates come from OpenRouter endpoint usage for the UTC day of the snapshot. Providers Data mode includes endpoints with a reported cache hit rate.',
       dataCredit: 'Weekly rankings and token usage from', dataSelection: '(top 50 eligible open-weight models)',
       trademark: 'OpenRouter is a U.S. registered trademark of OpenRouter, Inc., and trademarks appearing in provider names belong to their respective owners.',
       repository: 'View the source on GitHub',
@@ -46,10 +47,11 @@
       models: '开放权重模型', search: '查找模型', noModels: '没有匹配的模型。', modelSource: '报价来源', workload: '用量参数',
       output: '输出 / 总输入', cache: '缓存读取 / 总输入', outputPct: '输出 / 总输入（%）', cachePct: '缓存读取 / 总输入（%）',
       cacheHitRate: '缓存命中率', providersData: '提供商数据',
-      cacheWarning: '黄色标记的供应商可能达不到目标。采集到的缓存命中率比你设定的值低超过 3 个百分点。',
-      excludeCacheShortfall: '从前三报价中排除缓存命中率未达标的端点',
-      noCacheRanks: '符合筛选条件的端点暂无缓存命中率数据。',
-      noRanksAfterExclusion: '排除缓存命中率未达标的端点后，没有可排名的报价。',
+      cacheWarning: '部分端点可能达不到目标。采集到的缓存命中率比你设定的值低超过 3 个百分点。',
+      cacheExcluded: '已排除实测缓存命中率比目标低超过 3 个百分点的端点。',
+      excludeCacheShortfall: '排除缓存命中率未达标的端点',
+      noCacheData: '符合筛选条件的端点暂无缓存命中率数据。',
+      noCacheMatches: '排除缓存命中率未达标的端点后，没有可比较的报价。',
       sharedCacheHint: '下方图表和公式使用统一的缓存占比，供情景比较。',
       includeTiers: '包含非标准服务档位', streamCancellation: '中断流式传输', pricingPeriod: '报价时段', utcOffset: 'UTC 偏移', daily: '每天', dayRange: (a, b) => `${a}至${b}`,
       weekdays: ['周日', '周一', '周二', '周三', '周四', '周五', '周六'], inputError: '请输入非负的输出比例和 0% 至 100% 的缓存比例。', outputError: '请输入非负的输出比例。',
@@ -60,19 +62,19 @@
       throughputHint: '来自 OpenRouter 数据快照。设置门槛后，缺少吞吐数据的端点将被排除。', throughputError: '请输入非负的吞吐量。',
       theme: '外观', themeSystem: '跟随系统', themeLight: '浅色', themeDark: '深色',
       noEligible: '当前筛选条件下没有可比较的端点。', noPrices: 'OpenRouter 暂无该模型的端点报价。',
-      cheapest: '最低价供应商', tied: '并列最低价', unit: '每百万 token 总价', chartTitle: '最低价供应商如何切换',
-      secondLowest: '次低价供应商', thirdLowest: '第三低价供应商',
+      tied: '并列最低价', unit: '每百万 token 总价', chartTitle: '最低价供应商如何切换',
       cheapestEndpoint: '最低价端点', secondEndpoint: '次低价端点', thirdEndpoint: '第三低价端点',
       endpointChartTitle: '最低价端点如何切换', endpointChartAria: '按输出比例和缓存比例显示最低价端点',
       yourMix: '当前用量', chartAria: '按输出比例和缓存比例显示最低价供应商', legend: '图例', outside: '输出 / 总输入 · 当前比例超出图示范围',
       atOutput: (r) => `输出比例为 ${r} 时，按缓存占比分段`, across: '任意缓存占比', formulaTitle: '费用公式', formulaUnit: '美元 / 百万总输入 token',
       formulaKey: '比例用小数代入。r = 输出 / 总输入，c = 缓存读取 / 总输入。取所有公式中的最低值。',
       allRates: '查看所有纳入比较的端点报价', provider: '端点', input: '普通输入', cacheRead: '缓存读取', outputRate: '输出', estimated: '估算费用',
+      endpointDetails: (tag) => `在新标签页打开 OpenRouter 上的 ${tag}`, endpointRank: (rank) => `报价第 ${rank} 名`,
       copyEndpoint: (tag) => `复制 ${tag}`, copiedEndpoint: (tag) => `已复制 ${tag}`, copyEndpointError: (tag) => `无法复制 ${tag}`,
       fixedCash: '每百万 token',
       write: (price) => `缓存写入 ${price} / 百万 token`, costTime: (date) => `OpenRouter 报价快照 · ${date}`,
       method: '费用估算假定请求满足端点限制。缓存写入费另计。未列缓存读取价的端点按普通输入价计算。报价快照中状态为 −5 的端点不参与比较。',
-      cacheSource: '缓存命中率来自 OpenRouter 在采集当天（UTC）的端点用量统计。使用提供商数据时，缺少命中率的端点不显示估算费用，也不参与前三报价排名。',
+      cacheSource: '缓存命中率来自 OpenRouter 在采集当天（UTC）的端点用量统计。使用提供商数据时，只纳入有命中率记录的端点。',
       dataCredit: '周榜和调用量数据来自', dataSelection: '（选取符合条件的前 50 名开放权重模型）',
       trademark: 'OpenRouter 是 OpenRouter, Inc. 在美国的注册商标，提供商名称涉及的商标归各自权利人所有。',
       repository: '在 GitHub 查看源码',
@@ -169,6 +171,7 @@
   const boundaryDot = byId('boundary-dot');
   const rateTable = byId('rates-details');
   const rateHeaders = rateTable.querySelector('thead');
+  const endpointLink = byId('endpoint-details-link').content.firstElementChild;
   const endpointCopyButton = byId('endpoint-copy-button').content.firstElementChild;
   const endpointCopyStatus = byId('endpoint-copy-status');
   const sortHeaders = new Map([...rateHeaders.querySelectorAll('button[data-sort]')].map((button) => [button.dataset.sort, button.parentElement]));
@@ -177,11 +180,13 @@
   const compareText = new Intl.Collator('en', { numeric: true }).compare;
   let activeModel = models.find((model) => model.id === preferences.model) ?? models[0];
   let calculation;
+  let comparison;
   let chartGeometry;
   let chartTheme = chartThemes.light;
   let eligible = [];
   let periods = [];
   let selectedPeriod;
+  let periodQuotes = [];
   const selections = new Map(models.flatMap(({ id }) => {
     const time = preferences.periods?.[id];
     return Number.isFinite(time) && Number.isFinite(new Date(time).getTime()) ? [[id, new Date(time)]] : [];
@@ -231,6 +236,21 @@
     });
     endpoint.append(el('span', null, tag), button);
     return endpoint;
+  }
+
+  function renderEndpointName(quote, { winner = false, shortfall = false } = {}) {
+    const title = el('p', winner ? 'endpoint-name winner' : 'endpoint-name');
+    const name = el('span');
+    name.append(shortfall ? el('mark', 'cache-shortfall', pricing.name(quote)) : pricing.name(quote));
+    title.append(name);
+    if (quote.endpointId) {
+      const link = endpointLink.cloneNode(true);
+      link.href = `https://openrouter.ai/${activeModel.id}?endpoint=${encodeURIComponent(quote.endpointId)}`;
+      link.title = t('endpointDetails')(quote.tag);
+      link.setAttribute('aria-label', link.title);
+      title.append(link);
+    }
+    return title;
   }
 
   const browserOffset = -new Date().getTimezoneOffset();
@@ -365,12 +385,12 @@
     byId('comparison').hidden = free || !endpoints.length;
     byId('no-prices').hidden = Boolean(endpoints.length);
     byId('fixed').hidden = !free;
-    calculation = null;
-    if (free) {
-      renderFree();
+    if (free || !endpoints.length) {
+      periodQuotes = [];
+      updateResult();
+      if (free) renderFree();
       return;
     }
-    if (!endpoints.length) return;
     byId('tier-option').hidden = !endpoints.some((endpoint) => endpoint.tier);
     refreshEligibility();
   }
@@ -382,20 +402,18 @@
   }
 
   function rebuild() {
-    const quotes = pricing.quotesFor(eligible, selectedPeriod?.time ?? new Date());
-    byId('no-eligible').hidden = Boolean(quotes.length);
+    periodQuotes = pricing.quotesFor(eligible, selectedPeriod?.time ?? new Date());
+    updateResult();
+  }
+
+  function updateChartQuotes(quotes) {
     byId('chart-section').hidden = !quotes.length;
     byId('formula-section').hidden = !quotes.length;
     if (!quotes.length) {
       calculation = null;
-      byId('result').hidden = true;
-      byId('cache-notice').hidden = true;
-      byId('no-ranked').hidden = true;
-      renderAlternates([]);
-      byId('input-error').hidden = true;
-      if (rateTable.open) updateRates(null);
       return;
     }
+    if (calculation?.quotes.length === quotes.length && quotes.every((quote, index) => calculation.quotes[index] === quote)) return;
     const byEndpoint = pricing.comparesEndpoints(pricing.listed(activeModel));
     const groups = pricing.groupQuotes(quotes, byEndpoint);
     const cap = pricing.chartLimit(groups);
@@ -404,7 +422,7 @@
     const axis = [0.025, 0.04, 0.05, 0.10, 0.20, 0.40, 0.50, 1, 2, 4, 5, 10, 20, 40, 50, 100].find((value) => value > lastSwitch * 1.01) ?? cap;
     const max = lastSwitch ? axis : 0.5;
     if (max !== cap) regions = pricing.regionsFor(groups, max);
-    calculation = { quotes, groups, max, regions, byEndpoint };
+    calculation = { quotes, groups, max, regions };
     byId('chart-title').textContent = t(byEndpoint ? 'endpointChartTitle' : 'chartTitle');
     chart.setAttribute('aria-label', t(byEndpoint ? 'endpointChartAria' : 'chartAria'));
     renderLegend(regions);
@@ -413,7 +431,6 @@
       item.append(el('strong', null, region.names.join(' / ')), el('code', null, formulaText(region)));
       return item;
     }));
-    updateResult();
   }
 
   function renderLegend(regions) {
@@ -576,13 +593,11 @@
     }
   }
 
-  function updateRates(current = workload()) {
-    const ranked = (calculation?.quotes ?? []).map((quote) => ({
-      quote, value: current ? pricing.estimatedCost(quote, current.r, current.c) : null,
-    }));
-    if (!ranked.length) {
+  function updateRates() {
+    const { offers, rankByQuote, emptyMessage } = comparison;
+    if (!offers.length) {
       const row = el('tr');
-      const cell = el('td', null, t('noEligible'));
+      const cell = el('td', null, t(emptyMessage));
       cell.colSpan = rateHeaders.querySelectorAll('th').length;
       row.append(cell);
       byId('rate-rows').replaceChildren(row);
@@ -598,9 +613,9 @@
       input: ({ quote }) => quote.input,
       cached: ({ quote }) => quote.hasCachePrice ? quote.cached : null,
       output: ({ quote }) => quote.output,
-      estimated: ({ value }) => value,
+      estimated: ({ total }) => total,
     }[rateSort.column];
-    ranked.sort((a, b) => {
+    const sorted = offers.toSorted((a, b) => {
       const first = sortValue(a);
       const second = sortValue(b);
       const tie = () => compareText(a.quote.tag, b.quote.tag);
@@ -608,10 +623,17 @@
       const comparison = typeof first === 'number' ? first - second : compareText(first, second);
       return comparison * (rateSort.ascending ? 1 : -1) || tie();
     });
-    byId('rate-rows').replaceChildren(...ranked.map(({ quote, value }) => {
+    byId('rate-rows').replaceChildren(...sorted.map(({ quote, total }) => {
       const row = el('tr');
-      const endpoint = el('td', null, pricing.name(quote));
-      endpoint.append(renderEndpointTag(quote.tag));
+      const endpoint = el('td');
+      const title = renderEndpointName(quote);
+      const rank = rankByQuote.get(quote);
+      if (rank) {
+        const badge = el('span', 'endpoint-rank', `#${rank}`);
+        badge.title = t('endpointRank')(rank);
+        title.append(badge);
+      }
+      endpoint.append(title, renderEndpointTag(quote.tag));
       if (quote.write !== undefined) endpoint.append(el('small', null, t('write')(usd.format(quote.write))));
       const reported = quote.quantization && quote.quantization !== 'unknown' ? quote.quantization.toUpperCase() : t('quantUnknown');
       const privacy = quote.privacy ?? 'unreported';
@@ -619,59 +641,64 @@
       badge.dataset.policy = privacy;
       const policy = el('td');
       policy.append(badge);
-      const columns = [speedText(quote), cacheRateText(quote), usd.format(quote.input), quote.hasCachePrice ? usd.format(quote.cached) : '—', usd.format(quote.output), value === null ? '—' : usd.format(value)];
+      const columns = [speedText(quote), cacheRateText(quote), usd.format(quote.input), quote.hasCachePrice ? usd.format(quote.cached) : '—', usd.format(quote.output), total === null ? '—' : usd.format(total)];
       row.append(endpoint, el('td', null, reported), policy, ...columns.map((label) => el('td', null, label)));
       return row;
     }));
   }
 
   function updateResult() {
-    if (!calculation) return;
     const current = workload();
-    const manual = current && current.c !== null;
-    const { quotes, byEndpoint } = calculation;
-    const rankedQuotes = manual && excludeCacheShortfall.checked
-      ? quotes.filter((quote) => !pricing.cacheShortfall(quote, current.c))
-      : quotes;
-    const ranked = current ? pricing.providerRanks(rankedQuotes, current.r, current.c, byEndpoint).slice(0, 3) : [];
+    const manual = !providersData.checked;
+    const cacheShare = manual && cache.validity.valid ? cache.valueAsNumber / 100 : null;
+    const quotes = periodQuotes.filter((quote) => {
+      if (!manual) return Number.isFinite(quote.cacheHitRate);
+      return !excludeCacheShortfall.checked || !pricing.cacheShortfall(quote, cacheShare);
+    });
+    const offers = quotes.map((quote) => ({ quote, total: current ? pricing.estimatedCost(quote, current.r, current.c) : null }));
+    const ranked = pricing.endpointRanks(offers).slice(0, 3);
+    const rankByQuote = new Map(ranked.flatMap(({ quotes }, index) => quotes.map((quote) => [quote, index + 1])));
+    const emptyMessage = periodQuotes.length ? (manual ? 'noCacheMatches' : 'noCacheData') : 'noEligible';
+    comparison = { offers, rankByQuote, emptyMessage };
+    updateChartQuotes(quotes);
     const first = ranked[0];
-    const hasWarning = manual && ranked.some(({ quotes }) => quotes.some((quote) => pricing.cacheShortfall(quote, current.c)));
-    const showExclusion = manual && (hasWarning || excludeCacheShortfall.checked);
+    const hasWarning = periodQuotes.some((quote) => pricing.cacheShortfall(quote, cacheShare));
+    const showExclusion = periodQuotes.length && manual && (hasWarning || excludeCacheShortfall.checked);
     byId('cache-notice').hidden = !showExclusion;
-    byId('cache-notice').classList.toggle('cache-alert', Boolean(hasWarning));
+    byId('cache-notice').classList.toggle('cache-alert', hasWarning);
     byId('cache-warning').hidden = !hasWarning;
+    byId('cache-warning').textContent = t(excludeCacheShortfall.checked ? 'cacheExcluded' : 'cacheWarning');
     byId('input-error').textContent = t(providersData.checked ? 'outputError' : 'inputError');
-    byId('input-error').hidden = Boolean(current);
-    byId('no-ranked').hidden = !current || Boolean(first);
-    byId('no-ranked').textContent = t(providersData.checked ? 'noCacheRanks' : 'noRanksAfterExclusion');
+    byId('input-error').hidden = !periodQuotes.length || Boolean(current);
+    byId('no-eligible').hidden = Boolean(quotes.length);
+    byId('no-eligible').textContent = t(emptyMessage);
     byId('result').hidden = !first;
     byId('switchpoints').hidden = !current;
     byId('shared-cache-hint').hidden = !providersData.checked;
-    byId('marker-key').hidden = !manual || current.r > calculation.max;
-    byId('axis-x').textContent = t(manual && current.r > calculation.max ? 'outside' : 'output');
-    renderAlternates(ranked, byEndpoint, current?.c);
+    const outside = manual && current && calculation && current.r > calculation.max;
+    byId('marker-key').hidden = !manual || !current || Boolean(outside);
+    byId('axis-x').textContent = t(outside ? 'outside' : 'output');
+    renderAlternates(ranked, cacheShare);
     if (first) {
-      const cheapestLabel = byEndpoint ? 'cheapestEndpoint' : 'cheapest';
-      byId('winner-label').textContent = t(first.names.length > 1 ? 'tied' : cheapestLabel);
-      renderRankDetails('winner', first, byEndpoint, current.c);
+      byId('winner-label').textContent = t(first.quotes.length > 1 ? 'tied' : 'cheapestEndpoint');
+      renderRankDetails('winner', first, cacheShare);
       byId('cost').textContent = usd.format(first.total);
     }
-    if (current) {
+    if (current && calculation) {
       const intervals = pricing.intervalsFor(calculation.groups, current.r);
       const segments = intervals.map(({ names, start, end }) => `${start === 0 && end === 1 ? t('across') : `${percent(start)}–${percent(end)}`} ${names.join(' / ')}`);
       byId('switchpoints').replaceChildren(el('strong', null, t('atOutput')(percent(current.r))), ' · ', segments.join(' · '));
     }
-    if (rateTable.open) updateRates(current);
+    if (rateTable.open) updateRates();
     draw();
   }
 
-  function renderAlternates(rank, byEndpoint, c) {
+  function renderAlternates(rank, c) {
     for (const [prefix, entry] of [['second', rank[1]], ['third', rank[2]]]) {
       const result = byId(`${prefix}-result`);
       result.hidden = !entry;
       if (!entry) continue;
-      result.querySelector('.alternate-label').textContent = t(byEndpoint ? `${prefix}Endpoint` : `${prefix}Lowest`);
-      renderRankDetails(prefix, entry, byEndpoint, c);
+      renderRankDetails(prefix, entry, c);
       byId(`${prefix}-cost`).textContent = usd.format(entry.total);
     }
   }
@@ -685,20 +712,18 @@
     return Number.isFinite(quote.cacheHitRate) ? observedPercent.format(quote.cacheHitRate) : '—';
   }
 
-  function renderRankDetails(prefix, entry, byEndpoint, c) {
-    const namedQuotes = entry.names.map((name) => [name, entry.quotes.find((quote) => pricing.name(quote, byEndpoint) === name)]);
+  function renderRankDetails(prefix, entry, c) {
+    const quotes = entry.quotes.toSorted((a, b) => compareText(a.tag, b.tag));
     const isWinner = prefix === 'winner';
     const providers = byId(isWinner ? 'winner' : `${prefix}-provider`);
-    providers.replaceChildren(...namedQuotes.map(([, quote]) => {
+    providers.replaceChildren(...quotes.map((quote) => {
       const endpoint = el('div', 'rank-endpoint');
-      const name = pricing.name(quote);
-      const title = el('p', isWinner ? 'winner' : null);
-      title.append(pricing.cacheShortfall(quote, c) ? el('mark', 'cache-shortfall', name) : name);
+      const title = renderEndpointName(quote, { winner: isWinner, shortfall: pricing.cacheShortfall(quote, c) });
       endpoint.append(title, renderEndpointTag(quote.tag));
       return endpoint;
     }));
     for (const [key, format] of [['throughput', speedText], ['cache-rate', cacheRateText]]) {
-      const values = namedQuotes.map(([name, quote]) => [name, format(quote)]);
+      const values = quotes.map((quote) => [quote.tag, format(quote)]);
       const cell = byId(`${prefix}-${key}`);
       cell.title = values.map(([name, value]) => `${name} · ${value}`).join('\n');
       cell.textContent = values.map(([, value]) => value).join(' / ');
@@ -821,10 +846,10 @@
     selectedPeriod = period;
     rebuild();
   });
-  rateTable.addEventListener('toggle', () => {
-    remember('ratesOpen', rateTable.open);
-    if (rateTable.open) updateRates();
+  rateTable.querySelector('summary').addEventListener('click', () => {
+    if (!rateTable.open) updateRates();
   });
+  rateTable.addEventListener('toggle', () => remember('ratesOpen', rateTable.open));
   rateHeaders.addEventListener('click', (event) => {
     const header = event.target.closest('button[data-sort]');
     if (!header) return;
