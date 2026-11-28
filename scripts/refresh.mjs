@@ -1,5 +1,5 @@
 import { readFile, rename, rm, writeFile } from 'node:fs/promises';
-import { collectSnapshot, throughputPercentiles } from './openrouter.mjs';
+import { collectSnapshot, throughputPercentiles, weeklyModelLimit } from './openrouter.mjs';
 
 const destination = new URL('../dist/models.js', import.meta.url);
 const pending = new URL(`./models.js.${process.pid}.tmp`, destination);
@@ -23,17 +23,18 @@ async function readSnapshot() {
 function verify(snapshot) {
   if (!snapshot || !datePattern.test(snapshot.weekThrough) || !datePattern.test(snapshot.pricingDate) ||
       !Number.isFinite(Date.parse(snapshot.refreshedAt)) || snapshot.pricingDate !== snapshot.refreshedAt.slice(0, 10) ||
-      snapshot.weekThrough > snapshot.pricingDate || snapshot.models?.length !== 20 ||
-      new Set(snapshot.models.map(({ id }) => id)).size !== 20 ||
-      snapshot.models.some((model, index) => model.rank !== index + 1 || !model.endpoints?.length)) {
-    throw new Error('The snapshot must contain a weekly ranking date and 20 distinct models with endpoint data.');
+      snapshot.weekThrough > snapshot.pricingDate || snapshot.models?.length !== weeklyModelLimit ||
+      new Set(snapshot.models.map(({ id }) => id)).size !== weeklyModelLimit ||
+      snapshot.models.some((model, index) => model.rank !== index + 1 || !Array.isArray(model.endpoints))) {
+    throw new Error(`The snapshot must contain a weekly ranking date and endpoint results for ${weeklyModelLimit} distinct models.`);
   }
   const endpoints = snapshot.models.flatMap(({ endpoints }) => endpoints).filter(({ status }) => status !== -5);
   const coverage = Object.fromEntries(throughputPercentiles.map((key) => [
     key, endpoints.filter(({ throughput }) => Number.isFinite(throughput?.[key])).length,
   ]));
   if (Object.values(coverage).includes(0)) throw new Error('OpenRouter did not report all five throughput percentiles.');
-  return { rankingThrough: snapshot.weekThrough, refreshedAt: snapshot.refreshedAt, models: snapshot.models.length, endpoints: endpoints.length, throughputCoverage: coverage };
+  const withoutPrices = snapshot.models.filter((model) => !model.endpoints.some(({ status }) => status !== -5)).map(({ id }) => id);
+  return { rankingThrough: snapshot.weekThrough, refreshedAt: snapshot.refreshedAt, models: snapshot.models.length, withoutPrices, endpoints: endpoints.length, throughputCoverage: coverage };
 }
 
 async function update() {

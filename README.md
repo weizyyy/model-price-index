@@ -2,7 +2,7 @@
 
 [Open the calculator](https://weizyyy.github.io/model-price-index/)
 
-Compare endpoint prices for the 20 most-used open-weight text models in [OpenRouter's weekly rankings](https://openrouter.ai/rankings?models=open&view=week#leaderboard-table). The English and Chinese interface shows prices for different output and cache ratios, with filters for quantization, data policy, and throughput.
+Compare endpoint prices for the 50 most-used eligible open-weight models, ranked by weekly token usage using the same method as [OpenRouter's weekly leaderboard](https://openrouter.ai/rankings?models=open&view=week#leaderboard-table). Embedding models, decision models, and batch variants are excluded. Free variants rank separately, and ranked models without current endpoints retain their rank. The English and Chinese interface shows prices for different output and cache ratios, with filters for quantization, data policy, and throughput.
 
 ## Data updates
 

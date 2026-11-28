@@ -1,14 +1,39 @@
+import { setTimeout as delay } from 'node:timers/promises';
+
 const upstream = 'https://openrouter.ai';
 const rankingPath = '/api/frontend/v1/public/stats/rankings/models?view=week';
 const catalogPath = '/api/frontend/v1/public/catalog/catalog/models';
+export const weeklyModelLimit = 50;
 export const throughputPercentiles = ['p50', 'p75', 'p90', 'p95', 'p99'];
 
-async function upstreamData(path) {
-  const response = await fetch(new URL(path, upstream), {
-    headers: { Accept: 'application/json', 'User-Agent': 'Open-Weight-Model-Price-Index/1.0' },
-    signal: AbortSignal.timeout(10000),
-  });
-  if (!response.ok) throw new Error(`OpenRouter returned HTTP ${response.status} for ${path.split('?')[0]}.`);
+async function upstreamResponse(path, headers, timeout = 10000) {
+  for (let attempt = 1; ; attempt++) {
+    let response;
+    try {
+      response = await fetch(new URL(path, upstream), {
+        headers: { 'User-Agent': 'Open-Weight-Model-Price-Index/1.0', ...headers },
+        signal: AbortSignal.timeout(timeout),
+      });
+    } catch (error) {
+      if (attempt === 3) throw new Error(`OpenRouter could not be reached for ${path.split('?')[0]}.`, { cause: error });
+    }
+    if (response) {
+      if (attempt === 3 || (response.status !== 429 && response.status < 500)) return response;
+      await response.body?.cancel();
+    }
+    await delay(attempt * 1000);
+  }
+}
+
+async function upstreamData(path, { allowMissingModel = false } = {}) {
+  const response = await upstreamResponse(path, { Accept: 'application/json' });
+  if (!response.ok) {
+    if (allowMissingModel && response.status === 404 && response.headers.get('Content-Type')?.includes('application/json')) {
+      const { error } = await response.json();
+      if (error?.code === 404) return { endpoints: [] };
+    }
+    throw new Error(`OpenRouter returned HTTP ${response.status} for ${path.split('?')[0]}.`);
+  }
   const body = await response.json();
   if (!body.data) throw new Error(`OpenRouter response data is missing for ${path.split('?')[0]}.`);
   return body.data;
@@ -21,34 +46,53 @@ async function weeklyModels() {
   if (!Array.isArray(records)) throw new Error('OpenRouter weekly rankings have an unexpected format.');
   const date = records.map((row) => row.date?.slice(0, 10)).filter((value) => /^\d{4}-\d{2}-\d{2}$/.test(value)).sort().at(-1);
   if (!date) throw new Error('OpenRouter did not report a weekly data date.');
-  const ordered = records.filter((row) => row.date?.startsWith(date) && ['standard', 'free'].includes(row.variant) &&
-    Number.isFinite(row.rankingMetricValue) && row.rankingMetricValue > 0 && typeof row.model_permaslug === 'string')
-    .sort((a, b) => b.rankingMetricValue - a.rankingMetricValue);
+
+  // Match the leaderboard by summing the weekly response's token totals per variant.
+  const totals = new Map();
+  for (const row of records) {
+    const key = row.variant_permaslug;
+    if (!key || key.toLowerCase() === 'others' || row.variant === 'batch' || key.endsWith(':batch')) continue;
+    const tokens = row.total_prompt_tokens + (row.total_completion_tokens ?? 0);
+    if (!Number.isFinite(tokens) || tokens < 0) throw new Error(`Invalid weekly token total for ${key}.`);
+    totals.set(key, (totals.get(key) ?? 0) + tokens);
+  }
+  const ordered = [...totals].sort((a, b) => b[1] - a[1]);
   const models = [];
   const used = new Set();
+  const queried = new Set();
   const catalog = new Map();
-  for (let offset = 0; offset < ordered.length && models.length < 20; offset += 45) {
-    const rows = ordered.slice(offset, offset + 45);
-    const slugs = [...new Set(rows.map((row) => row.model_permaslug))].filter((slug) => !catalog.has(slug));
+  const batchSize = 45;
+  for (let offset = 0; offset < ordered.length && models.length < weeklyModelLimit; offset += batchSize) {
+    const rows = ordered.slice(offset, offset + batchSize);
+    const slugs = [...new Set(rows.map(([key]) => key.split(':')[0]))].filter((slug) => !queried.has(slug));
     if (slugs.length) {
-      const query = new URLSearchParams();
-      for (const slug of slugs) { query.append('slug', slug); catalog.set(slug, []); }
+      const query = new URLSearchParams(slugs.map((slug) => ['slug', slug]));
       const items = await upstreamData(`${catalogPath}?${query}`);
-      if (!Array.isArray(items) || !items.length) throw new Error('OpenRouter model catalog data is missing.');
-      for (const item of items) catalog.get(item.permaslug)?.push(item);
+      if (!Array.isArray(items)) throw new Error('OpenRouter model catalog data is missing.');
+      for (const slug of slugs) queried.add(slug);
+      for (const item of items) catalog.set(item.endpoint?.model_variant_permaslug ?? item.permaslug, item);
     }
-    for (const row of rows) {
-      const item = catalog.get(row.model_permaslug).find((entry) => entry.hf_slug && !entry.hidden && !entry.is_private &&
-        entry.endpoint?.variant === row.variant && entry.request_paths?.includes('/api/v1/chat/completions'));
-      if (!item) continue;
-      const id = item.endpoint.model_variant_slug;
-      if (!/^[\w.-]+\/[\w.-]+(?::free)?$/.test(id) || !item.short_name?.trim() || used.has(id)) continue;
+    for (const [key, tokens] of rows) {
+      const [base, variant] = key.split(':');
+      // OpenRouter classifies openness using the standard model, or the free model if necessary.
+      const primary = catalog.get(base) ?? catalog.get(`${base}:free`);
+      if (!primary?.hf_slug || primary.endpoint?.provider_name === 'Stealth') continue;
+      const item = catalog.get(key) ?? primary;
+      if (item.output_modalities?.some((modality) => modality === 'embeddings' || modality === 'decisions')) continue;
+      const suffix = variant ? `:${variant}` : '';
+      const id = item.endpoint?.model_variant_permaslug === key
+        ? item.endpoint.model_variant_slug
+        : `${primary.slug}${suffix}`;
+      const name = item.short_name?.trim().replace(/ \(free\)$/, '');
+      if (!/^[\w.-]+\/[\w.-]+(?::[\w.-]+)?$/.test(id ?? '') || !name || used.has(id)) {
+        throw new Error(`OpenRouter catalog did not resolve a unique model for ${key}.`);
+      }
       used.add(id);
-      models.push({ id, name: item.short_name.trim(), rank: models.length + 1, volume: volume.format(row.rankingMetricValue) });
-      if (models.length === 20) break;
+      models.push({ id, name: variant === 'free' ? `${name} (free)` : name, rank: models.length + 1, volume: volume.format(tokens) });
+      if (models.length === weeklyModelLimit) break;
     }
   }
-  if (models.length !== 20) throw new Error(`OpenRouter returned ${models.length} eligible models; expected 20.`);
+  if (models.length !== weeklyModelLimit) throw new Error(`OpenRouter returned ${models.length} eligible models; expected ${weeklyModelLimit}.`);
   return { date, models };
 }
 
@@ -115,16 +159,13 @@ function throughputValues(data, keyFor) {
 }
 
 async function modelEndpointDetails(model) {
-  const response = await fetch(new URL(`/${model.id}`, upstream), {
-    headers: { RSC: '1', Accept: 'text/x-component', 'User-Agent': 'Open-Weight-Model-Price-Index/1.0' },
-    signal: AbortSignal.timeout(15000),
-  });
+  const response = await upstreamResponse(`/${model.id}`, { RSC: '1', Accept: 'text/x-component' }, 15000);
   if (!response.ok) throw new Error(`OpenRouter returned HTTP ${response.status} for endpoint details for ${model.id}.`);
   const body = await response.text();
   const wire = response.headers.get('Content-Type')?.includes('text/html')
     ? Array.from(body.matchAll(/<script>self\.__next_f\.push\((\[1,"[\s\S]*?"\])\)<\/script>/g), (match) => JSON.parse(match[1])[1]).join('')
     : body;
-  const variant = model.id.endsWith(':free') ? 'free' : 'standard';
+  const variant = model.id.split(':')[1] ?? 'standard';
   const field = /"variantGroups"\s*:\s*\[/.exec(wire);
   if (!field) throw new Error('OpenRouter provider page did not contain endpoint policy data.');
   const group = readArray(wire, field.index + field[0].length - 1).find((entry) => entry.variant === variant);
@@ -137,8 +178,9 @@ async function modelEndpointDetails(model) {
 }
 
 async function modelPrices(model) {
-  const data = await upstreamData(`/api/v1/models/${model.id}/endpoints`);
-  if (!Array.isArray(data.endpoints) || !data.endpoints.length) throw new Error(`OpenRouter returned no endpoints for ${model.id}.`);
+  const data = await upstreamData(`/api/v1/models/${model.id}/endpoints`, { allowMissingModel: true });
+  if (!Array.isArray(data.endpoints)) throw new Error(`OpenRouter returned invalid endpoint data for ${model.id}.`);
+  if (!data.endpoints.length) return { ...model, endpoints: [] };
   const details = await modelEndpointDetails(model);
   if (!data.endpoints.some((row) => details.has(row.tag))) throw new Error(`OpenRouter policy and price endpoint IDs did not match for ${model.id}.`);
   const endpoints = data.endpoints.map((row) => {

@@ -3,7 +3,7 @@
 (() => {
   const copy = {
     en: {
-      skip: 'Skip to calculator', brand: 'Open-Weight Model Price Index', language: 'Language', kicker: 'OPENROUTER WEEKLY TOP 20', title: 'Find the lowest-cost provider.',
+      skip: 'Skip to calculator', brand: 'Open-Weight Model Price Index', language: 'Language', kicker: 'OPENROUTER WEEKLY TOP 50', title: 'Find the lowest-cost provider.',
       intro: 'Compare the most-used open-weight models using your output ratio and cache hit rate.', usageThrough: 'Usage through', ranking: 'OpenRouter leaderboard',
       models: 'Open-weight models', search: 'Find a model', noModels: 'No models match your search.', modelSource: 'Source prices', workload: 'Workload',
       output: 'Output / total input', cache: 'Cached / total input', outputPct: 'Output / total input (%)', cachePct: 'Cached / total input (%)',
@@ -15,7 +15,7 @@
       throughput: 'Throughput', throughputPercentile: 'Throughput percentile', throughputMinimum: 'Throughput must exceed this many output tokens per second', throughputAny: 'No minimum',
       throughputHint: 'From the OpenRouter snapshot. Setting a threshold excludes endpoints with missing speed data.', throughputError: 'Enter a non-negative throughput.',
       theme: 'Appearance', themeSystem: 'System', themeLight: 'Light', themeDark: 'Dark',
-      noEligible: 'No eligible endpoints match these filters.',
+      noEligible: 'No eligible endpoints match these filters.', noPrices: 'No current endpoint prices on OpenRouter.',
       cheapest: 'Lowest-cost provider', tied: 'Tied for lowest cost', unit: 'Total cost / 1M tokens', chartTitle: 'Where the cheapest provider changes',
       secondLowest: 'Second-lowest-cost provider', thirdLowest: 'Third-lowest-cost provider',
       yourMix: 'Your mix', chartAria: 'Lowest-cost provider by output and cache ratio', legend: 'Chart legend', outside: 'Output / total input · your mix is beyond this range',
@@ -25,13 +25,13 @@
       free: 'Free', fixed: 'Fixed rates', fixedUnit: 'USD / 1M tokens', fixedCash: 'Free per 1M tokens',
       write: (price) => `Cache write ${price} / 1M`, costTime: (date) => `OpenRouter pricing snapshot · ${date}`,
       method: 'Text-token estimates compare the same cache share across providers, assume requests meet endpoint limits, and exclude cache-write fees. Unpriced cache reads use the ordinary input rate. Endpoints whose snapshot status is −5 are omitted.',
-      dataCredit: 'Weekly rankings and token usage from', dataSelection: '(filtered to the top 20 open-weight models)',
+      dataCredit: 'Weekly rankings and token usage from', dataSelection: '(top 50 eligible open-weight models)',
       trademark: 'OpenRouter is a U.S. registered trademark of OpenRouter, Inc., and trademarks appearing in provider names belong to their respective owners.',
       repository: 'View the source on GitHub',
       methodology: 'Ranking methodology', volume: (rank, volume) => `#${rank} THIS WEEK · ${volume} TOKENS`,
     },
     zh: {
-      skip: '跳至计算器', brand: '开放权重模型价格指数', language: '语言', kicker: 'OPENROUTER 开放权重模型周榜前 20', title: '找到最便宜的供应商',
+      skip: '跳至计算器', brand: '开放权重模型价格指数', language: '语言', kicker: 'OPENROUTER 开放权重模型周榜前 50', title: '找到最便宜的供应商',
       intro: '用输出比例和缓存命中率，比较 OpenRouter 热门开放权重模型的调用成本。', usageThrough: '用量统计截至', ranking: 'OpenRouter 排行榜',
       models: '开放权重模型', search: '查找模型', noModels: '没有匹配的模型。', modelSource: '报价来源', workload: '用量参数',
       output: '输出 / 总输入', cache: '缓存读取 / 总输入', outputPct: '输出 / 总输入（%）', cachePct: '缓存读取 / 总输入（%）',
@@ -43,7 +43,7 @@
       throughput: '吞吐量', throughputPercentile: '吞吐量百分位', throughputMinimum: '每秒输出 token 数必须高于此值', throughputAny: '不限',
       throughputHint: '来自 OpenRouter 数据快照。设置门槛后，缺少吞吐数据的端点将被排除。', throughputError: '请输入非负的吞吐量。',
       theme: '外观', themeSystem: '跟随系统', themeLight: '浅色', themeDark: '深色',
-      noEligible: '当前筛选条件下没有可比较的端点。',
+      noEligible: '当前筛选条件下没有可比较的端点。', noPrices: 'OpenRouter 暂无该模型的端点报价。',
       cheapest: '最低价供应商', tied: '并列最低价', unit: '每百万 token 总价', chartTitle: '最低价供应商如何切换',
       secondLowest: '次低价供应商', thirdLowest: '第三低价供应商',
       yourMix: '当前用量', chartAria: '按输出比例和缓存比例显示最低价供应商', legend: '图例', outside: '输出 / 总输入 · 当前比例超出图示范围',
@@ -53,7 +53,7 @@
       free: '免费', fixed: '固定单价', fixedUnit: '美元 / 百万 token', fixedCash: '每百万 token 免费',
       write: (price) => `缓存写入 ${price} / 百万 token`, costTime: (date) => `OpenRouter 报价快照 · ${date}`,
       method: '文本费用按各供应商缓存占比相同、请求满足端点限制估算。缓存写入费另计。未列缓存读取价的端点按普通输入价计算。报价快照中状态为 −5 的端点不参与比较。',
-      dataCredit: '周榜和调用量数据来自', dataSelection: '（本站选取前 20 名开放权重模型）',
+      dataCredit: '周榜和调用量数据来自', dataSelection: '（选取符合条件的前 50 名开放权重模型）',
       trademark: 'OpenRouter 是 OpenRouter, Inc. 在美国的注册商标，提供商名称涉及的商标归各自权利人所有。',
       repository: '在 GitHub 查看源码',
       methodology: '排行榜计算口径', volume: (rank, volume) => `本周第 ${rank} 名 · ${volume} TOKEN`,
@@ -329,19 +329,21 @@
 
   function renderModel() {
     const type = fixedTypes.get(activeModel.id);
+    const endpoints = pricing.listed(activeModel);
     byId('model-name').textContent = activeModel.name;
     byId('model-rank').hidden = Boolean(type);
     byId('model-rank').textContent = t('volume')(activeModel.rank, activeModel.volume);
     byId('model-source').hidden = Boolean(type);
     byId('model-source').href = `https://openrouter.ai/${activeModel.id}#providers`;
-    byId('comparison').hidden = Boolean(type);
+    byId('comparison').hidden = Boolean(type) || !endpoints.length;
+    byId('no-prices').hidden = Boolean(endpoints.length);
     byId('fixed').hidden = !type;
     calculation = null;
     if (type) {
       renderFixed(type);
       return;
     }
-    const endpoints = pricing.listed(activeModel);
+    if (!endpoints.length) return;
     byId('tier-option').hidden = !endpoints.some((endpoint) => endpoint.tier);
     refreshEligibility();
   }

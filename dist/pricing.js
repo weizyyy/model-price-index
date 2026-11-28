@@ -32,10 +32,11 @@ window.PriceIndex = (() => {
 
   function fixedType(model) {
     const endpoints = listed(model);
+    if (!endpoints.length) return null;
     const rates = endpoints.flatMap((endpoint) => [endpoint.rates, ...(endpoint.schedule ?? []).map((entry) => entry.rates)]);
     if (model.id.endsWith(':free')) return 'free';
-    if (!endpoints.length) return null;
     if (rates.every((row) => row.every((rate) => !rate))) return 'free';
+    if (periodsFor(endpoints).length > 1) return null;
     const providers = new Set(endpoints.map((endpoint) => endpoint.provider));
     if (providers.size === 1 || new Set(rates.map(rateKey)).size === 1) return 'fixed';
     return null;
