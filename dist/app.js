@@ -123,14 +123,15 @@
     return element;
   }
 
-  const offsets = [...Array.from({ length: 53 }, (_, index) => -720 + index * 30), 345, 525, 765, 825].sort((a, b) => a - b);
-  utcOffset.replaceChildren(...offsets.map((minutes) => {
+  const browserOffset = -new Date().getTimezoneOffset();
+  const offsets = new Set([...Array.from({ length: 53 }, (_, index) => -720 + index * 30), 345, 525, 765, 825, browserOffset]);
+  utcOffset.replaceChildren(...[...offsets].sort((a, b) => a - b).map((minutes) => {
     const hours = minutes / 60;
     const option = el('option', null, hours > 0 ? `+${hours}` : String(hours));
     option.value = minutes;
     return option;
   }));
-  utcOffset.value = '0';
+  utcOffset.value = String(browserOffset);
 
   function renderList() {
     const search = byId('model-search').value.toLocaleLowerCase().trim();
