@@ -40,7 +40,7 @@ button { cursor: pointer; }
 a { color: inherit; text-underline-offset: .24em; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 [hidden] { display: none !important; }
-.wrap { width: min(1393px, 100% - 72px); margin-inline: auto; }
+.wrap { width: min(1393px, 100% - 44px); margin-inline: auto; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip { position: fixed; top: .75rem; left: .75rem; transform: translateY(-180%); z-index: 3; padding: .5rem .75rem; background: var(--surface); border-radius: .5rem; }
 .skip:focus { transform: none; }
@@ -90,7 +90,7 @@ a { color: inherit; text-underline-offset: .24em; }
 .model-value { white-space: nowrap; }
 .empty { padding: .25rem 1.1rem 1.25rem; color: var(--muted); }
 
-.calculator { padding: clamp(1rem, 2.45vw, 1.9rem); scroll-margin-top: 1rem; }
+.calculator { padding-block: clamp(1rem, 2.45vw, 1.9rem); padding-inline: clamp(1rem, 2.45vw, 1.5rem); scroll-margin-top: 1rem; }
 .model-head { display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
 .model-rank { color: var(--green); letter-spacing: .025em; }
 .model-head h2 { font-size: clamp(1.45rem, 3vw, 2.2rem); line-height: 1.16; margin-top: .23rem; font-weight: 760; letter-spacing: -.045em; }
