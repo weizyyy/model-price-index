@@ -194,6 +194,8 @@ input[type='range'] { display: block; width: 100%; margin: .5rem 0 .15rem; heigh
 .formula code { font: .82rem/1.45 var(--mono); color: var(--green); overflow-wrap: anywhere; }
 .all-rates { margin-top: 1rem; border-top: 1px solid var(--line); }
 .all-rates summary { cursor: pointer; padding: .7rem 0; color: var(--green); font-size: .875rem; font-weight: 650; }
+.endpoint-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.endpoint-count::before { content: "  "; white-space: pre; }
 .table-scroll { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: .875rem; font-variant-numeric: tabular-nums; }
 th, td { border-bottom: 1px solid var(--line); padding: .52rem .6rem .52rem 0; text-align: right; white-space: nowrap; }

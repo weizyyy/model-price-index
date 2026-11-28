@@ -171,6 +171,7 @@
   const boundaryDot = byId('boundary-dot');
   const rateTable = byId('rates-details');
   const rateHeaders = rateTable.querySelector('thead');
+  const endpointCount = byId('eligible-endpoint-count');
   const endpointLink = byId('endpoint-details-link').content.firstElementChild;
   const endpointCopyButton = byId('endpoint-copy-button').content.firstElementChild;
   const endpointCopyStatus = byId('endpoint-copy-status');
@@ -660,6 +661,7 @@
     const rankByQuote = new Map(ranked.flatMap(({ quotes }, index) => quotes.map((quote) => [quote, index + 1])));
     const emptyMessage = periodQuotes.length ? (manual ? 'noCacheMatches' : 'noCacheData') : 'noEligible';
     comparison = { offers, rankByQuote, emptyMessage };
+    endpointCount.textContent = String(offers.length);
     updateChartQuotes(quotes);
     const first = ranked[0];
     const hasWarning = periodQuotes.some((quote) => pricing.cacheShortfall(quote, cacheShare));
