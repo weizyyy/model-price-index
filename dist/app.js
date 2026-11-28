@@ -137,7 +137,8 @@
   const policyOptions = [...policyFilter.querySelectorAll('input')];
   const throughputPercentile = byId('throughput-percentile');
   const throughputMinimum = byId('throughput-minimum');
-  const themePicker = byId('theme');
+  const themeButtons = [...document.querySelectorAll('button[data-theme-choice]')];
+  let themePreference = themeButtons.some((button) => button.dataset.themeChoice === preferences.theme) ? preferences.theme : 'system';
   const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
   const utcOffset = byId('utc-offset');
   const periodButtons = byId('period-buttons');
@@ -195,7 +196,7 @@
   if (Array.isArray(preferences.policies)) {
     for (const option of policyOptions) option.checked = preferences.policies.includes(option.value);
   }
-  for (const [select, value] of [[quantization, preferences.quantization], [throughputPercentile, preferences.percentile], [themePicker, preferences.theme]]) {
+  for (const [select, value] of [[quantization, preferences.quantization], [throughputPercentile, preferences.percentile]]) {
     if ([...select.options].some((option) => option.value === value)) select.value = value;
   }
   for (const [field, value] of [[output, preferences.output], [cache, preferences.cache], [throughputMinimum, preferences.minimum]]) {
@@ -396,9 +397,9 @@
   }
 
   function applyTheme() {
-    const preference = themePicker.value;
-    const dark = preference === 'dark' || (preference === 'system' && systemDark.matches);
-    document.documentElement.dataset.theme = preference;
+    const dark = themePreference === 'dark' || (themePreference === 'system' && systemDark.matches);
+    document.documentElement.dataset.theme = themePreference;
+    for (const button of themeButtons) button.setAttribute('aria-pressed', String(button.dataset.themeChoice === themePreference));
     for (const meta of document.querySelectorAll('meta[name="theme-color"]')) meta.content = dark ? '#101913' : '#f4f7f3';
     chartTheme = chartThemes[dark ? 'dark' : 'light'];
     if (calculation) renderLegend(calculation.regions);
@@ -699,20 +700,23 @@
     remember('policies', policyOptions.filter((input) => input.checked).map((input) => input.value));
     refreshEligibility();
   });
-  for (const [select, key, update] of [
-    [quantization, 'quantization', refreshEligibility],
-    [throughputPercentile, 'percentile', refreshEligibility],
-    [themePicker, 'theme', applyTheme],
-  ]) {
+  for (const [select, key] of [[quantization, 'quantization'], [throughputPercentile, 'percentile']]) {
     select.addEventListener('change', () => {
       remember(key, select.value);
-      update();
+      refreshEligibility();
     });
   }
   throughputMinimum.addEventListener('input', () => {
     if (throughputMinimum.validity.valid) remember('minimum', throughputMinimum.valueAsNumber);
     refreshEligibility();
   });
+  for (const button of themeButtons) {
+    button.addEventListener('click', () => {
+      themePreference = button.dataset.themeChoice;
+      remember('theme', themePreference);
+      applyTheme();
+    });
+  }
   systemDark.addEventListener('change', applyTheme);
   utcOffset.addEventListener('change', () => {
     remember('offset', Number(utcOffset.value));

@@ -19,15 +19,18 @@
     <div class="wrap header-inner">
       <a class="brand" href="#top"><i class="brand-mark" aria-hidden="true"></i><span data-i="brand">Open-Weight Model Price Index</span></a>
       <div class="header-controls">
-        <label class="setting-select theme-picker">
-          <span class="sr-only" data-i="theme">Appearance</span>
-          <select id="theme">
-            <option value="system" data-i="themeSystem">System</option>
-            <option value="light" data-i="themeLight">Light</option>
-            <option value="dark" data-i="themeDark">Dark</option>
-          </select>
-        </label>
-        <div class="locale" role="group" data-aria="language" aria-label="Language">
+        <div class="segmented theme-switch" role="group" data-aria="theme" aria-label="Appearance">
+          <button type="button" data-theme-choice="system" data-aria="themeSystem" aria-label="System" aria-pressed="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+          </button>
+          <button type="button" data-theme-choice="light" data-aria="themeLight" aria-label="Light" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m0-14-1.4 1.4M6.4 17.6 5 19"/></svg>
+          </button>
+          <button type="button" data-theme-choice="dark" data-aria="themeDark" aria-label="Dark" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg>
+          </button>
+        </div>
+        <div class="segmented locale" role="group" data-aria="language" aria-label="Language">
           <button type="button" data-lang="en" aria-pressed="true" lang="en">English</button>
           <button type="button" data-lang="zh" aria-pressed="false" lang="zh-Hans">中文</button>
         </div>

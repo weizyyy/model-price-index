@@ -47,9 +47,11 @@ a { color: inherit; text-underline-offset: .24em; }
 .brand { display: inline-flex; align-items: center; gap: .65rem; font-size: 1rem; font-weight: 750; text-decoration: none; }
 .brand-mark { display: inline-block; flex: 0 0 30px; height: 30px; border-radius: 8px; background: light-dark(#173b2e, #29503b); position: relative; }
 .brand-mark::after { content: ''; position: absolute; inset: 7px; background: linear-gradient(to top, #a7ebc1 65%, transparent 65%) left bottom / 3px 100%, linear-gradient(to top, #a7ebc1 90%, transparent 90%) center bottom / 3px 100%, linear-gradient(to top, #a7ebc1 43%, transparent 43%) right bottom / 3px 100%; background-repeat: no-repeat; }
-.locale { display: inline-flex; flex: 0 0 auto; gap: .15rem; padding: .2rem; border-radius: 9px; background: light-dark(#ecf1eb, #202e25); border: 1px solid var(--line); }
-.locale button { border: 0; border-radius: 6px; background: transparent; color: var(--muted); padding: .35rem .62rem; font-size: .875rem; }
-.locale button[aria-pressed='true'] { background: light-dark(#fff, #32463a); color: var(--ink); box-shadow: 0 1px 2px #0002; font-weight: 650; }
+.segmented { display: inline-flex; flex: 0 0 auto; gap: .15rem; padding: .2rem; border-radius: 9px; background: light-dark(#ecf1eb, #202e25); border: 1px solid var(--line); }
+.segmented button { min-height: 2rem; border: 0; border-radius: 6px; background: transparent; color: var(--muted); padding: .35rem .62rem; font-size: .875rem; }
+.segmented button[aria-pressed='true'] { background: light-dark(#fff, #32463a); color: var(--ink); box-shadow: 0 1px 2px #0002; font-weight: 650; }
+.theme-switch button { display: grid; place-items: center; width: 2rem; padding-inline: 0; }
+.theme-switch svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 .hero { margin: 1.75rem 0 1.5rem; padding: clamp(1.5rem, 3.6vw, 3rem); border-radius: 20px; display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(ellipse at 89% 90%, light-dark(#224f3c, #27543e), transparent 53%), light-dark(#122b23, #193327); color: #f4fcf6; }
 .hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(#c8ebd41b 1px, transparent 1px), linear-gradient(90deg, #c8ebd41b 1px, transparent 1px); background-size: 36px 36px; mask-image: linear-gradient(110deg, transparent 48%, #000); }
@@ -118,7 +120,6 @@ input[type='range'] { display: block; width: 100%; margin: .5rem 0 .15rem; heigh
 .filter-hint { margin-top: .3rem; color: var(--muted); font-size: .82rem; }
 .setting-select { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .48rem; color: var(--muted); font-size: .875rem; }
 .setting-select select { appearance: none; min-height: 36px; max-width: 100%; padding: .3rem 1.75rem .3rem .55rem; border: 1px solid var(--control-line); border-radius: 7px; color: var(--ink); background: linear-gradient(45deg, transparent 50%, var(--muted) 50%) right .7rem center / 4px 4px no-repeat, linear-gradient(135deg, var(--muted) 50%, transparent 50%) right .46rem center / 4px 4px no-repeat, var(--recess); cursor: pointer; }
-.theme-picker select { min-height: 39px; }
 .periods { margin-top: .85rem; }
 .period-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .35rem .8rem; margin-bottom: .45rem; }
 .period-heading h3 { font-size: .875rem; font-weight: 650; }
@@ -199,12 +200,12 @@ td small { display: block; color: var(--muted); font-size: .77rem; }
 .footer-methodology { display: inline-block; margin-inline-start: .55rem; }
 .footer .footer-copyright { display: flex; align-items: center; gap: .55rem; margin-top: var(--footer-section-gap); }
 .repo-link {
-  --repo-link-size: 2.25rem;
-  display: inline-grid; place-items: center; flex: 0 0 var(--repo-link-size);
-  height: var(--repo-link-size); margin-block: calc((1lh - var(--repo-link-size)) / 2);
-  border: 1px solid var(--line); border-radius: 8px; color: light-dark(#000, #fff);
+  --repo-link-height: 2.25rem;
+  display: inline-grid; place-items: center; flex: 0 0 1.5rem;
+  height: var(--repo-link-height); margin-block: calc((1lh - var(--repo-link-height)) / 2);
+  color: light-dark(#000, #fff);
 }
-.repo-link:hover { background: var(--raised); border-color: var(--control-hover); }
+.repo-link:hover { opacity: .75; }
 .repo-link svg { fill: currentColor; }
 
 @media (max-width: 950px) {
