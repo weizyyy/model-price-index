@@ -24,7 +24,7 @@
       atOutput: (r) => `At ${r} output, by cache share`, across: 'All cache shares', formulaTitle: 'Cost formulas', formulaUnit: 'USD per 1M total input',
       formulaKey: 'Use decimal ratios: r = output / total input, c = cached / total input. The lowest formula wins.',
       allRates: 'All eligible endpoint rates', provider: 'Endpoint', input: 'Input', cacheRead: 'Cache read', outputRate: 'Output', estimated: 'Est. cost',
-      free: 'Free', fixed: 'Fixed rates', fixedUnit: 'USD / 1M tokens', fixedCash: 'Free per 1M tokens',
+      fixedCash: 'Free per 1M tokens',
       write: (price) => `Cache write ${price} / 1M`, costTime: (date) => `OpenRouter pricing snapshot · ${date}`,
       method: 'Text-token estimates compare the same cache share across providers, assume requests meet endpoint limits, and exclude cache-write fees. Unpriced cache reads use the ordinary input rate. Endpoints whose snapshot status is −5 are omitted.',
       dataCredit: 'Weekly rankings and token usage from', dataSelection: '(top 50 eligible open-weight models)',
@@ -54,7 +54,7 @@
       atOutput: (r) => `输出比例为 ${r} 时，按缓存占比分段`, across: '任意缓存占比', formulaTitle: '费用公式', formulaUnit: '美元 / 百万总输入 token',
       formulaKey: '比例用小数代入。r = 输出 / 总输入，c = 缓存读取 / 总输入。取所有公式中的最低值。',
       allRates: '查看所有纳入比较的端点报价', provider: '端点', input: '普通输入', cacheRead: '缓存读取', outputRate: '输出', estimated: '估算费用',
-      free: '免费', fixed: '固定单价', fixedUnit: '美元 / 百万 token', fixedCash: '每百万 token 免费',
+      fixedCash: '每百万 token 免费',
       write: (price) => `缓存写入 ${price} / 百万 token`, costTime: (date) => `OpenRouter 报价快照 · ${date}`,
       method: '文本费用按各供应商缓存占比相同、请求满足端点限制估算。缓存写入费另计。未列缓存读取价的端点按普通输入价计算。报价快照中状态为 −5 的端点不参与比较。',
       dataCredit: '周榜和调用量数据来自', dataSelection: '（选取符合条件的前 50 名开放权重模型）',
@@ -128,7 +128,6 @@
 
   const { models, weekThrough, pricingDate } = window.OPEN_MODEL_DATA;
   const pricing = window.PriceIndex;
-  const fixedTypes = new Map(models.map((model) => [model.id, pricing.fixedType(model)]));
   const byId = (id) => document.getElementById(id);
   const modelSearch = byId('model-search');
   const output = byId('output');
@@ -215,14 +214,12 @@
     const list = byId('model-list');
     const oldScroll = list.scrollTop;
     const items = matches.map((model) => {
-      const type = fixedTypes.get(model.id);
       const item = el('li');
       const control = el('button', 'model-button');
       control.type = 'button';
       control.dataset.model = model.id;
       if (model.id === activeModel.id) control.setAttribute('aria-current', 'true');
-      const value = type === 'fixed' ? fixedSummary(model) : model.volume;
-      control.append(el('span', 'model-number', String(model.rank).padStart(2, '0')), el('span', 'model-title', model.name), el('span', 'model-value', value));
+      control.append(el('span', 'model-number', String(model.rank).padStart(2, '0')), el('span', 'model-title', model.name), el('span', 'model-value', model.volume));
       item.append(control);
       return item;
     });
@@ -232,36 +229,10 @@
     byId('empty').hidden = matches.length > 0;
   }
 
-  function fixedPrices(model) {
-    const eligible = pricing.listed(model);
-    return eligible.flatMap((quote) => [quote.rates, ...(quote.schedule ?? []).map((rule) => rule.rates)]);
-  }
-
-  function fixedSummary(model) {
-    const input = Math.min(...fixedPrices(model).map((rate) => rate[0]));
-    const output = Math.min(...fixedPrices(model).map((rate) => rate[2]));
-    return `${usd.format(input)} / ${usd.format(output)}`;
-  }
-
-  function renderFixed(type) {
-    const fixed = byId('fixed');
-    if (type === 'free') {
-      const price = el('div', 'fixed-price');
-      price.append(el('strong', null, '$0'), el('span', null, t('fixedCash')));
-      fixed.replaceChildren(price);
-      return;
-    }
-    const rows = fixedPrices(activeModel);
-    const fields = [t('input'), t('cacheRead'), t('outputRate')].flatMap((label, index) => {
-      const values = rows.map((rates) => rates[index]).filter((value) => value !== null);
-      if (!values.length) return [];
-      const min = Math.min(...values);
-      const max = Math.max(...values);
-      return [`${label} ${usd.format(min)}${min === max ? '' : `–${usd.format(max)}`}`];
-    });
+  function renderFree() {
     const price = el('div', 'fixed-price');
-    price.append(el('strong', null, fields.join(' · ')), el('span', null, t('fixedUnit')));
-    fixed.replaceChildren(price);
+    price.append(el('strong', null, '$0'), el('span', null, t('fixedCash')));
+    byId('fixed').replaceChildren(price);
   }
 
   function periodDayLabel(days) {
@@ -332,17 +303,17 @@
   }
 
   function renderModel() {
-    const type = fixedTypes.get(activeModel.id);
+    const free = pricing.fixedType(activeModel) === 'free';
     const endpoints = pricing.listed(activeModel);
     byId('model-name').textContent = activeModel.name;
     byId('model-rank').textContent = t('volume')(activeModel.rank, activeModel.volume);
     byId('model-source').href = `https://openrouter.ai/${activeModel.id}#providers`;
-    byId('comparison').hidden = Boolean(type) || !endpoints.length;
+    byId('comparison').hidden = free || !endpoints.length;
     byId('no-prices').hidden = Boolean(endpoints.length);
-    byId('fixed').hidden = !type;
+    byId('fixed').hidden = !free;
     calculation = null;
-    if (type) {
-      renderFixed(type);
+    if (free) {
+      renderFree();
       return;
     }
     if (!endpoints.length) return;

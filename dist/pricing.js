@@ -37,12 +37,9 @@ window.PriceIndex = (() => {
   function fixedType(model) {
     const endpoints = listed(model);
     if (!endpoints.length) return null;
-    const rates = endpoints.flatMap((endpoint) => [endpoint.rates, ...(endpoint.schedule ?? []).map((entry) => entry.rates)]);
     if (model.id.endsWith(':free')) return 'free';
-    if (rates.every((row) => row.every((rate) => !rate))) return 'free';
-    if (comparesEndpoints(endpoints) || periodsFor(endpoints).length > 1) return null;
-    if (endpoints.length === 1 || new Set(rates.map(rateKey)).size === 1) return 'fixed';
-    return null;
+    const rates = endpoints.flatMap((endpoint) => [endpoint.rates, ...(endpoint.schedule ?? []).map((entry) => entry.rates)]);
+    return rates.every((row) => row.every((rate) => !rate)) ? 'free' : null;
   }
 
   function currentRates(endpoint, time) {
