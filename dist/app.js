@@ -18,6 +18,8 @@
       noEligible: 'No eligible endpoints match these filters.', noPrices: 'No current endpoint prices on OpenRouter.',
       cheapest: 'Lowest-cost provider', tied: 'Tied for lowest cost', unit: 'Total cost / 1M tokens', chartTitle: 'Where the cheapest provider changes',
       secondLowest: 'Second-lowest-cost provider', thirdLowest: 'Third-lowest-cost provider',
+      cheapestEndpoint: 'Lowest-cost endpoint', secondEndpoint: 'Second-lowest-cost endpoint', thirdEndpoint: 'Third-lowest-cost endpoint',
+      endpointChartTitle: 'Where the cheapest endpoint changes', endpointChartAria: 'Lowest-cost endpoint by output and cache ratio',
       yourMix: 'Your mix', chartAria: 'Lowest-cost provider by output and cache ratio', legend: 'Chart legend', outside: 'Output / total input · your mix is beyond this range',
       atOutput: (r) => `At ${r} output, by cache share`, across: 'All cache shares', formulaTitle: 'Cost formulas', formulaUnit: 'USD per 1M total input',
       formulaKey: 'Use decimal ratios: r = output / total input, c = cached / total input. The lowest formula wins.',
@@ -46,6 +48,8 @@
       noEligible: '当前筛选条件下没有可比较的端点。', noPrices: 'OpenRouter 暂无该模型的端点报价。',
       cheapest: '最低价供应商', tied: '并列最低价', unit: '每百万 token 总价', chartTitle: '最低价供应商如何切换',
       secondLowest: '次低价供应商', thirdLowest: '第三低价供应商',
+      cheapestEndpoint: '最低价端点', secondEndpoint: '次低价端点', thirdEndpoint: '第三低价端点',
+      endpointChartTitle: '最低价端点如何切换', endpointChartAria: '按输出比例和缓存比例显示最低价端点',
       yourMix: '当前用量', chartAria: '按输出比例和缓存比例显示最低价供应商', legend: '图例', outside: '输出 / 总输入 · 当前比例超出图示范围',
       atOutput: (r) => `输出比例为 ${r} 时，按缓存占比分段`, across: '任意缓存占比', formulaTitle: '费用公式', formulaUnit: '美元 / 百万总输入 token',
       formulaKey: '比例用小数代入。r = 输出 / 总输入，c = 缓存读取 / 总输入。取所有公式中的最低值。',
@@ -331,9 +335,7 @@
     const type = fixedTypes.get(activeModel.id);
     const endpoints = pricing.listed(activeModel);
     byId('model-name').textContent = activeModel.name;
-    byId('model-rank').hidden = Boolean(type);
     byId('model-rank').textContent = t('volume')(activeModel.rank, activeModel.volume);
-    byId('model-source').hidden = Boolean(type);
     byId('model-source').href = `https://openrouter.ai/${activeModel.id}#providers`;
     byId('comparison').hidden = Boolean(type) || !endpoints.length;
     byId('no-prices').hidden = Boolean(endpoints.length);
@@ -367,14 +369,17 @@
       if (rateTable.open) updateRates(null);
       return;
     }
-    const groups = pricing.groupQuotes(quotes);
+    const byEndpoint = pricing.comparesEndpoints(pricing.listed(activeModel));
+    const groups = pricing.groupQuotes(quotes, byEndpoint);
     const cap = pricing.chartLimit(groups);
     let regions = pricing.regionsFor(groups, cap);
     const lastSwitch = Math.max(0, ...regions.flatMap((region) => region.vertices.map(([r]) => r).filter((r) => r > 1e-8 && r < cap - 1e-8)));
     const axis = [0.025, 0.04, 0.05, 0.10, 0.20, 0.40, 0.50, 1, 2, 4, 5, 10, 20, 40, 50, 100].find((value) => value > lastSwitch * 1.01) ?? cap;
     const max = lastSwitch ? axis : 0.5;
     if (max !== cap) regions = pricing.regionsFor(groups, max);
-    calculation = { quotes, groups, max, regions };
+    calculation = { quotes, groups, max, regions, byEndpoint };
+    byId('chart-title').textContent = t(byEndpoint ? 'endpointChartTitle' : 'chartTitle');
+    chart.setAttribute('aria-label', t(byEndpoint ? 'endpointChartAria' : 'chartAria'));
     renderLegend(regions);
     byId('formulas').replaceChildren(...regions.map((region) => {
       const item = el('div', 'formula');
@@ -597,13 +602,15 @@
     byId('switchpoints').hidden = !current;
     byId('marker-key').hidden = !current || current[0] > calculation.max;
     byId('axis-x').textContent = t(current && current[0] > calculation.max ? 'outside' : 'output');
-    const ranked = current ? pricing.providerRanks(calculation.quotes, ...current) : [];
-    renderAlternates(ranked);
+    const { byEndpoint } = calculation;
+    const ranked = current ? pricing.providerRanks(calculation.quotes, ...current, byEndpoint) : [];
+    renderAlternates(ranked, byEndpoint);
     if (current) {
       const first = ranked[0];
-      byId('winner-label').textContent = t(first.names.length > 1 ? 'tied' : 'cheapest');
+      const cheapestLabel = byEndpoint ? 'cheapestEndpoint' : 'cheapest';
+      byId('winner-label').textContent = t(first.names.length > 1 ? 'tied' : cheapestLabel);
       byId('winner').textContent = first.names.join(' / ');
-      renderRankSpeed('winner', first);
+      renderRankSpeed('winner', first, byEndpoint);
       byId('cost').textContent = usd.format(first.total);
       const intervals = pricing.intervalsFor(calculation.groups, current[0]);
       const segments = intervals.map(({ names, start, end }) => `${start === 0 && end === 1 ? t('across') : `${percent(start)}–${percent(end)}`} ${names.join(' / ')}`);
@@ -613,12 +620,14 @@
     draw();
   }
 
-  function renderAlternates(rank) {
+  function renderAlternates(rank, byEndpoint) {
     for (const [prefix, entry] of [['second', rank[1]], ['third', rank[2]]]) {
-      byId(`${prefix}-result`).hidden = !entry;
+      const result = byId(`${prefix}-result`);
+      result.hidden = !entry;
       if (!entry) continue;
+      result.querySelector('.alternate-label').textContent = t(byEndpoint ? `${prefix}Endpoint` : `${prefix}Lowest`);
       byId(`${prefix}-provider`).textContent = entry.names.join(' / ');
-      renderRankSpeed(prefix, entry);
+      renderRankSpeed(prefix, entry, byEndpoint);
       byId(`${prefix}-cost`).textContent = usd.format(entry.total);
     }
   }
@@ -628,8 +637,8 @@
     return Number.isFinite(speed) ? `${fmt(speed)} tps` : '—';
   }
 
-  function renderRankSpeed(prefix, entry) {
-    const speeds = entry.names.map((name) => [name, speedText(entry.quotes.find((quote) => pricing.name(quote) === name))]);
+  function renderRankSpeed(prefix, entry, byEndpoint) {
+    const speeds = entry.names.map((name) => [name, speedText(entry.quotes.find((quote) => pricing.name(quote, byEndpoint) === name))]);
     const cell = byId(`${prefix}-throughput`);
     cell.title = speeds.map(([name, speed]) => `${name} · ${speed}`).join('\n');
     cell.textContent = speeds.map(([, speed]) => speed).join(' / ');

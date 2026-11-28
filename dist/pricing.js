@@ -30,15 +30,18 @@ window.PriceIndex = (() => {
     return `${input}/${cached ?? input}/${output}`;
   }
 
+  function comparesEndpoints(endpoints) {
+    return endpoints.length > 1 && endpoints.every(({ provider }) => provider === endpoints[0].provider);
+  }
+
   function fixedType(model) {
     const endpoints = listed(model);
     if (!endpoints.length) return null;
     const rates = endpoints.flatMap((endpoint) => [endpoint.rates, ...(endpoint.schedule ?? []).map((entry) => entry.rates)]);
     if (model.id.endsWith(':free')) return 'free';
     if (rates.every((row) => row.every((rate) => !rate))) return 'free';
-    if (periodsFor(endpoints).length > 1) return null;
-    const providers = new Set(endpoints.map((endpoint) => endpoint.provider));
-    if (providers.size === 1 || new Set(rates.map(rateKey)).size === 1) return 'fixed';
+    if (comparesEndpoints(endpoints) || periodsFor(endpoints).length > 1) return null;
+    if (endpoints.length === 1 || new Set(rates.map(rateKey)).size === 1) return 'fixed';
     return null;
   }
 
@@ -136,41 +139,43 @@ window.PriceIndex = (() => {
     return quote.input * (1 - c) + quote.cached * c + quote.output * r;
   }
 
-  function name(quote) {
+  function name(quote, byEndpoint = false) {
+    if (byEndpoint) return quote.tag;
     return quote.tier ? `${quote.provider} ${quote.tier[0].toUpperCase()}${quote.tier.slice(1)}` : quote.provider;
   }
 
-  function distinctNames(quotes) {
-    return [...new Set(quotes.map(name))].sort((a, b) => a.localeCompare(b, 'en'));
+  function distinctNames(quotes, byEndpoint) {
+    return [...new Set(quotes.map((quote) => name(quote, byEndpoint)))].sort((a, b) => a.localeCompare(b, 'en'));
   }
 
-  function providerRanks(quotes, r, c) {
-    const byProvider = new Map();
+  function providerRanks(quotes, r, c, byEndpoint) {
+    const bestByKey = new Map();
     for (const quote of quotes) {
       const total = cost(quote, r, c);
-      const current = byProvider.get(quote.provider);
+      const key = byEndpoint ? quote.tag : quote.provider;
+      const current = bestByKey.get(key);
       if (!current || total < current.total - epsilon || (Math.abs(total - current.total) <= epsilon && current.quote.tier && !quote.tier)) {
-        byProvider.set(quote.provider, { quote, total });
+        bestByKey.set(key, { quote, total });
       }
     }
-    const ranked = [...byProvider.values()].sort((a, b) => a.total - b.total);
+    const ranked = [...bestByKey.values()].sort((a, b) => a.total - b.total);
     const levels = [];
     for (const { quote, total } of ranked) {
       const previous = levels.at(-1);
       if (previous && Math.abs(total - previous.total) <= epsilon) previous.quotes.push(quote);
       else levels.push({ total, quotes: [quote] });
     }
-    return levels.map((level) => ({ ...level, names: distinctNames(level.quotes) }));
+    return levels.map((level) => ({ ...level, names: distinctNames(level.quotes, byEndpoint) }));
   }
 
-  function groupQuotes(quotes) {
+  function groupQuotes(quotes, byEndpoint) {
     const groups = new Map();
     for (const quote of quotes) {
       const key = rateKey([quote.input, quote.cached, quote.output]);
       if (!groups.has(key)) groups.set(key, { ...quote, key, members: [] });
       groups.get(key).members.push(quote);
     }
-    return [...groups.values()].map((group) => ({ ...group, names: distinctNames(group.members) }));
+    return [...groups.values()].map((group) => ({ ...group, names: distinctNames(group.members, byEndpoint) }));
   }
 
   function chartLimit(groups) {
@@ -234,5 +239,5 @@ window.PriceIndex = (() => {
     }).sort((a, b) => a.start - b.start || a.end - b.end);
   }
 
-  return { listed, fixedType, eligibleEndpoints, currentRates, periodsFor, includesTime, shiftWindows, quotesFor, cost, name, providerRanks, groupQuotes, chartLimit, regionsFor, intervalsFor };
+  return { listed, comparesEndpoints, fixedType, eligibleEndpoints, currentRates, periodsFor, includesTime, shiftWindows, quotesFor, cost, name, providerRanks, groupQuotes, chartLimit, regionsFor, intervalsFor };
 })();
