@@ -25,6 +25,9 @@
       free: 'Free', fixed: 'Fixed rates', fixedUnit: 'USD / 1M tokens', fixedCash: 'Free per 1M tokens',
       write: (price) => `Cache write ${price} / 1M`, costTime: (date) => `OpenRouter pricing snapshot · ${date}`,
       method: 'Text-token estimates compare the same cache share across providers, assume requests meet endpoint limits, and exclude cache-write fees. Unpriced cache reads use the ordinary input rate. Endpoints whose snapshot status is −5 are omitted.',
+      dataCredit: 'Weekly rankings and token usage from', dataSelection: '(filtered to the top 20 open-weight models)',
+      trademark: 'OpenRouter is a U.S. registered trademark of OpenRouter, Inc., and trademarks appearing in provider names belong to their respective owners.',
+      repository: 'View the source on GitHub',
       methodology: 'Ranking methodology', volume: (rank, volume) => `#${rank} THIS WEEK · ${volume} TOKENS`,
     },
     zh: {
@@ -50,6 +53,9 @@
       free: '免费', fixed: '固定单价', fixedUnit: '美元 / 百万 token', fixedCash: '每百万 token 免费',
       write: (price) => `缓存写入 ${price} / 百万 token`, costTime: (date) => `OpenRouter 报价快照 · ${date}`,
       method: '文本费用按各供应商缓存占比相同、请求满足端点限制估算。缓存写入费另计。未列缓存读取价的端点按普通输入价计算。报价快照中状态为 −5 的端点不参与比较。',
+      dataCredit: '周榜和调用量数据来自', dataSelection: '（本站选取前 20 名开放权重模型）',
+      trademark: 'OpenRouter 是 OpenRouter, Inc. 在美国的注册商标，提供商名称涉及的商标归各自权利人所有。',
+      repository: '在 GitHub 查看源码',
       methodology: '排行榜计算口径', volume: (rank, volume) => `本周第 ${rank} 名 · ${volume} TOKEN`,
     },
   };
@@ -66,10 +72,61 @@
     light: { regions: lightRegions, axis: '#53665b', grid: '#385a4a27', label: '#263b30', marker: '#14231e', outline: '#fff' },
     dark: { regions: darkRegions, axis: '#afc3b5', grid: '#d9ece34a', label: '#f1f8f3', marker: '#f1f8f3', outline: '#18241e' },
   };
+  const preferenceKey = 'open-model-index-preferences';
+  const cookiePath = new URL('.', location.href).pathname;
+  const localFile = location.protocol === 'file:';
+
+  function readPreferences() {
+    try {
+      const raw = localFile ? localStorage.getItem(preferenceKey) : readPreferenceCookie();
+      const saved = raw ? JSON.parse(raw) : null;
+      return saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
+    } catch {
+      return {};
+    }
+  }
+
+  function readPreferenceCookie() {
+    const cookie = document.cookie.split(/;\s*/).find((entry) => entry.startsWith(`${preferenceKey}=`));
+    return cookie && decodeURIComponent(cookie.slice(preferenceKey.length + 1));
+  }
+
+  function writePreferences(preferences) {
+    try {
+      const raw = JSON.stringify(preferences);
+      if (localFile) localStorage.setItem(preferenceKey, raw);
+      else {
+        const secure = location.protocol === 'https:' ? '; Secure' : '';
+        document.cookie = `${preferenceKey}=${encodeURIComponent(raw)}; Path=${cookiePath}; Max-Age=31536000; SameSite=Lax${secure}`;
+      }
+    } catch { /* Preferences are optional. */ }
+  }
+
+  function remember(name, value) {
+    const saved = readPreferences();
+    saved[name] = typeof value === 'function' ? value(saved[name]) : value;
+    writePreferences(saved);
+  }
+
+  const preferences = readPreferences();
+  try {
+    for (const [name, options] of [['language', ['en', 'zh']], ['theme', ['system', 'light', 'dark']]]) {
+      const legacyKey = `open-model-index-${name}`;
+      const previous = localStorage.getItem(legacyKey);
+      if (!options.includes(previous)) continue;
+      if (!options.includes(preferences[name])) {
+        preferences[name] = previous;
+        remember(name, previous);
+      }
+      if (options.includes(readPreferences()[name])) localStorage.removeItem(legacyKey);
+    }
+  } catch { /* Legacy preferences may be unavailable. */ }
+
   const { models, weekThrough, pricingDate } = window.OPEN_MODEL_DATA;
   const pricing = window.PriceIndex;
   const fixedTypes = new Map(models.map((model) => [model.id, pricing.fixedType(model)]));
   const byId = (id) => document.getElementById(id);
+  const modelSearch = byId('model-search');
   const output = byId('output');
   const cache = byId('cache');
   const outputRange = byId('output-range');
@@ -77,6 +134,7 @@
   const tiers = byId('tiers');
   const quantization = byId('quantization');
   const policyFilter = byId('policy-filter');
+  const policyOptions = [...policyFilter.querySelectorAll('input')];
   const throughputPercentile = byId('throughput-percentile');
   const throughputMinimum = byId('throughput-minimum');
   const themePicker = byId('theme');
@@ -88,27 +146,25 @@
   const boundaryDot = byId('boundary-dot');
   const rateTable = byId('rates-details');
   const rateHeaders = rateTable.querySelector('thead');
-  const rateSort = { column: 'estimated', ascending: true };
+  const sortHeaders = new Map([...rateHeaders.querySelectorAll('button[data-sort]')].map((button) => [button.dataset.sort, button.parentElement]));
+  const savedSort = sortHeaders.has(preferences.sort?.column) ? preferences.sort : null;
+  const rateSort = { column: savedSort?.column ?? 'estimated', ascending: savedSort?.ascending !== false };
   const compareText = new Intl.Collator('en', { numeric: true }).compare;
-  let activeModel = models[0];
+  let activeModel = models.find((model) => model.id === preferences.model) ?? models[0];
   let calculation;
   let chartGeometry;
   let chartTheme = chartThemes.light;
   let eligible = [];
   let periods = [];
   let selectedPeriod;
-  const selections = new Map();
+  const selections = new Map(models.flatMap(({ id }) => {
+    const time = preferences.periods?.[id];
+    return Number.isFinite(time) && Number.isFinite(new Date(time).getTime()) ? [[id, new Date(time)]] : [];
+  }));
   const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language];
-  let lang = browserLanguages.map((locale) => locale?.toLowerCase().split('-')[0])
+  const browserLanguage = browserLanguages.map((locale) => locale?.toLowerCase().split('-')[0])
     .find((language) => Object.hasOwn(copy, language)) ?? 'en';
-  try {
-    const language = localStorage.getItem('open-model-index-language');
-    if (Object.hasOwn(copy, language)) lang = language;
-  } catch { /* Preferences are optional. */ }
-  try {
-    const theme = localStorage.getItem('open-model-index-theme');
-    if (theme === 'light' || theme === 'dark') themePicker.value = theme;
-  } catch { /* Preferences are optional. */ }
+  let lang = Object.hasOwn(copy, preferences.language) ? preferences.language : browserLanguage;
 
   const t = (key) => copy[lang][key];
   const fmt = (value, digits = 8) => new Intl.NumberFormat('en-US', { maximumFractionDigits: digits, useGrouping: false }).format(value);
@@ -124,17 +180,32 @@
   }
 
   const browserOffset = -new Date().getTimezoneOffset();
-  const offsets = new Set([...Array.from({ length: 53 }, (_, index) => -720 + index * 30), 345, 525, 765, 825, browserOffset]);
+  const preferredOffset = Number.isInteger(preferences.offset) && Math.abs(preferences.offset) < 1440 ? preferences.offset : browserOffset;
+  const offsets = new Set([...Array.from({ length: 53 }, (_, index) => -720 + index * 30), 345, 525, 765, 825, browserOffset, preferredOffset]);
   utcOffset.replaceChildren(...[...offsets].sort((a, b) => a - b).map((minutes) => {
     const hours = minutes / 60;
     const option = el('option', null, hours > 0 ? `+${hours}` : String(hours));
     option.value = minutes;
     return option;
   }));
-  utcOffset.value = String(browserOffset);
+  utcOffset.value = String(preferredOffset);
+  rateTable.open = preferences.ratesOpen === true;
+  if (typeof preferences.search === 'string') modelSearch.value = preferences.search.slice(0, modelSearch.maxLength);
+  if (typeof preferences.tiers === 'boolean') tiers.checked = preferences.tiers;
+  if (Array.isArray(preferences.policies)) {
+    for (const option of policyOptions) option.checked = preferences.policies.includes(option.value);
+  }
+  for (const [select, value] of [[quantization, preferences.quantization], [throughputPercentile, preferences.percentile], [themePicker, preferences.theme]]) {
+    if ([...select.options].some((option) => option.value === value)) select.value = value;
+  }
+  for (const [field, value] of [[output, preferences.output], [cache, preferences.cache], [throughputMinimum, preferences.minimum]]) {
+    if (Number.isFinite(value) && value >= Number(field.min) && (!field.max || value <= Number(field.max))) field.value = value;
+  }
+  outputRange.value = output.value;
+  cacheRange.value = cache.value;
 
   function renderList() {
-    const search = byId('model-search').value.toLocaleLowerCase().trim();
+    const search = modelSearch.value.toLocaleLowerCase().trim();
     const matches = models.filter((model) => `${model.name} ${model.id}`.toLocaleLowerCase().includes(search));
     const list = byId('model-list');
     const oldScroll = list.scrollTop;
@@ -239,7 +310,7 @@
   }
 
   function refreshEligibility() {
-    const policies = [...policyFilter.querySelectorAll('input:checked')].map((input) => input.value);
+    const policies = policyOptions.filter((input) => input.checked).map((input) => input.value);
     const percentile = throughputPercentile.value;
     const minimum = throughputMinimum.valueAsNumber;
     const valid = throughputMinimum.validity.valid;
@@ -578,66 +649,109 @@
     renderModel();
   }
 
+  function renderRateSort() {
+    rateHeaders.querySelector('[aria-sort]')?.removeAttribute('aria-sort');
+    sortHeaders.get(rateSort.column).setAttribute('aria-sort', rateSort.ascending ? 'ascending' : 'descending');
+  }
+
   for (const button of document.querySelectorAll('[data-lang]')) {
     button.addEventListener('click', () => {
-      try { localStorage.setItem('open-model-index-language', button.dataset.lang); } catch { /* Preferences are optional. */ }
+      remember('language', button.dataset.lang);
       setLanguage(button.dataset.lang);
     });
   }
-  byId('model-search').addEventListener('input', renderList);
+  modelSearch.addEventListener('input', () => {
+    remember('search', modelSearch.value.slice(0, modelSearch.maxLength));
+    renderList();
+  });
   byId('model-list').addEventListener('click', (event) => {
     const button = event.target.closest('button[data-model]');
     if (!button) return;
     byId('model-list').querySelector('[aria-current]')?.removeAttribute('aria-current');
     button.setAttribute('aria-current', 'true');
     activeModel = models.find((model) => model.id === button.dataset.model);
-    rateTable.open = false;
+    remember('model', activeModel.id);
     renderModel();
     if (window.matchMedia('(max-width: 760px)').matches) {
       byId('calculator').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
   });
   for (const [field, range] of [[output, outputRange], [cache, cacheRange]]) {
-    range.addEventListener('input', () => { field.value = range.value; updateResult(); });
+    range.addEventListener('input', () => {
+      field.value = range.value;
+      remember(field.id, field.valueAsNumber);
+      updateResult();
+    });
     field.addEventListener('input', () => {
-      if (Number.isFinite(field.valueAsNumber)) range.value = Math.min(Number(range.max), Math.max(0, field.valueAsNumber));
+      const value = field.valueAsNumber;
+      if (Number.isFinite(value)) {
+        range.value = Math.min(Number(range.max), Math.max(0, value));
+        if (field.validity.valid) remember(field.id, value);
+      }
       updateResult();
     });
   }
-  tiers.addEventListener('change', refreshEligibility);
-  quantization.addEventListener('change', refreshEligibility);
-  policyFilter.addEventListener('change', refreshEligibility);
-  throughputPercentile.addEventListener('change', refreshEligibility);
-  throughputMinimum.addEventListener('input', refreshEligibility);
-  themePicker.addEventListener('change', () => {
-    try { localStorage.setItem('open-model-index-theme', themePicker.value); } catch { /* Preferences are optional. */ }
-    applyTheme();
+  tiers.addEventListener('change', () => {
+    remember('tiers', tiers.checked);
+    refreshEligibility();
+  });
+  policyFilter.addEventListener('change', () => {
+    remember('policies', policyOptions.filter((input) => input.checked).map((input) => input.value));
+    refreshEligibility();
+  });
+  for (const [select, key, update] of [
+    [quantization, 'quantization', refreshEligibility],
+    [throughputPercentile, 'percentile', refreshEligibility],
+    [themePicker, 'theme', applyTheme],
+  ]) {
+    select.addEventListener('change', () => {
+      remember(key, select.value);
+      update();
+    });
+  }
+  throughputMinimum.addEventListener('input', () => {
+    if (throughputMinimum.validity.valid) remember('minimum', throughputMinimum.valueAsNumber);
+    refreshEligibility();
   });
   systemDark.addEventListener('change', applyTheme);
-  utcOffset.addEventListener('change', renderPeriodButtons);
+  utcOffset.addEventListener('change', () => {
+    remember('offset', Number(utcOffset.value));
+    renderPeriodButtons();
+  });
   periodButtons.addEventListener('click', (event) => {
     const button = event.target.closest('button[data-period]');
-    if (!button || button.getAttribute('aria-pressed') === 'true') return;
+    if (!button) return;
+    const period = periods[Number(button.dataset.period)];
+    const time = period.time;
+    selections.set(activeModel.id, time);
+    remember('periods', (saved) => Object.fromEntries(models.flatMap(({ id }) => {
+      const value = id === activeModel.id ? time.getTime() : saved?.[id];
+      return Number.isFinite(value) ? [[id, value]] : [];
+    })));
+    if (period === selectedPeriod) return;
     periodButtons.querySelector('[aria-pressed="true"]').setAttribute('aria-pressed', 'false');
     button.setAttribute('aria-pressed', 'true');
-    selectedPeriod = periods[Number(button.dataset.period)];
-    selections.set(activeModel.id, selectedPeriod.time);
+    selectedPeriod = period;
     rebuild();
   });
-  rateTable.addEventListener('toggle', () => { if (rateTable.open) updateRates(point()); });
+  rateTable.addEventListener('toggle', () => {
+    remember('ratesOpen', rateTable.open);
+    if (rateTable.open) updateRates(point());
+  });
   rateHeaders.addEventListener('click', (event) => {
     const header = event.target.closest('button[data-sort]');
     if (!header) return;
     const column = header.dataset.sort;
     rateSort.ascending = rateSort.column !== column || !rateSort.ascending;
     rateSort.column = column;
-    rateHeaders.querySelector('[aria-sort]')?.removeAttribute('aria-sort');
-    header.parentElement.setAttribute('aria-sort', rateSort.ascending ? 'ascending' : 'descending');
+    remember('sort', rateSort);
+    renderRateSort();
     updateRates(point());
   });
   chart.addEventListener('pointermove', showBoundary);
   chart.addEventListener('pointerleave', hideBoundary);
   new ResizeObserver(draw).observe(chart);
+  renderRateSort();
   applyTheme();
   setLanguage(lang);
 })();

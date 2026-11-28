@@ -196,7 +196,11 @@ td small { display: block; color: var(--muted); font-size: .77rem; }
 .footer { display: flex; justify-content: space-between; align-items: flex-start; padding: 1.35rem 0 2.1rem; gap: 1rem 2rem; color: var(--muted); font-size: .84rem; }
 .footer > div:first-child { max-width: 54rem; }
 .footer p + p { margin-top: .18rem; }
-.footer-links { flex: 0 0 auto; display: flex; gap: 1rem; flex-wrap: wrap; }
+.footer-notices { margin-top: .7rem; }
+.footer-links { display: flex; flex: 0 0 auto; flex-wrap: wrap; align-items: center; gap: .5rem .85rem; }
+.repo-link { display: inline-grid; place-items: center; width: 2.25rem; height: 2.25rem; border: 1px solid var(--line); border-radius: 8px; color: light-dark(#000, #fff); }
+.repo-link:hover { background: var(--raised); border-color: var(--control-hover); }
+.repo-link svg { fill: currentColor; }
 
 @media (max-width: 950px) {
   .wrap { width: min(100% - 40px, 1264px); }
