@@ -30,6 +30,7 @@
       atOutput: (r) => `At ${r} output, by cache share`, across: 'All cache shares', formulaTitle: 'Cost formulas', formulaUnit: 'USD per 1M total input',
       formulaKey: 'Use decimal ratios: r = output / total input, c = cached / total input. The lowest formula wins.',
       allRates: 'All eligible endpoint rates', provider: 'Endpoint', input: 'Input', cacheRead: 'Cache read', outputRate: 'Output', estimated: 'Est. cost',
+      copyEndpoint: (tag) => `Copy ${tag}`, copiedEndpoint: (tag) => `Copied ${tag}`, copyEndpointError: (tag) => `Could not copy ${tag}`,
       fixedCash: 'per 1M tokens',
       write: (price) => `Cache write ${price} / 1M`, costTime: (date) => `OpenRouter pricing snapshot · ${date}`,
       method: 'Estimates assume requests meet endpoint limits and exclude cache-write fees. Unpriced cache reads use the ordinary input rate. Endpoints whose snapshot status is −5 are omitted.',
@@ -67,6 +68,7 @@
       atOutput: (r) => `输出比例为 ${r} 时，按缓存占比分段`, across: '任意缓存占比', formulaTitle: '费用公式', formulaUnit: '美元 / 百万总输入 token',
       formulaKey: '比例用小数代入。r = 输出 / 总输入，c = 缓存读取 / 总输入。取所有公式中的最低值。',
       allRates: '查看所有纳入比较的端点报价', provider: '端点', input: '普通输入', cacheRead: '缓存读取', outputRate: '输出', estimated: '估算费用',
+      copyEndpoint: (tag) => `复制 ${tag}`, copiedEndpoint: (tag) => `已复制 ${tag}`, copyEndpointError: (tag) => `无法复制 ${tag}`,
       fixedCash: '每百万 token',
       write: (price) => `缓存写入 ${price} / 百万 token`, costTime: (date) => `OpenRouter 报价快照 · ${date}`,
       method: '费用估算假定请求满足端点限制。缓存写入费另计。未列缓存读取价的端点按普通输入价计算。报价快照中状态为 −5 的端点不参与比较。',
@@ -167,6 +169,8 @@
   const boundaryDot = byId('boundary-dot');
   const rateTable = byId('rates-details');
   const rateHeaders = rateTable.querySelector('thead');
+  const endpointCopyButton = byId('endpoint-copy-button').content.firstElementChild;
+  const endpointCopyStatus = byId('endpoint-copy-status');
   const sortHeaders = new Map([...rateHeaders.querySelectorAll('button[data-sort]')].map((button) => [button.dataset.sort, button.parentElement]));
   const savedSort = sortHeaders.has(preferences.sort?.column) ? preferences.sort : null;
   const rateSort = { column: savedSort?.column ?? 'estimated', ascending: savedSort?.ascending !== false };
@@ -199,6 +203,34 @@
     if (className) element.className = className;
     if (label !== undefined) element.textContent = label;
     return element;
+  }
+
+  function renderEndpointTag(tag) {
+    const endpoint = el('small', 'endpoint-tag');
+    const button = endpointCopyButton.cloneNode(true);
+    const label = t('copyEndpoint')(tag);
+    button.title = label;
+    button.setAttribute('aria-label', label);
+    let reset;
+    button.addEventListener('click', async () => {
+      let feedback = 'copied';
+      try {
+        await navigator.clipboard.writeText(tag);
+      } catch {
+        feedback = 'error';
+      }
+      const message = t(feedback === 'copied' ? 'copiedEndpoint' : 'copyEndpointError')(tag);
+      button.dataset.feedback = feedback;
+      button.title = endpointCopyStatus.textContent = message;
+      clearTimeout(reset);
+      reset = setTimeout(() => {
+        delete button.dataset.feedback;
+        button.title = label;
+        if (endpointCopyStatus.textContent === message) endpointCopyStatus.textContent = '';
+      }, 1800);
+    });
+    endpoint.append(el('span', null, tag), button);
+    return endpoint;
   }
 
   const browserOffset = -new Date().getTimezoneOffset();
@@ -579,7 +611,7 @@
     byId('rate-rows').replaceChildren(...ranked.map(({ quote, value }) => {
       const row = el('tr');
       const endpoint = el('td', null, pricing.name(quote));
-      endpoint.append(el('small', null, quote.tag));
+      endpoint.append(renderEndpointTag(quote.tag));
       if (quote.write !== undefined) endpoint.append(el('small', null, t('write')(usd.format(quote.write))));
       const reported = quote.quantization && quote.quantization !== 'unknown' ? quote.quantization.toUpperCase() : t('quantUnknown');
       const privacy = quote.privacy ?? 'unreported';
@@ -655,10 +687,15 @@
 
   function renderRankDetails(prefix, entry, byEndpoint, c) {
     const namedQuotes = entry.names.map((name) => [name, entry.quotes.find((quote) => pricing.name(quote, byEndpoint) === name)]);
-    const names = byId(prefix === 'winner' ? 'winner' : `${prefix}-provider`);
-    names.replaceChildren(...namedQuotes.flatMap(([name, quote], index) => {
-      const label = pricing.cacheShortfall(quote, c) ? el('mark', 'cache-shortfall', name) : name;
-      return index ? [' / ', label] : [label];
+    const isWinner = prefix === 'winner';
+    const providers = byId(isWinner ? 'winner' : `${prefix}-provider`);
+    providers.replaceChildren(...namedQuotes.map(([, quote]) => {
+      const endpoint = el('div', 'rank-endpoint');
+      const name = pricing.name(quote);
+      const title = el('p', isWinner ? 'winner' : null);
+      title.append(pricing.cacheShortfall(quote, c) ? el('mark', 'cache-shortfall', name) : name);
+      endpoint.append(title, renderEndpointTag(quote.tag));
+      return endpoint;
     }));
     for (const [key, format] of [['throughput', speedText], ['cache-rate', cacheRateText]]) {
       const values = namedQuotes.map(([name, quote]) => [name, format(quote)]);

@@ -152,6 +152,10 @@ input[type='range'] { display: block; width: 100%; margin: .5rem 0 .15rem; heigh
 .result { margin-top: 1rem; padding-block: 1.1rem; align-items: center; border-radius: 12px; background: var(--result-bg); border: 1px solid var(--result-border); }
 .result-label { color: var(--result-label); font-size: .875rem; font-weight: 650; }
 .winner { margin-top: .18rem; font-size: clamp(1.16rem, 2.3vw, 1.62rem); line-height: 1.18; font-weight: 760; letter-spacing: -.025em; overflow-wrap: anywhere; }
+.rank-endpoints { display: flex; flex-wrap: wrap; gap: .42rem .9rem; }
+.rank-endpoint { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+.rank-endpoint .endpoint-tag { margin-top: .08rem; }
+.result .endpoint-tag { font-size: .86rem; }
 .result-amount, .alternate-cost { text-align: right; overflow-wrap: anywhere; }
 .amount { color: var(--amount); font: 650 clamp(1.32rem, 2.7vw, 2.05rem)/1.1 var(--mono); overflow-wrap: anywhere; }
 .result-unit { margin-top: .27rem; color: var(--muted); font-size: .77rem; }
@@ -203,7 +207,15 @@ th { color: var(--muted); }
 .rate-sort i::after { border-top: .23rem solid currentColor; }
 th[aria-sort] .rate-sort i { opacity: 1; }
 th[aria-sort='ascending'] .rate-sort i::after, th[aria-sort='descending'] .rate-sort i::before { opacity: .22; }
-td small { display: block; color: var(--muted); font-size: .77rem; }
+td small, .endpoint-tag { display: block; color: var(--muted); font-size: .77rem; }
+.endpoint-tag { display: flex; align-items: center; gap: .1rem; font-weight: 400; }
+.endpoint-tag span { min-width: 0; }
+.endpoint-copy { display: grid; place-items: center; flex: 0 0 1.5rem; height: 1.5rem; margin-block: -.14rem; padding: 0; border: 0; border-radius: 4px; background: transparent; opacity: .75; }
+.endpoint-copy:hover, .endpoint-copy:focus-visible, .endpoint-copy[data-feedback] { color: var(--green); opacity: 1; }
+.endpoint-copy[data-feedback='error'] { color: var(--error); }
+.endpoint-copy svg { width: 1em; height: 1em; transform: translateY(.15em); fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.endpoint-copy-check, .endpoint-copy-error, .endpoint-copy[data-feedback] .endpoint-copy-outline { display: none; }
+.endpoint-copy[data-feedback='copied'] .endpoint-copy-check, .endpoint-copy[data-feedback='error'] .endpoint-copy-error { display: block; }
 .fixed-price { margin-top: 1.2rem; display: flex; flex-wrap: wrap; align-items: baseline; row-gap: .5rem; padding: 1rem 1.15rem; background: var(--result-bg); border: 1px solid var(--result-border); border-radius: 10px; font-size: 1.36rem; line-height: 1.2; }
 .fixed-price strong { color: var(--amount); font: 650 1em/1.2 var(--mono); }
 .fixed-price span { color: var(--muted); font-size: .85em; }
