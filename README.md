@@ -6,7 +6,7 @@ Compare endpoint prices for the 50 most-used eligible open-weight models, ranked
 
 ## Data updates
 
-[GitHub Actions](https://github.com/weizyyy/model-price-index/actions/workflows/pages.yml) refreshes the OpenRouter snapshot daily at 02:00 UTC, commits the new data, and deploys the static site. Use **Run workflow** on the Actions page to refresh it on demand. Updates use public OpenRouter endpoints and retain the last published snapshot if a fetch or validation fails.
+[GitHub Actions](https://github.com/weizyyy/model-price-index/actions/workflows/pages.yml) schedules the daily refresh for 02:00 UTC. A second run at 02:17 UTC refreshes and deploys the site if no scheduled or manual refresh has completed successfully since 02:00 UTC. Use **Run workflow** on the Actions page to refresh it on demand. Updates use public OpenRouter endpoints and retain the last published snapshot if a fetch or validation fails.
 
 ## Local use
 
