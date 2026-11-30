@@ -1,12 +1,12 @@
 window.OPEN_MODEL_DATA = {
-  "weekThrough": "2026-11-28",
-  "pricingDate": "2026-11-29",
+  "weekThrough": "2026-11-29",
+  "pricingDate": "2026-11-30",
   "models": [
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
       "rank": 1,
-      "volume": "90.6T",
+      "volume": "100T",
       "endpoints": [
         {
           "provider": "Wafer",
@@ -21,14 +21,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "913e3d9a-dc7e-4e84-b892-35169efa3de3",
-          "cacheHitRate": 0.9559852445412744,
+          "cacheHitRate": 0.9347508708863337,
           "streamCancellation": true,
           "throughput": {
-            "p50": 186,
-            "p75": 133,
-            "p90": 91,
-            "p95": 65,
-            "p99": 29
+            "p50": 115,
+            "p75": 93,
+            "p90": 67,
+            "p95": 48,
+            "p99": 22
           }
         },
         {
@@ -44,14 +44,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "8f31c510-c6ab-4ce3-9c0d-162d2d78fe02",
-          "cacheHitRate": 0.9281941339016209,
+          "cacheHitRate": 0.8973260316894814,
           "streamCancellation": true,
           "throughput": {
-            "p50": 112,
-            "p75": 75,
+            "p50": 122,
+            "p75": 85,
             "p90": 55,
-            "p95": 45,
-            "p99": 29
+            "p95": 42,
+            "p99": 24
           }
         },
         {
@@ -67,14 +67,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "a79e9269-183e-4bf8-8d54-6f667d8be0b0",
-          "cacheHitRate": 0.9369389818162619,
+          "cacheHitRate": 0.9291855408607806,
           "streamCancellation": true,
           "throughput": {
-            "p50": 116,
-            "p75": 77,
-            "p90": 55,
-            "p95": 45,
-            "p99": 29
+            "p50": 107,
+            "p75": 69,
+            "p90": 43,
+            "p95": 33,
+            "p99": 17.91
           }
         },
         {
@@ -90,14 +90,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "47b37868-a457-4ad1-ad10-fe9caa270ae4",
-          "cacheHitRate": 0.8369071997734021,
+          "cacheHitRate": 0.8439811517479864,
           "streamCancellation": true,
           "throughput": {
-            "p50": 210,
-            "p75": 155,
-            "p90": 103,
-            "p95": 74,
-            "p99": 28
+            "p50": 154,
+            "p75": 110,
+            "p90": 76,
+            "p95": 54,
+            "p99": 22
           }
         },
         {
@@ -113,14 +113,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "endpointId": "0b9ff844-f426-4954-93e9-ff58f6c7cfcd",
-          "cacheHitRate": 0.8492130751037872,
+          "cacheHitRate": 0.8423539593271767,
           "streamCancellation": false,
           "throughput": {
-            "p50": 82,
-            "p75": 54,
-            "p90": 33,
-            "p95": 24,
-            "p99": 11
+            "p50": 83,
+            "p75": 53,
+            "p90": 31,
+            "p95": 21,
+            "p99": 9
           }
         },
         {
@@ -136,14 +136,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "4cec88c1-b7f3-43fc-890a-76e6decc17d4",
-          "cacheHitRate": 0.9441881168333508,
+          "cacheHitRate": 0.8799711085399917,
           "streamCancellation": true,
           "throughput": {
-            "p50": 165,
+            "p50": 156,
             "p75": 101,
-            "p90": 40,
+            "p90": 46,
             "p95": 29,
-            "p99": 18
+            "p99": 12
           }
         },
         {
@@ -159,14 +159,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "e9ec4131-d517-4d00-8e5f-6232001de29e",
-          "cacheHitRate": 0.8693224244818198,
+          "cacheHitRate": 0.8731389392832812,
           "streamCancellation": false,
           "throughput": {
             "p50": 140,
-            "p75": 98,
-            "p90": 60,
-            "p95": 46,
-            "p99": 26
+            "p75": 96,
+            "p90": 61,
+            "p95": 45,
+            "p99": 25
           }
         },
         {
@@ -182,14 +182,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "91aeefa7-9cc4-4935-9f11-84e016617eca",
-          "cacheHitRate": 0.9353974339093489,
+          "cacheHitRate": 0.9233591646970744,
           "streamCancellation": true,
           "throughput": {
-            "p50": 214,
-            "p75": 145,
-            "p90": 101,
-            "p95": 72,
-            "p99": 30
+            "p50": 162,
+            "p75": 119,
+            "p90": 82,
+            "p95": 59.55,
+            "p99": 25
           }
         },
         {
@@ -205,14 +205,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "5e82002e-2a82-4c83-accd-d39ace4d0d87",
-          "cacheHitRate": 0.9521940597092253,
+          "cacheHitRate": 0.9520120283124645,
           "streamCancellation": false,
           "throughput": {
-            "p50": 87,
-            "p75": 65,
-            "p90": 55,
-            "p95": 48,
-            "p99": 35
+            "p50": 65,
+            "p75": 48,
+            "p90": 32,
+            "p95": 23,
+            "p99": 10
           }
         },
         {
@@ -228,14 +228,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "e768a23f-2848-4af0-a7c0-c02cf79ed41c",
-          "cacheHitRate": 0.9398686501455047,
+          "cacheHitRate": 0.9276331672444681,
           "streamCancellation": true,
           "throughput": {
-            "p50": 123,
-            "p75": 99,
-            "p90": 78,
-            "p95": 66,
-            "p99": 43
+            "p50": 144,
+            "p75": 109,
+            "p90": 82,
+            "p95": 65,
+            "p99": 35
           }
         },
         {
@@ -251,14 +251,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "66d4851d-7738-4948-9d40-2ab6dc54f895",
-          "cacheHitRate": 0.9505154944460119,
+          "cacheHitRate": 0.9452623682092963,
           "streamCancellation": true,
           "throughput": {
-            "p50": 217,
-            "p75": 150,
-            "p90": 107,
-            "p95": 92,
-            "p99": 57
+            "p50": 175,
+            "p75": 133,
+            "p90": 95,
+            "p95": 76,
+            "p99": 33.91
           }
         },
         {
@@ -274,14 +274,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "04b524a4-a552-4160-9294-5f0b6afac29c",
-          "cacheHitRate": 0.9815331947157407,
+          "cacheHitRate": 0.9798331359417992,
           "streamCancellation": false,
           "throughput": {
-            "p50": 99,
-            "p75": 86,
-            "p90": 67,
-            "p95": 57,
-            "p99": 41
+            "p50": 96,
+            "p75": 81,
+            "p90": 64.1,
+            "p95": 55.55,
+            "p99": 37
           },
           "schedule": [
             {
@@ -390,14 +390,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "db9c5571-00d1-4cb9-a8b1-4c99f6e3de87",
-          "cacheHitRate": 0.9609840386123898,
+          "cacheHitRate": 0.9591982289175514,
           "streamCancellation": true,
           "throughput": {
-            "p50": 105,
-            "p75": 70,
-            "p90": 46,
-            "p95": 34,
-            "p99": 18
+            "p50": 103,
+            "p75": 68,
+            "p90": 43,
+            "p95": 32,
+            "p99": 17
           }
         },
         {
@@ -413,14 +413,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "fab84a92-0dba-4e03-a334-79d7c9c233c6",
-          "cacheHitRate": 0.9724005470175653,
+          "cacheHitRate": 0.9710658998576812,
           "streamCancellation": true,
           "throughput": {
-            "p50": 70,
-            "p75": 43,
-            "p90": 27,
-            "p95": 19,
-            "p99": 10
+            "p50": 97,
+            "p75": 65,
+            "p90": 40,
+            "p95": 27,
+            "p99": 12
           }
         },
         {
@@ -436,14 +436,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "a74ca7c9-69a5-461d-ad10-93e3c04267b9",
-          "cacheHitRate": 0.9053336518995125,
+          "cacheHitRate": 0.9144148851600984,
           "streamCancellation": true,
           "throughput": {
-            "p50": 131,
-            "p75": 105,
-            "p90": 85,
-            "p95": 72,
-            "p99": 43
+            "p50": 136,
+            "p75": 109,
+            "p90": 86.1,
+            "p95": 76,
+            "p99": 49
           }
         },
         {
@@ -459,14 +459,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "4231aea9-73af-4a2f-bd14-660b1d8b13b2",
-          "cacheHitRate": 0.9320404987258949,
+          "cacheHitRate": 0.9340536578628403,
           "streamCancellation": true,
           "throughput": {
-            "p50": 138,
-            "p75": 100,
-            "p90": 74,
-            "p95": 62,
-            "p99": 36
+            "p50": 142,
+            "p75": 115,
+            "p90": 87,
+            "p95": 73,
+            "p99": 45.91
           }
         },
         {
@@ -482,37 +482,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "c26e4e2a-a739-4930-b69e-c454c9d4ae21",
-          "cacheHitRate": 0.9749504909029003,
+          "cacheHitRate": 0.9628045878739634,
           "streamCancellation": true,
           "throughput": {
-            "p50": 112,
-            "p75": 69,
-            "p90": 41,
-            "p95": 30,
-            "p99": 17
-          }
-        },
-        {
-          "provider": "Baidu",
-          "tag": "baidu/fp8",
-          "tier": null,
-          "rates": [
-            0.09772,
-            0.002094,
-            0.39437
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "6b6dd19c-9bdc-4d62-b0ef-5d663bdb3efb",
-          "cacheHitRate": 0.8973315050167039,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 118,
-            "p75": 88,
-            "p90": 61,
-            "p95": 46,
-            "p99": 24
+            "p50": 61,
+            "p75": 44,
+            "p90": 31,
+            "p95": 24,
+            "p99": 15
           }
         },
         {
@@ -528,14 +505,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "a34868e3-d8e3-46c4-acf2-19c86ae3365a",
-          "cacheHitRate": 0.9659543289353179,
+          "cacheHitRate": 0.9357437189016812,
           "streamCancellation": true,
           "throughput": {
-            "p50": 55,
-            "p75": 30,
-            "p90": 18,
-            "p95": 14,
-            "p99": 8
+            "p50": 122,
+            "p75": 97,
+            "p90": 74,
+            "p95": 61,
+            "p99": 36
+          }
+        },
+        {
+          "provider": "Inceptron",
+          "tag": "inceptron/fp4",
+          "tier": null,
+          "rates": [
+            0.1,
+            0.006,
+            0.5
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "5aeb824f-5c97-4fc2-8a13-d1ccb8efefa1",
+          "cacheHitRate": 0.9440838433704904,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 74.5,
+            "p75": 35,
+            "p90": 15,
+            "p95": 11,
+            "p99": 6
           }
         },
         {
@@ -551,37 +551,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "8151dfde-838e-419d-95a3-f71683de8579",
-          "cacheHitRate": 0.9303361072164639,
+          "cacheHitRate": 0.9193542491538342,
           "streamCancellation": true,
           "throughput": {
-            "p50": 131,
-            "p75": 88,
-            "p90": 68,
-            "p95": 59,
-            "p99": 40
-          }
-        },
-        {
-          "provider": "Inceptron",
-          "tag": "inceptron/fp4",
-          "tier": null,
-          "rates": [
-            0.1,
-            0.006,
-            0.6
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "5aeb824f-5c97-4fc2-8a13-d1ccb8efefa1",
-          "cacheHitRate": 0.9442286464090538,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 98.5,
-            "p75": 59,
-            "p90": 35,
-            "p95": 23,
-            "p99": 11.61
+            "p50": 127,
+            "p75": 95,
+            "p90": 65,
+            "p95": 53,
+            "p99": 32
           }
         },
         {
@@ -597,14 +574,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "448020c2-5922-46c6-b994-849a58da32d8",
-          "cacheHitRate": 0.955821101500511,
+          "cacheHitRate": 0.9488097070534645,
           "streamCancellation": true,
           "throughput": {
-            "p50": 138,
-            "p75": 111,
-            "p90": 83,
-            "p95": 66,
-            "p99": 36.91
+            "p50": 114,
+            "p75": 90,
+            "p90": 68,
+            "p95": 51.55,
+            "p99": 26
           }
         },
         {
@@ -620,14 +597,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "80af3df1-c7a8-4988-867a-4bb407304155",
-          "cacheHitRate": 0.9350850543658185,
+          "cacheHitRate": 0.9418557370530305,
           "streamCancellation": false,
           "throughput": {
-            "p50": 110,
-            "p75": 82,
-            "p90": 56,
-            "p95": 42,
-            "p99": 21
+            "p50": 140,
+            "p75": 98,
+            "p90": 64,
+            "p95": 48,
+            "p99": 24
           }
         },
         {
@@ -643,14 +620,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "485d24f3-be58-4b01-b08e-62f7b9f1f6ac",
-          "cacheHitRate": 0.9413509507563378,
+          "cacheHitRate": 0.9320003002664943,
           "streamCancellation": true,
           "throughput": {
-            "p50": 150,
-            "p75": 101,
-            "p90": 69,
-            "p95": 54,
-            "p99": 35
+            "p50": 45,
+            "p75": 32,
+            "p90": 23,
+            "p95": 18,
+            "p99": 11
           }
         },
         {
@@ -666,14 +643,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "c68208f1-385e-4b1b-b2dd-007afc78497f",
-          "cacheHitRate": 0.41262956435721937,
+          "cacheHitRate": 0.8603678544280549,
           "streamCancellation": true,
           "throughput": {
-            "p50": 131,
-            "p75": 105,
+            "p50": 142.5,
+            "p75": 104,
             "p90": 81,
-            "p95": 68,
-            "p99": 47
+            "p95": 60.25,
+            "p99": 37.7
           }
         },
         {
@@ -685,19 +662,12 @@ window.OPEN_MODEL_DATA = {
             0.003,
             0.6
           ],
-          "status": 0,
+          "status": -5,
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "9f90ca83-58b7-4ccb-8489-f15175902d5c",
-          "cacheHitRate": 0.9138836783528316,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 123,
-            "p75": 101,
-            "p90": 69,
-            "p95": 55,
-            "p99": 31
-          }
+          "cacheHitRate": 0.8772209377008471,
+          "streamCancellation": true
         },
         {
           "provider": "SiliconFlow",
@@ -712,14 +682,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "a65c86b0-a8d7-4692-8559-5dca58395a10",
-          "cacheHitRate": 0.9055765685585764,
+          "cacheHitRate": 0.9685222143007427,
           "streamCancellation": false,
           "throughput": {
-            "p50": 33,
-            "p75": 24,
-            "p90": 20,
+            "p50": 32,
+            "p75": 29,
+            "p90": 25,
             "p95": 18,
-            "p99": 15
+            "p99": 9.39
           }
         },
         {
@@ -735,14 +705,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "endpointId": "60635952-47c7-4106-b40c-2b08c4c92dfd",
-          "cacheHitRate": 0.9829089551026736,
+          "cacheHitRate": 0.986357957977377,
           "streamCancellation": true,
           "throughput": {
-            "p50": 164,
-            "p75": 118,
-            "p90": 75,
-            "p95": 58,
-            "p99": 36
+            "p50": 134,
+            "p75": 100,
+            "p90": 67,
+            "p95": 52,
+            "p99": 34
           },
           "schedule": [
             {
@@ -851,14 +821,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "80ff1ad9-0bb9-4b02-8708-097af3b845de",
-          "cacheHitRate": 0.9123653350485114,
+          "cacheHitRate": 0.8842662894691897,
           "streamCancellation": true,
           "throughput": {
-            "p50": 166,
-            "p75": 112,
-            "p90": 78,
-            "p95": 60,
-            "p99": 32.14
+            "p50": 125,
+            "p75": 90,
+            "p90": 59,
+            "p95": 42,
+            "p99": 22
           }
         },
         {
@@ -874,14 +844,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "b1e02962-78f4-44c5-b010-e43a1633a0a6",
-          "cacheHitRate": 0.9470599090041373,
+          "cacheHitRate": 0.9473193719285578,
           "streamCancellation": true,
           "throughput": {
-            "p50": 163,
-            "p75": 110,
-            "p90": 86,
-            "p95": 71,
-            "p99": 31
+            "p50": 155,
+            "p75": 102,
+            "p90": 66,
+            "p95": 47,
+            "p99": 19
           }
         },
         {
@@ -897,14 +867,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "a2e0601b-7262-49a7-b60b-3f2a4eb336ab",
-          "cacheHitRate": 0.9385237847382504,
+          "cacheHitRate": 0.9373313256379607,
           "streamCancellation": false,
           "throughput": {
-            "p50": 273,
-            "p75": 191,
-            "p90": 126,
-            "p95": 101,
-            "p99": 56
+            "p50": 257.5,
+            "p75": 194,
+            "p90": 131,
+            "p95": 94,
+            "p99": 43.91
           }
         },
         {
@@ -920,14 +890,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "7be9abfd-5172-47b6-8950-0fc8c98318e6",
-          "cacheHitRate": 0.95333546954789,
+          "cacheHitRate": 0.9462597731962571,
           "streamCancellation": false,
           "throughput": {
-            "p50": 116,
-            "p75": 87,
-            "p90": 65,
-            "p95": 54,
-            "p99": 33
+            "p50": 120,
+            "p75": 83,
+            "p90": 59,
+            "p95": 45,
+            "p99": 22
           },
           "schedule": [
             {
@@ -963,14 +933,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "79433609-9bff-4ceb-b5c4-59b9884749ca",
-          "cacheHitRate": 0.9410185247728717,
+          "cacheHitRate": 0.9486459376039145,
           "streamCancellation": true,
           "throughput": {
-            "p50": 192,
-            "p75": 136,
-            "p90": 89,
-            "p95": 72,
-            "p99": 44
+            "p50": 178,
+            "p75": 130,
+            "p90": 92,
+            "p95": 73,
+            "p99": 42
           }
         },
         {
@@ -986,14 +956,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "2b9b6bb4-dec5-474f-bfc9-7ade62a8f0a4",
-          "cacheHitRate": 0.946294755305198,
+          "cacheHitRate": 0.9245288839548104,
           "streamCancellation": false,
           "throughput": {
-            "p50": 179,
-            "p75": 107,
-            "p90": 55,
-            "p95": 36,
-            "p99": 21
+            "p50": 206,
+            "p75": 151,
+            "p90": 106,
+            "p95": 82,
+            "p99": 45.91
           }
         },
         {
@@ -1009,14 +979,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "ca094cda-a75e-4d5f-bb36-4758e79f4d18",
-          "cacheHitRate": 0.9579633396312373,
+          "cacheHitRate": 0.9523472529908817,
           "streamCancellation": true,
           "throughput": {
-            "p50": 196,
-            "p75": 121,
-            "p90": 73,
-            "p95": 60,
-            "p99": 37
+            "p50": 168,
+            "p75": 124,
+            "p90": 87,
+            "p95": 68.55,
+            "p99": 37.91
           }
         },
         {
@@ -1032,14 +1002,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "97877a2b-db8c-463c-be76-91fe6a7ecd64",
-          "cacheHitRate": 0.9277276334910827,
+          "cacheHitRate": 0.9175180259769918,
           "streamCancellation": true,
           "throughput": {
-            "p50": 197,
-            "p75": 133,
-            "p90": 92,
-            "p95": 71,
-            "p99": 29
+            "p50": 187,
+            "p75": 136,
+            "p90": 91,
+            "p95": 69,
+            "p99": 32
           }
         },
         {
@@ -1055,14 +1025,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "e167a1ce-ba84-4bb7-8b22-e1eca28af948",
-          "cacheHitRate": 0.41830047533702175,
+          "cacheHitRate": 0.5546492083954817,
           "streamCancellation": true,
           "throughput": {
-            "p50": 72,
-            "p75": 45,
-            "p90": 28,
-            "p95": 20,
-            "p99": 6
+            "p50": 75,
+            "p75": 48,
+            "p90": 33.4,
+            "p95": 25.7,
+            "p99": 10
           }
         },
         {
@@ -1078,14 +1048,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "c761fd08-36e0-4e18-9b6e-c5702325fe7e",
-          "cacheHitRate": 0.9008025473252396,
+          "cacheHitRate": 0.8295741995823752,
           "streamCancellation": false,
           "throughput": {
-            "p50": 119,
-            "p75": 84,
-            "p90": 62,
-            "p95": 47,
-            "p99": 29.4
+            "p50": 137,
+            "p75": 87,
+            "p90": 54,
+            "p95": 39,
+            "p99": 24
           }
         },
         {
@@ -1101,14 +1071,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "edae2c86-a199-447d-83fb-11f5dcac70b3",
-          "cacheHitRate": 0.9263351110792564,
+          "cacheHitRate": 0.8953430937997391,
           "streamCancellation": true,
           "throughput": {
-            "p50": 163,
-            "p75": 119,
+            "p50": 167,
+            "p75": 124,
             "p90": 87,
-            "p95": 68,
-            "p99": 36.24
+            "p95": 70,
+            "p99": 41
+          }
+        },
+        {
+          "provider": "Baidu",
+          "tag": "baidu/fp8",
+          "tier": null,
+          "rates": [
+            0.28,
+            0.006,
+            1.13
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "6b6dd19c-9bdc-4d62-b0ef-5d663bdb3efb",
+          "cacheHitRate": 0.6008482396103091,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 72,
+            "p75": 50,
+            "p90": 38,
+            "p95": 32.3,
+            "p99": 22.92
           }
         },
         {
@@ -1124,14 +1117,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "b8838c17-f04e-4a23-899f-fe10442f467c",
-          "cacheHitRate": 0.9317902808156229,
+          "cacheHitRate": 0.9367373035086097,
           "streamCancellation": false,
           "throughput": {
-            "p50": 161,
-            "p75": 128,
-            "p90": 103,
-            "p95": 91,
-            "p99": 71
+            "p50": 222,
+            "p75": 166,
+            "p90": 106,
+            "p95": 80,
+            "p99": 47
           }
         },
         {
@@ -1147,14 +1140,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "safety",
           "endpointId": "a3a78120-bb56-4725-b56d-153bac01cc03",
-          "cacheHitRate": 0.9363870832768528,
+          "cacheHitRate": 0.927193578800687,
           "streamCancellation": false,
           "throughput": {
-            "p50": 122,
-            "p75": 98,
-            "p90": 73,
-            "p95": 63,
-            "p99": 35
+            "p50": 110,
+            "p75": 80,
+            "p90": 55,
+            "p95": 45,
+            "p99": 20
           }
         },
         {
@@ -1170,14 +1163,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "c4dbf623-9590-4e94-8979-ea518f81acd6",
-          "cacheHitRate": 0.930245817987682,
+          "cacheHitRate": 0.9204168553329574,
           "streamCancellation": true,
           "throughput": {
-            "p50": 259,
-            "p75": 219,
-            "p90": 148,
-            "p95": 115,
-            "p99": 80
+            "p50": 239,
+            "p75": 175,
+            "p90": 115,
+            "p95": 90,
+            "p99": 44
           }
         },
         {
@@ -1193,14 +1186,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "a23bb39d-2e0a-476d-8a41-f69f73079b02",
-          "cacheHitRate": 0.711026542917588,
+          "cacheHitRate": 0.4889331909915828,
           "streamCancellation": true,
           "throughput": {
-            "p50": 40,
-            "p75": 26,
-            "p90": 16,
-            "p95": 12,
-            "p99": 7
+            "p50": 42,
+            "p75": 33,
+            "p90": 21,
+            "p95": 16,
+            "p99": 9
           }
         },
         {
@@ -1216,13 +1209,13 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "57183cbe-82ab-4f1b-9d23-6cfdd0f7221b",
-          "cacheHitRate": 0.9534838810545342,
+          "cacheHitRate": 0.898863145895656,
           "streamCancellation": true,
           "throughput": {
-            "p50": 138.5,
-            "p75": 101,
-            "p90": 68,
-            "p95": 54,
+            "p50": 118,
+            "p75": 88,
+            "p90": 64.2,
+            "p95": 51.1,
             "p99": 36
           }
         },
@@ -1239,14 +1232,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "2d4b3d45-280e-4f98-94b5-01000903c01d",
-          "cacheHitRate": 0.9568403085305207,
+          "cacheHitRate": 0.9358201349955648,
           "streamCancellation": false,
           "throughput": {
-            "p50": 191,
-            "p75": 110,
-            "p90": 54,
-            "p95": 35,
-            "p99": 16
+            "p50": 146,
+            "p75": 99,
+            "p90": 61,
+            "p95": 40,
+            "p99": 18
           }
         },
         {
@@ -1262,14 +1255,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "92b83e0c-2db1-40d0-b69a-b36b555c8592",
-          "cacheHitRate": 0.8974315178161788,
+          "cacheHitRate": 0.8559444590815279,
           "streamCancellation": true,
           "throughput": {
-            "p50": 188,
-            "p75": 125,
-            "p90": 91,
-            "p95": 71,
-            "p99": 37
+            "p50": 201,
+            "p75": 136.25,
+            "p90": 91.1,
+            "p95": 72,
+            "p99": 46.01
           }
         },
         {
@@ -1285,14 +1278,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "34cd16bf-a525-40b2-beeb-5f1809202c06",
-          "cacheHitRate": 0.944752376653556,
+          "cacheHitRate": 0.9346834995711588,
           "streamCancellation": true,
           "throughput": {
-            "p50": 205,
-            "p75": 149,
-            "p90": 99,
-            "p95": 71,
-            "p99": 30
+            "p50": 178,
+            "p75": 133,
+            "p90": 86,
+            "p95": 61,
+            "p99": 29
           }
         },
         {
@@ -1308,14 +1301,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "ac9eda21-1d18-4d95-b9fa-19bbcbdcc4fd",
-          "cacheHitRate": 0.9104614510025938,
+          "cacheHitRate": 0.9165186905088022,
           "streamCancellation": true,
           "throughput": {
-            "p50": 153.5,
-            "p75": 100,
-            "p90": 61,
-            "p95": 46,
-            "p99": 25
+            "p50": 133,
+            "p75": 98,
+            "p90": 72,
+            "p95": 56,
+            "p99": 30
           }
         },
         {
@@ -1331,14 +1324,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "b7371050-21e6-47a4-b538-ff56d9aa2eb6",
-          "cacheHitRate": 0.953198855359045,
+          "cacheHitRate": 0.945567608013526,
           "streamCancellation": true,
           "throughput": {
-            "p50": 146,
-            "p75": 116,
-            "p90": 87,
-            "p95": 70,
-            "p99": 44.96
+            "p50": 111,
+            "p75": 62,
+            "p90": 33,
+            "p95": 23,
+            "p99": 14
           }
         },
         {
@@ -1354,14 +1347,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "bddfc3ba-e63a-443d-9adb-d4cef7ec7ac0",
-          "cacheHitRate": 0.8291479418733281,
+          "cacheHitRate": 0.9543129782254368,
           "streamCancellation": true,
           "throughput": {
-            "p50": 105,
-            "p75": 71,
-            "p90": 44,
-            "p95": 32,
-            "p99": 19
+            "p50": 205,
+            "p75": 141,
+            "p90": 91,
+            "p95": 68,
+            "p99": 32
           }
         },
         {
@@ -1377,14 +1370,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "737cf791-2d65-4bd3-9e3c-c6f6be358ef3",
-          "cacheHitRate": 0.9393203435165358,
+          "cacheHitRate": 0.9453407449656346,
           "streamCancellation": true,
           "throughput": {
-            "p50": 190,
-            "p75": 114,
-            "p90": 70,
-            "p95": 55,
-            "p99": 37
+            "p50": 188,
+            "p75": 127,
+            "p90": 77,
+            "p95": 59,
+            "p99": 32.86
           }
         },
         {
@@ -1400,14 +1393,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "c857cf2a-1fc7-42f0-8318-fff11e6a28fe",
-          "cacheHitRate": 0.8688780443293918,
+          "cacheHitRate": 0.9418688273528545,
           "streamCancellation": true,
           "throughput": {
-            "p50": 146,
-            "p75": 94,
-            "p90": 59.8,
-            "p95": 50,
-            "p99": 35
+            "p50": 179,
+            "p75": 143,
+            "p90": 112,
+            "p95": 90,
+            "p99": 51
           }
         },
         {
@@ -1423,14 +1416,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "74a36662-3388-4d6e-a961-7cc4affcff4c",
-          "cacheHitRate": 0.853661327667088,
+          "cacheHitRate": 0.8206553580078244,
           "streamCancellation": true,
           "throughput": {
-            "p50": 273,
-            "p75": 135,
-            "p90": 66,
-            "p95": 43,
-            "p99": 22
+            "p50": 188,
+            "p75": 80,
+            "p90": 38,
+            "p95": 30.45,
+            "p99": 11
           }
         },
         {
@@ -1446,14 +1439,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "500c6c80-85ce-44c3-8f18-92d3c3b52071",
-          "cacheHitRate": 0.8294051824096189,
+          "cacheHitRate": 0.7473874276331206,
           "streamCancellation": true,
           "throughput": {
-            "p50": 294,
-            "p75": 229,
-            "p90": 172,
-            "p95": 136,
-            "p99": 74
+            "p50": 269,
+            "p75": 186,
+            "p90": 112,
+            "p95": 77,
+            "p99": 36
           }
         },
         {
@@ -1469,14 +1462,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "007b95bb-8801-418c-9e63-befebc714fe0",
-          "cacheHitRate": 0.8842817124805933,
+          "cacheHitRate": 0.8844496025122984,
           "streamCancellation": true,
           "throughput": {
-            "p50": 731,
-            "p75": 492.75,
-            "p90": 300,
-            "p95": 213,
-            "p99": 114
+            "p50": 561,
+            "p75": 330.25,
+            "p90": 177.3,
+            "p95": 126,
+            "p99": 62
           }
         },
         {
@@ -1492,14 +1485,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "2f8f2f15-11ce-434c-8eb4-71a04592aedc",
-          "cacheHitRate": 0.9446425296864581,
+          "cacheHitRate": 0.9392985838906819,
           "streamCancellation": true,
           "throughput": {
-            "p50": 541,
-            "p75": 308,
-            "p90": 175.1,
-            "p95": 127,
-            "p99": 74
+            "p50": 545,
+            "p75": 327,
+            "p90": 189,
+            "p95": 137,
+            "p99": 78.84
           }
         }
       ]
@@ -1508,7 +1501,7 @@ window.OPEN_MODEL_DATA = {
       "id": "tencent/hy4-flash",
       "name": "Hy4 flash",
       "rank": 2,
-      "volume": "30.8T",
+      "volume": "26.6T",
       "endpoints": [
         {
           "provider": "Tencent",
@@ -1523,14 +1516,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "4c4fe13b-7088-4ba9-b038-4c7b9c2ced07",
-          "cacheHitRate": 0.9546196236987967,
+          "cacheHitRate": 0.9477813325961572,
           "streamCancellation": false,
           "throughput": {
             "p50": 64,
             "p75": 34,
-            "p90": 20,
+            "p90": 21,
             "p95": 15,
             "p99": 8
+          }
+        },
+        {
+          "provider": "Pearl Research",
+          "tag": "pearl-research/fp8",
+          "tier": null,
+          "rates": [
+            0.05,
+            0.003,
+            0.2
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "e08918e1-8080-441e-975f-c104a6d45a4b",
+          "cacheHitRate": 0.9348630626421255,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 49,
+            "p75": 32,
+            "p90": 21,
+            "p95": 17,
+            "p99": 10
           }
         },
         {
@@ -1546,14 +1562,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "1a4770db-a3a3-4d0e-813c-b5629907b015",
-          "cacheHitRate": 0.7153981221860732,
+          "cacheHitRate": 0.9062197622674258,
           "streamCancellation": true,
           "throughput": {
-            "p50": 192,
-            "p75": 168,
-            "p90": 141,
-            "p95": 121.55,
-            "p99": 76.91
+            "p50": 144,
+            "p75": 107,
+            "p90": 75,
+            "p95": 61.15,
+            "p99": 39
           }
         },
         {
@@ -1569,14 +1585,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "8dee4320-32c8-4df8-93ba-34bcd2918058",
-          "cacheHitRate": 0.9398084407470471,
+          "cacheHitRate": 0.8842498966020482,
           "streamCancellation": true,
           "throughput": {
-            "p50": 80,
-            "p75": 53,
-            "p90": 34,
-            "p95": 26,
-            "p99": 11
+            "p50": 59,
+            "p75": 46,
+            "p90": 35,
+            "p95": 27,
+            "p99": 15.61
           }
         }
       ]
@@ -1585,31 +1601,8 @@ window.OPEN_MODEL_DATA = {
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek V4.1 Flash",
       "rank": 3,
-      "volume": "13.8T",
+      "volume": "13.5T",
       "endpoints": [
-        {
-          "provider": "Baidu",
-          "tag": "baidu/fp8",
-          "tier": null,
-          "rates": [
-            0.0507,
-            0.001014,
-            0.2028
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "6cadd6c2-cfae-47ac-8997-c79825bd9047",
-          "cacheHitRate": 0.8912400615402374,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 102,
-            "p75": 65,
-            "p90": 45,
-            "p95": 37,
-            "p99": 26
-          }
-        },
         {
           "provider": "Wafer",
           "tag": "wafer/us",
@@ -1623,14 +1616,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "e60ec254-043a-4595-845a-8ffaa1de3d9a",
-          "cacheHitRate": 0.9037992614345142,
+          "cacheHitRate": 0.8850767254295706,
           "streamCancellation": true,
           "throughput": {
-            "p50": 213,
-            "p75": 159,
-            "p90": 116,
-            "p95": 92,
-            "p99": 50
+            "p50": 164,
+            "p75": 119,
+            "p90": 84,
+            "p95": 65,
+            "p99": 40
           }
         },
         {
@@ -1646,37 +1639,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "014281e2-a692-4f9a-9ee5-9ba5d6a0d53f",
-          "cacheHitRate": 0.9020954340471996,
+          "cacheHitRate": 0.8219092188799754,
           "streamCancellation": true,
           "throughput": {
-            "p50": 177,
-            "p75": 130,
-            "p90": 72,
-            "p95": 47,
-            "p99": 21
-          }
-        },
-        {
-          "provider": "Cloudflare",
-          "tag": "cloudflare",
-          "tier": null,
-          "rates": [
-            0.1,
-            0.03,
-            0.9
-          ],
-          "status": 0,
-          "quantization": "unknown",
-          "privacy": "private",
-          "endpointId": "48c67b50-c4c5-485a-9fea-14a9b3a4dd5a",
-          "cacheHitRate": 0.8398611861805265,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 98,
-            "p75": 61,
-            "p90": 39,
-            "p95": 31.15,
-            "p99": 18
+            "p50": 159,
+            "p75": 105,
+            "p90": 47.1,
+            "p95": 28,
+            "p99": 11
           }
         },
         {
@@ -1692,13 +1662,13 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "af51f790-eee7-42bc-82f7-e20bface11d5",
-          "cacheHitRate": 0.9137494239060746,
+          "cacheHitRate": 0.8807976854532167,
           "streamCancellation": true,
           "throughput": {
-            "p50": 158.5,
-            "p75": 119,
-            "p90": 100,
-            "p95": 88,
+            "p50": 125,
+            "p75": 107,
+            "p90": 93,
+            "p95": 84,
             "p99": 65
           }
         },
@@ -1715,14 +1685,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "01581782-0dd1-4d87-bb04-e7b44ccfb3c1",
-          "cacheHitRate": 0.8937331859843655,
+          "cacheHitRate": 0.9079104110071828,
           "streamCancellation": true,
           "throughput": {
-            "p50": 187,
-            "p75": 146,
-            "p90": 105,
-            "p95": 88,
-            "p99": 59
+            "p50": 142,
+            "p75": 115,
+            "p90": 89,
+            "p95": 76,
+            "p99": 52
           }
         },
         {
@@ -1738,14 +1708,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "372fff5a-b612-4033-a69b-afdfbf191355",
-          "cacheHitRate": 0.9583101711059707,
+          "cacheHitRate": 0.8823178907804387,
           "streamCancellation": true,
           "throughput": {
-            "p50": 103,
-            "p75": 78.75,
-            "p90": 58,
-            "p95": 46,
-            "p99": 33
+            "p50": 134,
+            "p75": 98,
+            "p90": 72,
+            "p95": 60,
+            "p99": 37.57
           }
         },
         {
@@ -1761,14 +1731,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "797ea984-bdf0-4c1d-b89a-1175bcc01896",
-          "cacheHitRate": 0.9841895029390251,
+          "cacheHitRate": 0.9249535227005151,
           "streamCancellation": false,
           "throughput": {
-            "p50": 196,
-            "p75": 134,
-            "p90": 77,
-            "p95": 49,
-            "p99": 35
+            "p50": 200,
+            "p75": 158,
+            "p90": 114,
+            "p95": 93,
+            "p99": 65
           }
         },
         {
@@ -1784,14 +1754,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "c2a1fb64-77b5-4ecf-9e28-7d3b901a329f",
-          "cacheHitRate": 0.9158398969276736,
+          "cacheHitRate": 0.89371609998229,
           "streamCancellation": true,
           "throughput": {
-            "p50": 139,
-            "p75": 99,
-            "p90": 71,
-            "p95": 56,
-            "p99": 35
+            "p50": 163,
+            "p75": 109,
+            "p90": 70,
+            "p95": 52,
+            "p99": 23
           }
         },
         {
@@ -1807,14 +1777,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "cd359751-fa77-4e2a-b6cf-238ab1d7c341",
-          "cacheHitRate": 0.8081030147501023,
+          "cacheHitRate": 0.819261755434725,
           "streamCancellation": true,
           "throughput": {
-            "p50": 127,
-            "p75": 97,
-            "p90": 74,
-            "p95": 61,
-            "p99": 32
+            "p50": 109,
+            "p75": 87,
+            "p90": 67,
+            "p95": 55,
+            "p99": 33.91
           }
         },
         {
@@ -1830,14 +1800,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "63da1026-2fa6-4170-ae75-04229aacbf98",
-          "cacheHitRate": 0.8435258034244897,
+          "cacheHitRate": 0.8521657069202774,
           "streamCancellation": true,
           "throughput": {
-            "p50": 251,
-            "p75": 167,
-            "p90": 113,
-            "p95": 92,
-            "p99": 66
+            "p50": 241,
+            "p75": 141,
+            "p90": 101,
+            "p95": 83,
+            "p99": 58
           }
         },
         {
@@ -1853,14 +1823,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "519706ce-5bef-4de6-a755-71cc3c3ac632",
-          "cacheHitRate": 0.8759330348212401,
+          "cacheHitRate": 0.9323084016429772,
           "streamCancellation": true,
           "throughput": {
-            "p50": 120,
-            "p75": 86,
-            "p90": 64,
-            "p95": 53,
-            "p99": 33
+            "p50": 115,
+            "p75": 85,
+            "p90": 61.1,
+            "p95": 50,
+            "p99": 29
           }
         },
         {
@@ -1876,14 +1846,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "9d3384b1-4e9b-41f7-965d-a3055890b5c6",
-          "cacheHitRate": 0.8312030081467187,
+          "cacheHitRate": 0.89833502907863,
           "streamCancellation": true,
           "throughput": {
-            "p50": 76,
-            "p75": 67,
-            "p90": 50,
-            "p95": 41.8,
-            "p99": 22.16
+            "p50": 90,
+            "p75": 63,
+            "p90": 47,
+            "p95": 37.35,
+            "p99": 22
           }
         },
         {
@@ -1899,14 +1869,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "cbe9d395-ccb6-404c-83ba-77949af97af2",
-          "cacheHitRate": 0.856368011419301,
+          "cacheHitRate": 0.8511462561879757,
           "streamCancellation": true,
           "throughput": {
-            "p50": 142,
-            "p75": 108,
-            "p90": 75,
-            "p95": 60,
-            "p99": 39
+            "p50": 116,
+            "p75": 89,
+            "p90": 65,
+            "p95": 50,
+            "p99": 27
           }
         },
         {
@@ -1922,14 +1892,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "dac120e6-b2d2-44d4-8698-07844c6b84da",
-          "cacheHitRate": 0.49700048317059137,
+          "cacheHitRate": 0.6274447069161737,
           "streamCancellation": true,
           "throughput": {
-            "p50": 94,
-            "p75": 85,
-            "p90": 64,
-            "p95": 52,
-            "p99": 32
+            "p50": 79,
+            "p75": 64,
+            "p90": 51,
+            "p95": 33,
+            "p99": 16
           }
         },
         {
@@ -1945,14 +1915,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "d1f43d02-0a4e-4ada-8b10-402652b8628f",
-          "cacheHitRate": 0.9286417555797499,
+          "cacheHitRate": 0.9329363235818143,
           "streamCancellation": false,
           "throughput": {
-            "p50": 127,
-            "p75": 86,
-            "p90": 59,
-            "p95": 48.1,
-            "p99": 26.22
+            "p50": 125,
+            "p75": 88,
+            "p90": 60,
+            "p95": 49,
+            "p99": 34
           },
           "schedule": [
             {
@@ -1988,14 +1958,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "df2351f0-e115-4409-8c89-f52be95b1f86",
-          "cacheHitRate": 0.9339553365516795,
+          "cacheHitRate": 0.9328962792843039,
           "streamCancellation": true,
           "throughput": {
-            "p50": 182,
-            "p75": 142,
-            "p90": 115,
-            "p95": 96,
-            "p99": 59.66
+            "p50": 170,
+            "p75": 135,
+            "p90": 105,
+            "p95": 90,
+            "p99": 69.62
           }
         },
         {
@@ -2011,14 +1981,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "3b102278-13e5-425c-8c4f-7a1915b67f69",
-          "cacheHitRate": 0.8998988022002311,
+          "cacheHitRate": 0.9125006350487486,
           "streamCancellation": true,
           "throughput": {
-            "p50": 215,
-            "p75": 164,
-            "p90": 120,
-            "p95": 99,
-            "p99": 66
+            "p50": 180,
+            "p75": 134,
+            "p90": 96,
+            "p95": 78,
+            "p99": 46
           }
         },
         {
@@ -2034,14 +2004,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "97c3fefa-a53a-408e-8725-56f19f74d867",
-          "cacheHitRate": 0.9335053707927677,
+          "cacheHitRate": 0.9246657574835098,
           "streamCancellation": true,
           "throughput": {
-            "p50": 164,
-            "p75": 130,
-            "p90": 94,
-            "p95": 77,
-            "p99": 50
+            "p50": 124,
+            "p75": 98,
+            "p90": 75,
+            "p95": 63,
+            "p99": 43.91
           }
         },
         {
@@ -2057,14 +2027,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "a7390b74-5de0-4826-90c2-511f1da016e1",
-          "cacheHitRate": 0.8799872362653668,
+          "cacheHitRate": 0.8991365874242592,
           "streamCancellation": true,
           "throughput": {
-            "p50": 161,
-            "p75": 123,
-            "p90": 90,
-            "p95": 76,
-            "p99": 52
+            "p50": 149,
+            "p75": 112,
+            "p90": 83,
+            "p95": 67,
+            "p99": 39
           }
         },
         {
@@ -2080,14 +2050,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "1c43265f-bc7d-428e-9853-0174228afc2a",
-          "cacheHitRate": 0.813645565261943,
+          "cacheHitRate": 0.8875824922239752,
           "streamCancellation": true,
           "throughput": {
-            "p50": 101,
-            "p75": 87,
-            "p90": 73,
-            "p95": 60,
-            "p99": 44.71
+            "p50": 118,
+            "p75": 93,
+            "p90": 59,
+            "p95": 46,
+            "p99": 34
           }
         },
         {
@@ -2103,14 +2073,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "1fa7d47c-b547-4f22-87c0-d9aab3e13aea",
-          "cacheHitRate": 0.7347247236458876,
+          "cacheHitRate": 0.6011341196982268,
           "streamCancellation": true,
           "throughput": {
-            "p50": 57.5,
-            "p75": 46,
-            "p90": 37.3,
-            "p95": 31,
-            "p99": 16.93
+            "p50": 82,
+            "p75": 58,
+            "p90": 41.3,
+            "p95": 37,
+            "p99": 25.03
           }
         },
         {
@@ -2126,14 +2096,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "b5ad7fa4-0c6a-4e26-b69f-83e4dcdc2d42",
-          "cacheHitRate": 0.9374266370009411,
+          "cacheHitRate": 0.9342114956451114,
           "streamCancellation": true,
           "throughput": {
-            "p50": 205,
-            "p75": 139,
-            "p90": 93,
-            "p95": 72,
-            "p99": 44
+            "p50": 154,
+            "p75": 111,
+            "p90": 79,
+            "p95": 62,
+            "p99": 34
           }
         },
         {
@@ -2149,14 +2119,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "03c4c285-6134-4d21-b12f-ed5e8fb066a0",
-          "cacheHitRate": 0.846340776800307,
+          "cacheHitRate": 0.8415447931319192,
           "streamCancellation": false,
           "throughput": {
-            "p50": 176,
-            "p75": 119,
-            "p90": 79,
-            "p95": 61,
-            "p99": 31.91
+            "p50": 68,
+            "p75": 30,
+            "p90": 16,
+            "p95": 12,
+            "p99": 7
           }
         },
         {
@@ -2172,14 +2142,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "f8e62c26-be02-4e74-840d-8b58c48f8b34",
-          "cacheHitRate": 0.9115883438972897,
+          "cacheHitRate": 0.889456195433083,
           "streamCancellation": true,
           "throughput": {
-            "p50": 185,
-            "p75": 136,
-            "p90": 91,
-            "p95": 68,
-            "p99": 40
+            "p50": 154,
+            "p75": 115,
+            "p90": 83,
+            "p95": 67,
+            "p99": 36
           }
         },
         {
@@ -2195,14 +2165,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "a9b0a3f0-5033-42b4-8a2c-465d7655ad88",
-          "cacheHitRate": 0.6563681388468297,
+          "cacheHitRate": 0.7056640105242313,
           "streamCancellation": true,
           "throughput": {
-            "p50": 95,
-            "p75": 74,
+            "p50": 106,
+            "p75": 77,
             "p90": 53,
-            "p95": 39,
-            "p99": 10.41
+            "p95": 36,
+            "p99": 11
           }
         },
         {
@@ -2218,14 +2188,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "safety",
           "endpointId": "6a7cb651-61dd-468f-9831-3d123e8b25b0",
-          "cacheHitRate": 0.5206109886399868,
+          "cacheHitRate": 0.8201108661479657,
           "streamCancellation": false,
           "throughput": {
-            "p50": 115,
-            "p75": 81,
-            "p90": 51,
-            "p95": 36,
-            "p99": 10.58
+            "p50": 97,
+            "p75": 67,
+            "p90": 45,
+            "p95": 34.75,
+            "p99": 15.15
+          }
+        },
+        {
+          "provider": "Baidu",
+          "tag": "baidu/fp8",
+          "tier": null,
+          "rates": [
+            0.3,
+            0.006,
+            1.2
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "6cadd6c2-cfae-47ac-8997-c79825bd9047",
+          "cacheHitRate": 0.6904894365417558,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 54,
+            "p75": 40,
+            "p90": 31,
+            "p95": 27,
+            "p99": 20
           }
         },
         {
@@ -2241,14 +2234,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "a62a98d3-516b-489f-9bb0-c93fe722d771",
-          "cacheHitRate": 0.8845057453610998,
+          "cacheHitRate": 0.8631664728921216,
           "streamCancellation": true,
           "throughput": {
-            "p50": 227,
-            "p75": 163,
-            "p90": 122,
-            "p95": 95.9,
-            "p99": 46.98
+            "p50": 206,
+            "p75": 155,
+            "p90": 112,
+            "p95": 90,
+            "p99": 58.11
           }
         },
         {
@@ -2264,14 +2257,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "57e1cb3e-9762-4ee1-a67c-259bd3af24b7",
-          "cacheHitRate": 0.8620925776959777,
+          "cacheHitRate": 0.8522145765319051,
           "streamCancellation": true,
           "throughput": {
-            "p50": 283,
-            "p75": 203,
-            "p90": 160,
-            "p95": 125,
-            "p99": 58.91
+            "p50": 231,
+            "p75": 172,
+            "p90": 130,
+            "p95": 107,
+            "p99": 55
           }
         },
         {
@@ -2287,14 +2280,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "0c8e1842-eb9a-43bd-890c-23546265a127",
-          "cacheHitRate": 0.8627012799868992,
+          "cacheHitRate": 0.8400523756129203,
           "streamCancellation": false,
           "throughput": {
-            "p50": 43,
-            "p75": 37,
-            "p90": 31,
-            "p95": 24,
-            "p99": 16
+            "p50": 33,
+            "p75": 28,
+            "p90": 19.9,
+            "p95": 18,
+            "p99": 15
           }
         },
         {
@@ -2310,14 +2303,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "6d3097fa-d574-4327-ad9d-ff17cd3bd280",
-          "cacheHitRate": 0.10334029708234028,
+          "cacheHitRate": 0.8646221845482264,
           "streamCancellation": true,
           "throughput": {
-            "p50": 160.5,
-            "p75": 127.25,
-            "p90": 106,
-            "p95": 96.1,
-            "p99": 81.71
+            "p50": 185,
+            "p75": 138,
+            "p90": 104,
+            "p95": 86.25,
+            "p99": 58
           }
         },
         {
@@ -2333,14 +2326,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "1df51a79-4ff9-4291-9317-7aa2855d8c3a",
-          "cacheHitRate": 0.9420664877900485,
+          "cacheHitRate": 0.9325199743999136,
           "streamCancellation": true,
           "throughput": {
-            "p50": 232,
-            "p75": 171,
-            "p90": 120,
-            "p95": 96,
-            "p99": 54
+            "p50": 208,
+            "p75": 166,
+            "p90": 121,
+            "p95": 99,
+            "p99": 61
           }
         },
         {
@@ -2356,14 +2349,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "753f4846-b32c-40a3-a10f-d2b33ea70464",
-          "cacheHitRate": 0.8886524984485382,
+          "cacheHitRate": 0.9039174373296902,
           "streamCancellation": true,
           "throughput": {
-            "p50": 207,
-            "p75": 150,
-            "p90": 110,
-            "p95": 84,
-            "p99": 37
+            "p50": 190,
+            "p75": 145,
+            "p90": 102,
+            "p95": 78,
+            "p99": 33
           }
         },
         {
@@ -2379,14 +2372,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "834bf093-089a-4442-bc64-8adce8b83e39",
-          "cacheHitRate": 0.8142982085124715,
+          "cacheHitRate": 0.9489246660225843,
           "streamCancellation": true,
           "throughput": {
-            "p50": 158,
-            "p75": 126,
-            "p90": 91.4,
-            "p95": 73,
-            "p99": 44.2
+            "p50": 152,
+            "p75": 127,
+            "p90": 98,
+            "p95": 82,
+            "p99": 59
           }
         },
         {
@@ -2402,14 +2395,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "af2c6d36-e125-47a5-9ff6-ccf6a42af70a",
-          "cacheHitRate": 0.916445369095655,
+          "cacheHitRate": 0.8764451288169478,
           "streamCancellation": true,
           "throughput": {
-            "p50": 206,
-            "p75": 150,
-            "p90": 101,
-            "p95": 75,
-            "p99": 43
+            "p50": 180,
+            "p75": 133,
+            "p90": 92,
+            "p95": 71,
+            "p99": 41
           }
         },
         {
@@ -2425,14 +2418,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "02b86318-badf-44de-b10f-1a0a179c2187",
-          "cacheHitRate": 0.9169707861923234,
+          "cacheHitRate": 0.9258094681703744,
           "streamCancellation": true,
           "throughput": {
-            "p50": 263,
-            "p75": 192,
-            "p90": 156,
-            "p95": 121,
-            "p99": 66.91
+            "p50": 234,
+            "p75": 172,
+            "p90": 123,
+            "p95": 96.55,
+            "p99": 41
           }
         },
         {
@@ -2448,14 +2441,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "eadc4b27-f898-4d5c-ae81-5e7d83a5c423",
-          "cacheHitRate": 0.7515622964550972,
+          "cacheHitRate": 0.766623502451713,
           "streamCancellation": true,
           "throughput": {
-            "p50": 239,
-            "p75": 193,
-            "p90": 146,
-            "p95": 126,
-            "p99": 72.2
+            "p50": 196,
+            "p75": 147,
+            "p90": 112,
+            "p95": 95,
+            "p99": 64
           }
         },
         {
@@ -2471,14 +2464,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "b69086f3-e5bb-4b57-a1c0-b507bc447ec8",
-          "cacheHitRate": 0.885345922350615,
+          "cacheHitRate": 0.9165517574566158,
           "streamCancellation": true,
           "throughput": {
-            "p50": 231,
-            "p75": 150,
-            "p90": 103,
-            "p95": 80,
-            "p99": 41.36
+            "p50": 236,
+            "p75": 159,
+            "p90": 115,
+            "p95": 89,
+            "p99": 43
           }
         }
       ]
@@ -2487,7 +2480,7 @@ window.OPEN_MODEL_DATA = {
       "id": "z-ai/glm-5.3-flash",
       "name": "GLM 5.3 Flash",
       "rank": 4,
-      "volume": "12.2T",
+      "volume": "12T",
       "endpoints": [
         {
           "provider": "Relace",
@@ -2502,14 +2495,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "9a787b89-d6e4-4238-9b58-732d74dbbb49",
-          "cacheHitRate": 0.8285945087048667,
+          "cacheHitRate": 0.8386650369797948,
           "streamCancellation": true,
           "throughput": {
-            "p50": 91,
-            "p75": 63,
-            "p90": 42,
-            "p95": 33,
-            "p99": 20
+            "p50": 77,
+            "p75": 53,
+            "p90": 34,
+            "p95": 25,
+            "p99": 13
           }
         },
         {
@@ -2525,14 +2518,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "logs",
           "endpointId": "0924c011-4abd-42ef-a8fe-92e66918796a",
-          "cacheHitRate": 0.8825847049909288,
+          "cacheHitRate": 0.8650010401960195,
           "streamCancellation": false,
           "throughput": {
-            "p50": 71,
-            "p75": 55,
-            "p90": 40,
-            "p95": 32,
-            "p99": 21
+            "p50": 26,
+            "p75": 16,
+            "p90": 10,
+            "p95": 8,
+            "p99": 5
           }
         },
         {
@@ -2548,14 +2541,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "bd0939a3-6374-4d3c-ac5c-4669252d7527",
-          "cacheHitRate": 0.9332081565438632,
+          "cacheHitRate": 0.9326011116740323,
           "streamCancellation": true,
           "throughput": {
-            "p50": 136,
-            "p75": 92,
-            "p90": 47,
-            "p95": 30,
-            "p99": 19
+            "p50": 138,
+            "p75": 101,
+            "p90": 63,
+            "p95": 45,
+            "p99": 22
           }
         },
         {
@@ -2571,36 +2564,13 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "f4829435-d932-4798-8489-21d56770f093",
-          "cacheHitRate": 0.8573333438621276,
+          "cacheHitRate": 0.8668637256811567,
           "streamCancellation": true,
           "throughput": {
-            "p50": 115,
-            "p75": 86,
-            "p90": 63,
-            "p95": 48,
-            "p99": 22
-          }
-        },
-        {
-          "provider": "Morph",
-          "tag": "morph/fp8",
-          "tier": null,
-          "rates": [
-            0.063,
-            0.032,
-            0.182
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "96bd1f63-870f-4b8b-a0ce-5eb7ff7c63f3",
-          "cacheHitRate": 0.7843588242891254,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 87,
-            "p75": 64,
-            "p90": 48,
-            "p95": 39.55,
+            "p50": 159,
+            "p75": 113,
+            "p90": 75,
+            "p95": 55,
             "p99": 24
           }
         },
@@ -2617,14 +2587,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "endpointId": "c8bb7e4d-e5de-49a9-8e41-65e52ddcc7f4",
-          "cacheHitRate": 0.3898419548750107,
+          "cacheHitRate": 0.1919689012686224,
           "streamCancellation": false,
           "throughput": {
-            "p50": 30,
-            "p75": 20,
-            "p90": 13,
+            "p50": 24,
+            "p75": 18,
+            "p90": 12.5,
             "p95": 10,
-            "p99": 5
+            "p99": 8
           }
         },
         {
@@ -2640,14 +2610,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "7c22a43e-fac7-4201-bdc2-226a97e8a0d7",
-          "cacheHitRate": 0.8451527240213105,
+          "cacheHitRate": 0.8396438355513248,
           "streamCancellation": true,
           "throughput": {
-            "p50": 152,
-            "p75": 108,
-            "p90": 72,
-            "p95": 51,
-            "p99": 19
+            "p50": 175,
+            "p75": 133,
+            "p90": 93,
+            "p95": 71,
+            "p99": 42
           }
         },
         {
@@ -2663,14 +2633,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "9ac61de3-7520-4676-85fd-5d07fec79e4f",
-          "cacheHitRate": 0.9324110735261399,
+          "cacheHitRate": 0.7246331928971568,
           "streamCancellation": true,
           "throughput": {
-            "p50": 114,
-            "p75": 100,
-            "p90": 85,
-            "p95": 60,
-            "p99": 35
+            "p50": 161,
+            "p75": 127.25,
+            "p90": 105.9,
+            "p95": 88.9,
+            "p99": 53.41
+          }
+        },
+        {
+          "provider": "Tenstorrent",
+          "tag": "tenstorrent/fp8",
+          "tier": null,
+          "rates": [
+            0.075,
+            0.015,
+            0.25
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "1196be0f-bf6b-4b4b-801b-9c48b95e8626",
+          "cacheHitRate": 0.4229367191513254,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 62,
+            "p75": 50,
+            "p90": 37,
+            "p95": 29,
+            "p99": 13
           }
         },
         {
@@ -2686,14 +2679,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "77639dbf-5536-4e9f-9ae0-e5f9ea9eab40",
-          "cacheHitRate": 0.7267227410932243,
+          "cacheHitRate": 0.7471376452457903,
           "streamCancellation": true,
           "throughput": {
-            "p50": 56,
-            "p75": 43,
-            "p90": 33,
-            "p95": 28,
-            "p99": 17
+            "p50": 49,
+            "p75": 34,
+            "p90": 23,
+            "p95": 18,
+            "p99": 12
           }
         },
         {
@@ -2705,18 +2698,18 @@ window.OPEN_MODEL_DATA = {
             0.0168,
             0.28
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "7e1222fc-b9ab-4299-b75a-dd80e1ccd206",
-          "cacheHitRate": 0.6602325143003364,
+          "cacheHitRate": 0.39023187047823543,
           "streamCancellation": true,
           "throughput": {
-            "p50": 79,
-            "p75": 44,
-            "p90": 25,
-            "p95": 19,
-            "p99": 8
+            "p50": 63,
+            "p75": 45,
+            "p90": 30,
+            "p95": 21,
+            "p99": 7
           }
         },
         {
@@ -2732,14 +2725,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "49ac1aa8-9ae7-4212-b505-ef0e91dfc9d7",
-          "cacheHitRate": 0.2230216703549596,
+          "cacheHitRate": 0.08745568873950055,
           "streamCancellation": true,
           "throughput": {
-            "p50": 67,
-            "p75": 50,
-            "p90": 37,
-            "p95": 28,
-            "p99": 14
+            "p50": 42,
+            "p75": 29,
+            "p90": 19,
+            "p95": 13,
+            "p99": 5
           }
         },
         {
@@ -2755,14 +2748,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "132d6a0f-aa11-4dfb-8b08-15783ea353c1",
-          "cacheHitRate": 0.9265956966682989,
+          "cacheHitRate": 0.8533152628254145,
           "streamCancellation": true,
           "throughput": {
-            "p50": 101,
-            "p75": 73,
-            "p90": 50,
-            "p95": 34,
-            "p99": 22
+            "p50": 100,
+            "p75": 75,
+            "p90": 57,
+            "p95": 47,
+            "p99": 26
           }
         },
         {
@@ -2778,14 +2771,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "49deec2a-075d-4fb2-bec7-6889e7d975d4",
-          "cacheHitRate": 0.4431033400152109,
+          "cacheHitRate": 0.7236258882823908,
           "streamCancellation": false,
           "throughput": {
             "p50": 41,
-            "p75": 39,
-            "p90": 37,
-            "p95": 35,
-            "p99": 26.76
+            "p75": 30,
+            "p90": 23,
+            "p95": 18,
+            "p99": 8
           }
         },
         {
@@ -2801,14 +2794,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "d3f43587-c8e3-4a3d-897a-5a74ec4cae25",
-          "cacheHitRate": 0.9152131174519589,
+          "cacheHitRate": 0.9365979757201577,
           "streamCancellation": true,
           "throughput": {
-            "p50": 183,
-            "p75": 107,
-            "p90": 66,
-            "p95": 45,
-            "p99": 22
+            "p50": 157,
+            "p75": 100,
+            "p90": 64,
+            "p95": 47,
+            "p99": 25
           }
         },
         {
@@ -2824,14 +2817,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "565f1577-f737-412c-9690-0a414ba8fb84",
-          "cacheHitRate": 0.7035257325259996,
+          "cacheHitRate": 0.7156686102089709,
           "streamCancellation": true,
           "throughput": {
-            "p50": 97,
-            "p75": 75,
-            "p90": 56,
-            "p95": 46,
-            "p99": 30
+            "p50": 104,
+            "p75": 80,
+            "p90": 60,
+            "p95": 50,
+            "p99": 34
           }
         },
         {
@@ -2847,14 +2840,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "7688c4bb-df42-4097-a964-cf038b69f7f2",
-          "cacheHitRate": 0.9043488703905357,
+          "cacheHitRate": 0.8764098758235944,
           "streamCancellation": true,
           "throughput": {
-            "p50": 102,
-            "p75": 80,
+            "p50": 103.5,
+            "p75": 79,
             "p90": 59,
-            "p95": 48,
-            "p99": 32
+            "p95": 47,
+            "p99": 31.21
           }
         },
         {
@@ -2870,14 +2863,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "1febec4d-c3c0-4fa3-9758-dae2e3092053",
-          "cacheHitRate": 0.9188906967225591,
+          "cacheHitRate": 0.9178841299097965,
           "streamCancellation": true,
           "throughput": {
-            "p50": 116,
-            "p75": 73,
-            "p90": 46,
-            "p95": 29,
-            "p99": 8
+            "p50": 126,
+            "p75": 92,
+            "p90": 62,
+            "p95": 48,
+            "p99": 25.91
           }
         },
         {
@@ -2893,14 +2886,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "8e427c3a-c460-4db7-a40f-227b6d2ed05a",
-          "cacheHitRate": 0.8445908720454275,
+          "cacheHitRate": 0.8653149159441113,
           "streamCancellation": true,
           "throughput": {
-            "p50": 141,
-            "p75": 89,
-            "p90": 43,
-            "p95": 31,
-            "p99": 18
+            "p50": 137,
+            "p75": 94,
+            "p90": 60,
+            "p95": 42,
+            "p99": 15
           }
         },
         {
@@ -2916,14 +2909,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "107375f6-fb9f-4dd5-bbdf-fa7957caabab",
-          "cacheHitRate": 0.911493598278015,
+          "cacheHitRate": 0.8980675669475069,
           "streamCancellation": true,
           "throughput": {
-            "p50": 127,
-            "p75": 67,
-            "p90": 43,
-            "p95": 31,
-            "p99": 14.91
+            "p50": 147,
+            "p75": 96,
+            "p90": 61,
+            "p95": 42,
+            "p99": 14
           }
         },
         {
@@ -2939,14 +2932,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "10b60d49-178d-4f55-9765-3ed0c6ed0176",
-          "cacheHitRate": 0.9351085192183572,
+          "cacheHitRate": 0.9119050702773802,
           "streamCancellation": false,
           "throughput": {
-            "p50": 127,
-            "p75": 90,
-            "p90": 56,
-            "p95": 33,
-            "p99": 12
+            "p50": 152,
+            "p75": 109,
+            "p90": 76,
+            "p95": 61,
+            "p99": 37
           }
         },
         {
@@ -2962,14 +2955,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "51375f40-3be7-48e7-b753-d58edebdef27",
-          "cacheHitRate": 0.8036440781663345,
+          "cacheHitRate": 0.8378603767851488,
           "streamCancellation": true,
           "throughput": {
-            "p50": 101,
-            "p75": 80.5,
+            "p50": 103,
+            "p75": 83,
             "p90": 60,
-            "p95": 51,
-            "p99": 34.98
+            "p95": 46,
+            "p99": 23.55
           }
         },
         {
@@ -2985,14 +2978,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "81b2ef52-3735-4d9a-a8d1-b8017e67cef4",
-          "cacheHitRate": 0.9076511375705109,
+          "cacheHitRate": 0.898460123797491,
           "streamCancellation": true,
           "throughput": {
-            "p50": 215,
-            "p75": 165,
-            "p90": 122.1,
-            "p95": 98,
-            "p99": 49.91
+            "p50": 189,
+            "p75": 139.75,
+            "p90": 102,
+            "p95": 80,
+            "p99": 40
           }
         },
         {
@@ -3008,14 +3001,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "7a8e74c9-df09-4a74-9d9b-3c7263c86cdc",
-          "cacheHitRate": 0.9030851238666114,
+          "cacheHitRate": 0.8924482670762138,
           "streamCancellation": true,
           "throughput": {
-            "p50": 140,
+            "p50": 131,
             "p75": 97,
-            "p90": 69,
-            "p95": 55,
-            "p99": 29
+            "p90": 70,
+            "p95": 59,
+            "p99": 40
           }
         },
         {
@@ -3023,7 +3016,7 @@ window.OPEN_MODEL_DATA = {
           "tag": "inceptron/fp8",
           "tier": null,
           "rates": [
-            0.15,
+            0.14,
             0.03,
             0.3
           ],
@@ -3031,14 +3024,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "ab94d8f1-6d0e-4f86-9951-c8bbf2b5a562",
-          "cacheHitRate": 0.8381750285670807,
+          "cacheHitRate": 0.7769338127488665,
           "streamCancellation": false,
           "throughput": {
-            "p50": 108,
-            "p75": 80,
-            "p90": 57,
-            "p95": 43,
-            "p99": 20
+            "p50": 79,
+            "p75": 46.5,
+            "p90": 26,
+            "p95": 17.9,
+            "p99": 8
           }
         },
         {
@@ -3054,14 +3047,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "208e4cff-3bb3-4c8e-bbf0-edf9dd620385",
-          "cacheHitRate": 0.07045343654670323,
+          "cacheHitRate": 0.003607722306266352,
           "streamCancellation": true,
           "throughput": {
-            "p50": 46,
-            "p75": 40,
+            "p50": 45,
+            "p75": 38,
             "p90": 31,
             "p95": 25,
-            "p99": 17
+            "p99": 15
           }
         },
         {
@@ -3077,14 +3070,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "9ef14aca-3683-430e-8a01-ad33cccc7a72",
-          "cacheHitRate": 0.6699982286367951,
+          "cacheHitRate": 0.8187062651510317,
           "streamCancellation": false,
           "throughput": {
-            "p50": 152,
-            "p75": 82,
-            "p90": 45,
-            "p95": 29,
-            "p99": 12.3
+            "p50": 142,
+            "p75": 94,
+            "p90": 57,
+            "p95": 39,
+            "p99": 17
           }
         },
         {
@@ -3100,14 +3093,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "fbae3257-3d0f-42a6-a0f2-421e45ec856d",
-          "cacheHitRate": 0.6670100893877488,
+          "cacheHitRate": 0.7996702831120303,
           "streamCancellation": false,
           "throughput": {
-            "p50": 83,
-            "p75": 63,
-            "p90": 49,
-            "p95": 41,
-            "p99": 19
+            "p50": 143.5,
+            "p75": 95,
+            "p90": 57,
+            "p95": 41.95,
+            "p99": 22
           }
         },
         {
@@ -3123,14 +3116,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "57f8c773-7541-4ed2-a0f1-9d21d0362d2e",
-          "cacheHitRate": 0.16369283107635474,
+          "cacheHitRate": 0.8540028536694505,
           "streamCancellation": false,
           "throughput": {
-            "p50": 12,
-            "p75": 7,
-            "p90": 5,
-            "p95": 5,
-            "p99": 4
+            "p50": 67,
+            "p75": 48.5,
+            "p90": 29.1,
+            "p95": 25.1,
+            "p99": 5.44
           }
         },
         {
@@ -3146,14 +3139,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "86ef90d1-c280-48e8-95b3-e3d3b26d1e6e",
-          "cacheHitRate": 0.9045133421332076,
+          "cacheHitRate": 0.9016368421565103,
           "streamCancellation": true,
           "throughput": {
-            "p50": 120,
-            "p75": 93,
+            "p50": 129,
+            "p75": 96,
             "p90": 70,
-            "p95": 53,
-            "p99": 17.91
+            "p95": 55,
+            "p99": 32
           }
         },
         {
@@ -3169,14 +3162,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "a2e983c1-2f37-48eb-b931-1d0e6e8d89c5",
-          "cacheHitRate": 0.9187522902097333,
+          "cacheHitRate": 0.8995680122982367,
           "streamCancellation": true,
           "throughput": {
-            "p50": 131,
-            "p75": 95,
-            "p90": 61,
-            "p95": 42,
-            "p99": 22
+            "p50": 126,
+            "p75": 91,
+            "p90": 62,
+            "p95": 45,
+            "p99": 24
           }
         },
         {
@@ -3192,14 +3185,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "516713c5-3500-49b4-88c6-6b342b2c800c",
-          "cacheHitRate": 0.8071996790259868,
+          "cacheHitRate": 0.6046382526735904,
           "streamCancellation": true,
           "throughput": {
-            "p50": 96,
-            "p75": 78.75,
-            "p90": 53,
-            "p95": 36,
-            "p99": 15.62
+            "p50": 119,
+            "p75": 95,
+            "p90": 81,
+            "p95": 69,
+            "p99": 42
           }
         },
         {
@@ -3215,14 +3208,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "1f64afbd-4c77-4708-b9d7-06961b3d8854",
-          "cacheHitRate": 0.8272195801394109,
+          "cacheHitRate": 0.8664842604045808,
           "streamCancellation": true,
           "throughput": {
-            "p50": 181,
-            "p75": 146,
-            "p90": 118,
-            "p95": 95,
-            "p99": 46
+            "p50": 162,
+            "p75": 134,
+            "p90": 103,
+            "p95": 79,
+            "p99": 36
           }
         },
         {
@@ -3238,14 +3231,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "f11e0445-97f5-4cf1-8acb-d9bb16b5b278",
-          "cacheHitRate": 0.7914971874329485,
+          "cacheHitRate": 0.563247025730774,
           "streamCancellation": true,
           "throughput": {
-            "p50": 179,
-            "p75": 120,
-            "p90": 72,
-            "p95": 47,
-            "p99": 22
+            "p50": 133,
+            "p75": 86,
+            "p90": 61,
+            "p95": 49,
+            "p99": 31
           }
         },
         {
@@ -3261,14 +3254,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "1a652828-0813-4a86-8af1-b13f503b59ce",
-          "cacheHitRate": 0.07121922216681821,
+          "cacheHitRate": 0.11854756954053312,
           "streamCancellation": true,
           "throughput": {
-            "p50": 99,
-            "p75": 77,
-            "p90": 58,
-            "p95": 49,
-            "p99": 36
+            "p50": 148,
+            "p75": 116,
+            "p90": 86,
+            "p95": 68,
+            "p99": 46
           }
         },
         {
@@ -3284,14 +3277,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "fec4a816-d66c-4611-a2b4-0c6457a5a45c",
-          "cacheHitRate": 0.9429143337969412,
+          "cacheHitRate": 0.4026702201070948,
           "streamCancellation": true,
           "throughput": {
-            "p50": 93,
-            "p75": 69.25,
-            "p90": 51.5,
-            "p95": 42.25,
-            "p99": 31.1
+            "p50": 109,
+            "p75": 76,
+            "p90": 50,
+            "p95": 39.7,
+            "p99": 21
           }
         },
         {
@@ -3303,18 +3296,18 @@ window.OPEN_MODEL_DATA = {
             0.03,
             0.5
           ],
-          "status": -2,
+          "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "8e9fe48b-2f91-41c3-a8a7-e4a93a8c4ff0",
-          "cacheHitRate": 0.2989626362057768,
+          "cacheHitRate": 0.2921876006666632,
           "streamCancellation": true,
           "throughput": {
-            "p50": 43,
-            "p75": 31,
-            "p90": 21,
-            "p95": 18,
-            "p99": 11
+            "p50": 36,
+            "p75": 26,
+            "p90": 14,
+            "p95": 7,
+            "p99": 1
           }
         },
         {
@@ -3330,8 +3323,15 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "4557c192-2c06-426e-ba9f-acfcee110c42",
-          "cacheHitRate": 0.8185715045067621,
-          "streamCancellation": true
+          "cacheHitRate": 0.8276042660629951,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 34,
+            "p75": 29.25,
+            "p90": 24,
+            "p95": 23,
+            "p99": 18
+          }
         },
         {
           "provider": "Sail Research",
@@ -3346,8 +3346,15 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "4ac6be6b-0e23-4957-a4c4-b556defbecfb",
-          "cacheHitRate": 0.13377463691871785,
-          "streamCancellation": true
+          "cacheHitRate": 0.8941848010244599,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 38,
+            "p75": 30,
+            "p90": 25,
+            "p95": 21,
+            "p99": 15.47
+          }
         },
         {
           "provider": "Together",
@@ -3362,14 +3369,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "b04b7be8-e438-4531-ad54-a1a09386b766",
-          "cacheHitRate": 0.8795471801071972,
+          "cacheHitRate": 0.8814419256263564,
           "streamCancellation": true,
           "throughput": {
-            "p50": 182,
-            "p75": 106,
-            "p90": 67,
-            "p95": 53,
-            "p99": 35
+            "p50": 169,
+            "p75": 118,
+            "p90": 79,
+            "p95": 63,
+            "p99": 38
           }
         },
         {
@@ -3385,14 +3392,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "8d0a00fc-ca4e-4822-a1bd-62fe5e617050",
-          "cacheHitRate": 0.17545031987395865,
+          "cacheHitRate": 0.187131409145705,
           "streamCancellation": true,
           "throughput": {
-            "p50": 26,
-            "p75": 18,
-            "p90": 13,
-            "p95": 9.1,
-            "p99": 7.82
+            "p50": 21,
+            "p75": 15,
+            "p90": 11,
+            "p95": 9,
+            "p99": 7
           }
         },
         {
@@ -3408,14 +3415,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "d5e5b37c-75fd-480e-9a1b-0d574a5edcc5",
-          "cacheHitRate": 0.8089733642692819,
+          "cacheHitRate": 0.875687091648886,
           "streamCancellation": true,
           "throughput": {
-            "p50": 100,
+            "p50": 109,
             "p75": 70,
-            "p90": 50,
-            "p95": 40,
-            "p99": 26.91
+            "p90": 43,
+            "p95": 31,
+            "p99": 13
           }
         }
       ]
@@ -3439,14 +3446,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "1673eb0e-30e5-47ba-9924-00bf8131f9b0",
-          "cacheHitRate": 0.9117763646982158,
+          "cacheHitRate": 0.9200539545540121,
           "streamCancellation": false,
           "throughput": {
-            "p50": 161.5,
-            "p75": 98,
-            "p90": 64,
-            "p95": 51,
-            "p99": 36
+            "p50": 239,
+            "p75": 155,
+            "p90": 98,
+            "p95": 68,
+            "p99": 24
           }
         },
         {
@@ -3462,14 +3469,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "a7806784-eb1e-4d92-a139-1a31ce0034b8",
-          "cacheHitRate": 0.9384627310171924,
+          "cacheHitRate": 0.9328057932053788,
           "streamCancellation": true,
           "throughput": {
-            "p50": 229,
-            "p75": 174,
-            "p90": 125.1,
-            "p95": 101,
-            "p99": 43.22
+            "p50": 238,
+            "p75": 185,
+            "p90": 132,
+            "p95": 95,
+            "p99": 40
           }
         },
         {
@@ -3481,18 +3488,18 @@ window.OPEN_MODEL_DATA = {
             0.015,
             0.6
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "0a7eec19-891c-42db-b438-391771aa3116",
-          "cacheHitRate": 0.6581096400464121,
+          "cacheHitRate": 0.2915227226405733,
           "streamCancellation": true,
           "throughput": {
-            "p50": 127,
-            "p75": 99,
-            "p90": 85,
-            "p95": 78,
-            "p99": 56.7
+            "p50": 62,
+            "p75": 23,
+            "p90": 9,
+            "p95": 5,
+            "p99": 1
           }
         },
         {
@@ -3508,14 +3515,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "e669e886-8ead-486b-bf03-61465c15dfb4",
-          "cacheHitRate": 0.6553090009983422,
+          "cacheHitRate": 0.8743939679575098,
           "streamCancellation": true,
           "throughput": {
-            "p50": 61,
-            "p75": 44,
-            "p90": 31,
-            "p95": 23,
-            "p99": 13.7
+            "p50": 67.5,
+            "p75": 50.5,
+            "p90": 29,
+            "p95": 26,
+            "p99": 22.1
           }
         },
         {
@@ -3531,14 +3538,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "365202e3-301c-4dfc-9301-53f5f68829d0",
-          "cacheHitRate": 0.9144939351671998,
+          "cacheHitRate": 0.9256302591806326,
           "streamCancellation": true,
           "throughput": {
-            "p50": 198,
-            "p75": 130,
-            "p90": 61.6,
-            "p95": 41.6,
-            "p99": 17.56
+            "p50": 139,
+            "p75": 102.25,
+            "p90": 64.7,
+            "p95": 37,
+            "p99": 16
           }
         },
         {
@@ -3554,14 +3561,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "b7c1636b-c8c0-4a38-a96e-57cf8968e5b7",
-          "cacheHitRate": 0.8618160585619551,
+          "cacheHitRate": 0.9478266904001538,
           "streamCancellation": false,
           "throughput": {
-            "p50": 141,
-            "p75": 103.75,
-            "p90": 64.7,
-            "p95": 44,
-            "p99": 34.47
+            "p50": 182,
+            "p75": 126,
+            "p90": 90.1,
+            "p95": 72,
+            "p99": 37.13
           }
         },
         {
@@ -3577,14 +3584,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "3d61bda3-5251-4a1c-9605-3979447cbbc0",
-          "cacheHitRate": 0.5328153111580717,
+          "cacheHitRate": 0.8482289209727929,
           "streamCancellation": false,
           "throughput": {
-            "p50": 125.5,
-            "p75": 25.75,
-            "p90": 19,
-            "p95": 17,
-            "p99": 15.67
+            "p50": 102,
+            "p75": 60,
+            "p90": 31,
+            "p95": 21,
+            "p99": 15
           }
         },
         {
@@ -3600,14 +3607,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "c23050de-e072-4c61-81a5-df71513dd477",
-          "cacheHitRate": 0.9258274325634771,
+          "cacheHitRate": 0.3541232199969215,
           "streamCancellation": true,
           "throughput": {
-            "p50": 169,
-            "p75": 114,
-            "p90": 73,
-            "p95": 65.3,
-            "p99": 58.66
+            "p50": 91,
+            "p75": 19.75,
+            "p90": 9,
+            "p95": 6,
+            "p99": 3.99
           }
         },
         {
@@ -3623,14 +3630,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "c6e051f7-8cb8-453b-9833-5dd708b8a48f",
-          "cacheHitRate": 0.9728653812220087,
+          "cacheHitRate": 0.9539815066766935,
           "streamCancellation": true,
           "throughput": {
-            "p50": 221,
-            "p75": 150,
+            "p50": 157,
+            "p75": 118,
             "p90": 94,
-            "p95": 68,
-            "p99": 38.14
+            "p95": 84,
+            "p99": 57
           }
         },
         {
@@ -3646,14 +3653,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "4ea7752e-fcf8-4725-b282-b7d87434971d",
-          "cacheHitRate": 0.736252051845311,
+          "cacheHitRate": 0.9174278075979774,
           "streamCancellation": true,
           "throughput": {
-            "p50": 71,
-            "p75": 52,
-            "p90": 37,
-            "p95": 27,
-            "p99": 11
+            "p50": 85,
+            "p75": 63,
+            "p90": 46,
+            "p95": 29.5,
+            "p99": 17.8
           }
         },
         {
@@ -3669,14 +3676,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "50179d31-3430-4e07-913a-e3171ef11851",
-          "cacheHitRate": 0.928353340112978,
+          "cacheHitRate": 0.5165870447299042,
           "streamCancellation": true,
           "throughput": {
-            "p50": 206,
-            "p75": 137,
-            "p90": 77,
-            "p95": 49.8,
-            "p99": 6.12
+            "p50": 148,
+            "p75": 108,
+            "p90": 65.3,
+            "p95": 34,
+            "p99": 10.01
           }
         }
       ]
@@ -3685,7 +3692,7 @@ window.OPEN_MODEL_DATA = {
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "rank": 6,
-      "volume": "4.69T",
+      "volume": "4.71T",
       "endpoints": [
         {
           "provider": "Relace",
@@ -3700,14 +3707,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "23363b6e-be0a-4791-a053-3f43d3df7e97",
-          "cacheHitRate": 0.9164889148913247,
+          "cacheHitRate": 0.8622846624731441,
           "streamCancellation": true,
           "throughput": {
-            "p50": 93,
-            "p75": 60,
-            "p90": 34,
-            "p95": 21,
-            "p99": 12
+            "p50": 56,
+            "p75": 32,
+            "p90": 18,
+            "p95": 13,
+            "p99": 6
           }
         },
         {
@@ -3723,14 +3730,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "9dc2f681-3df0-4f3c-b8f4-5fb564629c5b",
-          "cacheHitRate": 0.9440950697698689,
+          "cacheHitRate": 0.9318390241397083,
           "streamCancellation": true,
           "throughput": {
-            "p50": 108,
-            "p75": 76,
-            "p90": 51,
-            "p95": 37,
-            "p99": 20.91
+            "p50": 84,
+            "p75": 60,
+            "p90": 37,
+            "p95": 26,
+            "p99": 11
           }
         },
         {
@@ -3746,8 +3753,15 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "c0a8a518-6ee4-4160-9f15-5f7c4dff633f",
-          "cacheHitRate": 0.9400491938060258,
-          "streamCancellation": true
+          "cacheHitRate": 0.8866999244954576,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 57,
+            "p75": 46,
+            "p90": 32.4,
+            "p95": 21,
+            "p99": 16
+          }
         },
         {
           "provider": "Decart",
@@ -3762,14 +3776,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "40360a75-4e6f-4d46-ba10-9540881c35a4",
-          "cacheHitRate": 0.8581917192926005,
+          "cacheHitRate": 0.8304961687058795,
           "streamCancellation": false,
           "throughput": {
-            "p50": 66,
-            "p75": 43,
-            "p90": 26,
+            "p50": 75,
+            "p75": 51,
+            "p90": 28,
             "p95": 17,
-            "p99": 6
+            "p99": 4
           }
         },
         {
@@ -3785,14 +3799,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "55900d51-3ed1-4f16-b2d6-c0a74c98d37b",
-          "cacheHitRate": 0.9104196095368626,
+          "cacheHitRate": 0.8641886042911672,
           "streamCancellation": true,
           "throughput": {
-            "p50": 64,
-            "p75": 47,
-            "p90": 32,
-            "p95": 23.5,
-            "p99": 14
+            "p50": 91,
+            "p75": 55,
+            "p90": 31,
+            "p95": 21,
+            "p99": 9
           }
         },
         {
@@ -3808,14 +3822,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "logs",
           "endpointId": "2cb99d93-8f72-47e1-8d8e-6fc3e43ff529",
-          "cacheHitRate": 0.9457513373621544,
+          "cacheHitRate": 0.9283144752338598,
           "streamCancellation": false,
           "throughput": {
-            "p50": 65,
-            "p75": 45,
-            "p90": 35,
-            "p95": 27,
-            "p99": 11
+            "p50": 61,
+            "p75": 46,
+            "p90": 32.5,
+            "p95": 26,
+            "p99": 12
           }
         },
         {
@@ -3831,8 +3845,15 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "68e8eb89-66c8-46e2-9159-20668b9b6b09",
-          "cacheHitRate": 0.9199976622082567,
-          "streamCancellation": true
+          "cacheHitRate": 0.8520726427331721,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 60,
+            "p75": 46,
+            "p90": 39,
+            "p95": 26,
+            "p99": 19.2
+          }
         },
         {
           "provider": "AkashML",
@@ -3847,14 +3868,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "1160e104-612a-4807-9219-81401c7c5ae0",
-          "cacheHitRate": 0.8423380261225676,
+          "cacheHitRate": 0.7437261190449086,
           "streamCancellation": true,
           "throughput": {
-            "p50": 55.5,
-            "p75": 39.75,
-            "p90": 29,
-            "p95": 23,
-            "p99": 11
+            "p50": 65,
+            "p75": 47,
+            "p90": 30,
+            "p95": 25,
+            "p99": 14
           }
         },
         {
@@ -3870,14 +3891,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "ef01e5c5-7f65-433b-9df6-9add8b075889",
-          "cacheHitRate": 0.9254695294698324,
+          "cacheHitRate": 0.9038842455942581,
           "streamCancellation": true,
           "throughput": {
-            "p50": 115,
-            "p75": 84,
-            "p90": 51,
-            "p95": 36,
-            "p99": 19
+            "p50": 107,
+            "p75": 74.5,
+            "p90": 45,
+            "p95": 30,
+            "p99": 15
           }
         },
         {
@@ -3893,14 +3914,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "ceab21e5-5131-48d2-8fd6-9edb3a069383",
-          "cacheHitRate": 0.9118965324754744,
+          "cacheHitRate": 0.8411891846304591,
           "streamCancellation": true,
           "throughput": {
-            "p50": 96,
-            "p75": 67,
-            "p90": 40,
-            "p95": 24,
-            "p99": 6
+            "p50": 100,
+            "p75": 81,
+            "p90": 53,
+            "p95": 36,
+            "p99": 16
           }
         },
         {
@@ -3916,14 +3937,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "bed5b2b6-f15f-42c3-ab5f-6c1d2a8e0aaf",
-          "cacheHitRate": 0.91664439409341,
+          "cacheHitRate": 0.9058332905318868,
           "streamCancellation": true,
           "throughput": {
-            "p50": 95,
-            "p75": 66,
-            "p90": 36,
-            "p95": 20,
-            "p99": 4.15
+            "p50": 101,
+            "p75": 71,
+            "p90": 39,
+            "p95": 27,
+            "p99": 12
           }
         },
         {
@@ -3939,14 +3960,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "4198da12-ea7b-4d51-a112-07b13729507c",
-          "cacheHitRate": 0.9172699830784448,
+          "cacheHitRate": 0.7945470469187833,
           "streamCancellation": true,
           "throughput": {
-            "p50": 59,
-            "p75": 44,
-            "p90": 34,
-            "p95": 29,
-            "p99": 14.24
+            "p50": 51,
+            "p75": 42,
+            "p90": 35,
+            "p95": 30,
+            "p99": 21
           }
         },
         {
@@ -3962,14 +3983,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "3ff5bd90-861a-4aa0-9685-9af317fee05b",
-          "cacheHitRate": 0.9522222141493312,
+          "cacheHitRate": 0.9338655751094,
           "streamCancellation": true,
           "throughput": {
-            "p50": 82,
-            "p75": 59,
-            "p90": 42,
-            "p95": 33,
-            "p99": 21
+            "p50": 117,
+            "p75": 79,
+            "p90": 53,
+            "p95": 43,
+            "p99": 22.65
           }
         },
         {
@@ -3981,18 +4002,18 @@ window.OPEN_MODEL_DATA = {
             0.2,
             9.49
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "e05cec5b-176a-46e3-bbbe-22cc0227b3d5",
-          "cacheHitRate": 0.9090906109810738,
+          "cacheHitRate": 0.9342757094994771,
           "streamCancellation": true,
           "throughput": {
-            "p50": 71,
-            "p75": 56,
-            "p90": 45,
-            "p95": 35.8,
-            "p99": 18
+            "p50": 60,
+            "p75": 37,
+            "p90": 21.2,
+            "p95": 13,
+            "p99": 4
           }
         },
         {
@@ -4008,14 +4029,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "59fb47ec-bf0a-4e8a-a325-7553b7bef89d",
-          "cacheHitRate": 0.8518739973057833,
+          "cacheHitRate": 0.7425143298259529,
           "streamCancellation": true,
           "throughput": {
-            "p50": 101,
-            "p75": 65,
-            "p90": 45,
+            "p50": 120,
+            "p75": 77,
+            "p90": 46,
             "p95": 34,
-            "p99": 19
+            "p99": 21
           }
         },
         {
@@ -4031,14 +4052,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "53b9e8b3-ded8-4249-8a07-6f45b2d379a8",
-          "cacheHitRate": 0.8880590939190128,
+          "cacheHitRate": 0.8917269130129692,
           "streamCancellation": false,
           "throughput": {
-            "p50": 116,
-            "p75": 91,
-            "p90": 69,
-            "p95": 55,
-            "p99": 26
+            "p50": 136.5,
+            "p75": 88,
+            "p90": 51,
+            "p95": 35,
+            "p99": 21
           }
         },
         {
@@ -4054,14 +4075,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "5887e06d-10f1-424b-b440-496442340075",
-          "cacheHitRate": 0.909863822966617,
+          "cacheHitRate": 0.8793037929678557,
           "streamCancellation": false,
           "throughput": {
-            "p50": 91,
-            "p75": 65,
-            "p90": 49.5,
-            "p95": 46,
-            "p99": 32.9
+            "p50": 95,
+            "p75": 64,
+            "p90": 48,
+            "p95": 41,
+            "p99": 30
           }
         },
         {
@@ -4077,14 +4098,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "65c23e19-6e6b-4882-9399-5891175e03b0",
-          "cacheHitRate": 0.9533461822928835,
+          "cacheHitRate": 0.847928708521625,
           "streamCancellation": false,
           "throughput": {
-            "p50": 85,
-            "p75": 68,
-            "p90": 45.2,
-            "p95": 39.2,
-            "p99": 27.11
+            "p50": 103,
+            "p75": 85,
+            "p90": 57,
+            "p95": 45,
+            "p99": 26
           }
         },
         {
@@ -4100,14 +4121,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "2327dc5f-daf6-4106-b4bd-0633037f93c7",
-          "cacheHitRate": 0.9298691589589437,
+          "cacheHitRate": 0.9171227072092722,
           "streamCancellation": true,
           "throughput": {
-            "p50": 44,
-            "p75": 36,
-            "p90": 29,
-            "p95": 20,
-            "p99": 6
+            "p50": 46,
+            "p75": 39,
+            "p90": 32,
+            "p95": 26,
+            "p99": 17
           }
         },
         {
@@ -4123,14 +4144,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "ebc840ab-8c6a-4b8f-96cd-82b3fb2694c9",
-          "cacheHitRate": 0.9226277197096655,
+          "cacheHitRate": 0.8651079118621934,
           "streamCancellation": false,
           "throughput": {
-            "p50": 91,
-            "p75": 52,
+            "p50": 95,
+            "p75": 51,
             "p90": 35,
-            "p95": 27.8,
-            "p99": 10
+            "p95": 28,
+            "p99": 14.96
           }
         },
         {
@@ -4146,14 +4167,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "f5726dff-29bd-4045-a059-f63ad113e103",
-          "cacheHitRate": 0.9081053638698702,
+          "cacheHitRate": 0.8464987093514157,
           "streamCancellation": true,
           "throughput": {
-            "p50": 78,
-            "p75": 52.5,
-            "p90": 37,
-            "p95": 29,
-            "p99": 15
+            "p50": 97,
+            "p75": 61,
+            "p90": 41,
+            "p95": 33,
+            "p99": 18
           }
         },
         {
@@ -4169,14 +4190,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "42406f15-f64c-4bae-95b7-d03877cfff58",
-          "cacheHitRate": 0.9195943261633075,
+          "cacheHitRate": 0.9130179301779034,
           "streamCancellation": true,
           "throughput": {
-            "p50": 124,
-            "p75": 84,
-            "p90": 46,
-            "p95": 33,
-            "p99": 18
+            "p50": 129,
+            "p75": 94,
+            "p90": 55,
+            "p95": 40,
+            "p99": 20
           }
         },
         {
@@ -4192,14 +4213,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "753f440c-69e2-44ec-8919-e0699d3d81ef",
-          "cacheHitRate": 0.9290923245206086,
+          "cacheHitRate": 0.9333873349782068,
           "streamCancellation": true,
           "throughput": {
-            "p50": 45,
+            "p50": 49,
             "p75": 40,
-            "p90": 33,
-            "p95": 30,
-            "p99": 19
+            "p90": 35,
+            "p95": 31,
+            "p99": 20.57
           }
         },
         {
@@ -4215,13 +4236,13 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "logs",
           "endpointId": "a3fafaac-f097-4ef1-86b3-842854dad5c6",
-          "cacheHitRate": 0.8696989146996885,
+          "cacheHitRate": 0.8760562739314326,
           "streamCancellation": true,
           "throughput": {
-            "p50": 31,
-            "p75": 23,
-            "p90": 17.6,
-            "p95": 13,
+            "p50": 30,
+            "p75": 25,
+            "p90": 21,
+            "p95": 17,
             "p99": 9
           }
         },
@@ -4238,14 +4259,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "712e92eb-deda-4b89-9124-128af11f1f9b",
-          "cacheHitRate": 0.9169986068182888,
+          "cacheHitRate": 0.8326646832865351,
           "streamCancellation": true,
           "throughput": {
-            "p50": 83,
-            "p75": 56,
-            "p90": 40,
-            "p95": 32,
-            "p99": 22
+            "p50": 122,
+            "p75": 89,
+            "p90": 66.4,
+            "p95": 52.6,
+            "p99": 30.32
           }
         },
         {
@@ -4261,14 +4282,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "aa4952b2-82c8-4903-bb9b-3d6dfb69ce11",
-          "cacheHitRate": 0.7152342710921651,
+          "cacheHitRate": 0.7972248724174885,
           "streamCancellation": false,
           "throughput": {
-            "p50": 33,
-            "p75": 23,
-            "p90": 17,
-            "p95": 15,
-            "p99": 11.15
+            "p50": 38,
+            "p75": 34,
+            "p90": 26.7,
+            "p95": 22,
+            "p99": 12.74
           }
         },
         {
@@ -4284,14 +4305,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "f7540d30-333c-460f-b45a-78c5421cdcc6",
-          "cacheHitRate": 0.925833945965508,
+          "cacheHitRate": 0.88717338590949,
           "streamCancellation": true,
           "throughput": {
-            "p50": 78,
-            "p75": 65,
-            "p90": 51.6,
-            "p95": 43,
-            "p99": 25
+            "p50": 70,
+            "p75": 60,
+            "p90": 46,
+            "p95": 34,
+            "p99": 20
           }
         },
         {
@@ -4307,14 +4328,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "4889efe8-e336-4e5f-896c-b1d06cb65657",
-          "cacheHitRate": 0.944657502065206,
+          "cacheHitRate": 0.9312299591430742,
           "streamCancellation": true,
           "throughput": {
-            "p50": 117,
-            "p75": 89,
-            "p90": 58,
-            "p95": 37.9,
-            "p99": 12.58
+            "p50": 100,
+            "p75": 65,
+            "p90": 38,
+            "p95": 24.7,
+            "p99": 8
           }
         },
         {
@@ -4330,14 +4351,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "ff212546-d734-444e-807e-119081f55d7b",
-          "cacheHitRate": 0.9362932666685932,
+          "cacheHitRate": 0.9076740113012229,
           "streamCancellation": true,
           "throughput": {
-            "p50": 107,
-            "p75": 76,
-            "p90": 46,
-            "p95": 27,
-            "p99": 9.8
+            "p50": 110,
+            "p75": 72,
+            "p90": 43,
+            "p95": 29,
+            "p99": 12
           }
         },
         {
@@ -4353,14 +4374,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "028de55e-30d1-4574-b655-9239cb1329e6",
-          "cacheHitRate": 0.9287841452944429,
+          "cacheHitRate": 0.7467629081075623,
           "streamCancellation": false,
           "throughput": {
-            "p50": 46,
-            "p75": 29,
-            "p90": 19,
-            "p95": 16,
-            "p99": 4
+            "p50": 80.5,
+            "p75": 22.25,
+            "p90": 9.2,
+            "p95": 3,
+            "p99": 2.61
           },
           "write": 5
         },
@@ -4377,14 +4398,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "logs",
           "endpointId": "da2df19f-c004-433f-a41f-2c6ecd346f5e",
-          "cacheHitRate": 0.8722521953423485,
+          "cacheHitRate": 0.932040659485465,
           "streamCancellation": true,
           "throughput": {
-            "p50": 62,
-            "p75": 42,
-            "p90": 27.6,
-            "p95": 22,
-            "p99": 13.8
+            "p50": 49,
+            "p75": 37,
+            "p90": 26,
+            "p95": 22.1,
+            "p99": 17
           }
         },
         {
@@ -4396,18 +4417,18 @@ window.OPEN_MODEL_DATA = {
             0.22,
             22
           ],
-          "status": 0,
+          "status": -5,
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "5e042a92-6830-4507-84a4-9e1c6f113b90",
-          "cacheHitRate": 0.9693726554940061,
+          "cacheHitRate": 0.9967321152889379,
           "streamCancellation": false,
           "throughput": {
-            "p50": 78,
-            "p75": 52,
-            "p90": 33,
-            "p95": 21,
-            "p99": 6.38
+            "p50": 82,
+            "p75": 76,
+            "p90": 69,
+            "p95": 47.95,
+            "p99": 21.79
           },
           "write": 5.5
         },
@@ -4424,45 +4445,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "5eda388a-b3d8-4675-b373-f29d82e6d6f8",
-          "cacheHitRate": 0.9393427699743893,
+          "cacheHitRate": 0.9205476349457608,
           "streamCancellation": false,
           "throughput": {
-            "p50": 55,
-            "p75": 32,
-            "p90": 19,
-            "p95": 13.55,
-            "p99": 9.11
-          }
-        }
-      ]
-    },
-    {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "name": "Nemotron 3 Ultra (free)",
-      "rank": 7,
-      "volume": "4.31T",
-      "endpoints": [
-        {
-          "provider": "Nvidia",
-          "tag": "nvidia",
-          "tier": null,
-          "rates": [
-            0,
-            null,
-            0
-          ],
-          "status": 0,
-          "quantization": "unknown",
-          "privacy": "train",
-          "endpointId": "72416acd-887a-4940-9ccc-1f22d9e17dbc",
-          "cacheHitRate": 0.8971142149678001,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 58,
-            "p75": 41,
-            "p90": 28,
-            "p95": 22,
-            "p99": 10
+            "p50": 70,
+            "p75": 59,
+            "p90": 42.2,
+            "p95": 33,
+            "p99": 27.04
           }
         }
       ]
@@ -4470,9 +4460,32 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "z-ai/glm-5.3",
       "name": "GLM 5.3",
-      "rank": 8,
-      "volume": "4.29T",
+      "rank": 7,
+      "volume": "4.37T",
       "endpoints": [
+        {
+          "provider": "Relace",
+          "tag": "relace/fp4",
+          "tier": null,
+          "rates": [
+            0.0698,
+            0.0703,
+            1.32
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "f9ad8b7a-d7b2-430d-a4e3-ae523c91c6a5",
+          "cacheHitRate": 0.9088895107213529,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 110,
+            "p75": 80,
+            "p90": 65,
+            "p95": 57,
+            "p99": 41
+          }
+        },
         {
           "provider": "Wafer",
           "tag": "wafer/us",
@@ -4486,37 +4499,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "a809e106-5f12-4333-ab6b-64d1e4f1d76a",
-          "cacheHitRate": 0.9207426005664889,
+          "cacheHitRate": 0.9258155047816466,
           "streamCancellation": true,
           "throughput": {
-            "p50": 108,
-            "p75": 82,
-            "p90": 63,
-            "p95": 53,
-            "p99": 33
-          }
-        },
-        {
-          "provider": "Relace",
-          "tag": "relace/fp4",
-          "tier": null,
-          "rates": [
-            0.0703,
-            0.0703,
-            4.3843
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "f9ad8b7a-d7b2-430d-a4e3-ae523c91c6a5",
-          "cacheHitRate": 0.9127659814447014,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 105,
-            "p75": 78,
-            "p90": 65,
-            "p95": 58,
-            "p99": 46
+            "p50": 140,
+            "p75": 109,
+            "p90": 83,
+            "p95": 65,
+            "p99": 28
           }
         },
         {
@@ -4532,14 +4522,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "1061ce74-29d3-48aa-9023-6cd65a1f4fef",
-          "cacheHitRate": 0.9113168094893668,
+          "cacheHitRate": 0.9314403984858728,
           "streamCancellation": true,
           "throughput": {
-            "p50": 78,
-            "p75": 58,
-            "p90": 43,
-            "p95": 34,
-            "p99": 18
+            "p50": 91,
+            "p75": 68,
+            "p90": 48,
+            "p95": 36,
+            "p99": 14.91
           }
         },
         {
@@ -4555,14 +4545,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "11786268-f727-4553-928a-5b0d8033b513",
-          "cacheHitRate": 0.9521758217959392,
+          "cacheHitRate": 0.9605701174177694,
           "streamCancellation": true,
           "throughput": {
-            "p50": 82,
-            "p75": 63,
-            "p90": 48,
+            "p50": 93,
+            "p75": 70,
+            "p90": 50,
             "p95": 38,
-            "p99": 17
+            "p99": 14
           }
         },
         {
@@ -4578,14 +4568,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "fdba52ce-2d94-467b-91c6-a331910f8c27",
-          "cacheHitRate": 0.9293156766115462,
+          "cacheHitRate": 0.9400712822203483,
           "streamCancellation": true,
           "throughput": {
-            "p50": 91,
-            "p75": 74,
-            "p90": 59,
-            "p95": 50,
-            "p99": 34
+            "p50": 136,
+            "p75": 108,
+            "p90": 86,
+            "p95": 73,
+            "p99": 41
           }
         },
         {
@@ -4601,14 +4591,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "21452c02-0c70-4fcc-8e93-73f1eeab8f52",
-          "cacheHitRate": 0.7776045103105169,
+          "cacheHitRate": 0.8245172129110866,
           "streamCancellation": true,
           "throughput": {
             "p50": 100,
-            "p75": 72,
-            "p90": 52,
-            "p95": 45,
-            "p99": 30
+            "p75": 74,
+            "p90": 54,
+            "p95": 43,
+            "p99": 29.28
           }
         },
         {
@@ -4624,14 +4614,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "4c23bc82-64b0-4e34-a7d5-9af1e5331dc6",
-          "cacheHitRate": 0.7735698908093284,
+          "cacheHitRate": 0.8812540265278397,
           "streamCancellation": true,
           "throughput": {
-            "p50": 85.5,
-            "p75": 61.25,
-            "p90": 44.7,
-            "p95": 34.85,
-            "p99": 23
+            "p50": 50,
+            "p75": 35,
+            "p90": 19.4,
+            "p95": 11.2,
+            "p99": 7
           }
         },
         {
@@ -4647,14 +4637,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "c478ed38-0e42-4666-a9fd-e6362d9766da",
-          "cacheHitRate": 0.9247855862232816,
+          "cacheHitRate": 0.9314062150308828,
           "streamCancellation": true,
           "throughput": {
-            "p50": 85,
-            "p75": 68,
-            "p90": 52,
-            "p95": 41,
-            "p99": 28
+            "p50": 96,
+            "p75": 71,
+            "p90": 45,
+            "p95": 34,
+            "p99": 19.83
           }
         },
         {
@@ -4670,14 +4660,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "a243c90a-4976-4c24-81cb-0370f9232eb3",
-          "cacheHitRate": 0.9573837474491312,
+          "cacheHitRate": 0.9241641067975943,
           "streamCancellation": true,
           "throughput": {
-            "p50": 80,
-            "p75": 50,
-            "p90": 33,
-            "p95": 25,
-            "p99": 15
+            "p50": 72,
+            "p75": 40,
+            "p90": 26,
+            "p95": 20,
+            "p99": 13
           }
         },
         {
@@ -4693,14 +4683,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "4d67d501-6f88-4519-b572-320d1e451f9d",
-          "cacheHitRate": 0.9564224350279645,
+          "cacheHitRate": 0.9643583344274888,
           "streamCancellation": false,
           "throughput": {
-            "p50": 140,
-            "p75": 112,
-            "p90": 84,
-            "p95": 67,
-            "p99": 43.99
+            "p50": 175,
+            "p75": 109,
+            "p90": 61,
+            "p95": 48.8,
+            "p99": 33
           }
         },
         {
@@ -4716,14 +4706,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "b711bea7-3994-4935-873d-fb845bd40c00",
-          "cacheHitRate": 0.771032050057992,
+          "cacheHitRate": 0.9010931760142271,
           "streamCancellation": true,
           "throughput": {
-            "p50": 76,
-            "p75": 58,
-            "p90": 44.6,
-            "p95": 32.8,
-            "p99": 12
+            "p50": 64,
+            "p75": 46,
+            "p90": 28,
+            "p95": 20,
+            "p99": 8
           }
         },
         {
@@ -4739,14 +4729,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "8e3f9342-ac3d-4b19-91d5-054c580ee622",
-          "cacheHitRate": 0.9805163796871068,
+          "cacheHitRate": 0.7980819766517168,
           "streamCancellation": false,
           "throughput": {
-            "p50": 73,
-            "p75": 62,
-            "p90": 55,
-            "p95": 52,
-            "p99": 45
+            "p50": 72,
+            "p75": 61,
+            "p90": 50,
+            "p95": 44,
+            "p99": 33
           }
         },
         {
@@ -4762,14 +4752,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "27282490-4d6e-49c8-98d5-8f2263cd117f",
-          "cacheHitRate": 0.8881327828174034,
+          "cacheHitRate": 0.929939984606851,
           "streamCancellation": false,
           "throughput": {
-            "p50": 104,
-            "p75": 72,
-            "p90": 53,
-            "p95": 38,
-            "p99": 20
+            "p50": 134,
+            "p75": 94,
+            "p90": 73,
+            "p95": 63,
+            "p99": 37
           }
         },
         {
@@ -4785,14 +4775,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "dfbc5aac-4913-4e88-94c1-94af625aadf9",
-          "cacheHitRate": 0.9304109584844308,
+          "cacheHitRate": 0.9132106424535215,
           "streamCancellation": true,
           "throughput": {
-            "p50": 71,
-            "p75": 58,
-            "p90": 50,
-            "p95": 44,
-            "p99": 27.69
+            "p50": 78,
+            "p75": 61,
+            "p90": 47,
+            "p95": 40,
+            "p99": 21.81
           }
         },
         {
@@ -4808,14 +4798,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "7d50c92d-ca51-47f3-8466-74d82615076d",
-          "cacheHitRate": 0.9102369972863262,
+          "cacheHitRate": 0.7749853689225122,
           "streamCancellation": false,
           "throughput": {
-            "p50": 59,
-            "p75": 51,
-            "p90": 41,
-            "p95": 36.2,
-            "p99": 18.88
+            "p50": 62,
+            "p75": 53,
+            "p90": 35.6,
+            "p95": 30,
+            "p99": 17.46
           }
         },
         {
@@ -4831,14 +4821,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "79b19118-e3b3-4aec-b090-f6d4777769f6",
-          "cacheHitRate": 0.9743468832728159,
+          "cacheHitRate": 0.9371958252256052,
           "streamCancellation": true,
           "throughput": {
-            "p50": 17,
-            "p75": 6,
-            "p90": 2,
-            "p95": 1,
-            "p99": 1
+            "p50": 112,
+            "p75": 86,
+            "p90": 61,
+            "p95": 47,
+            "p99": 29
           }
         },
         {
@@ -4854,14 +4844,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "eea1d0f0-237b-4394-8900-e315d9af363e",
-          "cacheHitRate": 0.8859678728876482,
+          "cacheHitRate": 0.9712973130810494,
           "streamCancellation": true,
           "throughput": {
-            "p50": 88,
-            "p75": 68,
-            "p90": 52,
-            "p95": 46,
-            "p99": 26.05
+            "p50": 101,
+            "p75": 75,
+            "p90": 52.7,
+            "p95": 44,
+            "p99": 30
           }
         },
         {
@@ -4873,18 +4863,18 @@ window.OPEN_MODEL_DATA = {
             0.19,
             3
           ],
-          "status": -5,
+          "status": 0,
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "134f37a4-eff5-4253-a848-c47799458db7",
-          "cacheHitRate": 0.8675183643829796,
+          "cacheHitRate": 0.9142549590255254,
           "streamCancellation": true,
           "throughput": {
-            "p50": 25,
-            "p75": 14,
-            "p90": 9,
-            "p95": 4,
-            "p99": 3
+            "p50": 138,
+            "p75": 96,
+            "p90": 73,
+            "p95": 62,
+            "p99": 37
           }
         },
         {
@@ -4900,6 +4890,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "8f1461f3-3ed1-444e-998d-b5c43a5c5ae7",
+          "cacheHitRate": 0,
           "streamCancellation": true
         },
         {
@@ -4915,14 +4906,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "e4f4a133-62d8-426f-b516-918e876954b6",
-          "cacheHitRate": 0.17181220454860416,
+          "cacheHitRate": 0.8610739899736641,
           "streamCancellation": false,
           "throughput": {
-            "p50": 76,
-            "p75": 58,
-            "p90": 45,
-            "p95": 38,
-            "p99": 18.91
+            "p50": 88,
+            "p75": 63,
+            "p90": 47,
+            "p95": 36.85,
+            "p99": 15
           }
         },
         {
@@ -4938,14 +4929,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "09738197-8512-443b-bdda-03cfddd58fb9",
-          "cacheHitRate": 0.9233152882325071,
+          "cacheHitRate": 0.9411558430244449,
           "streamCancellation": true,
           "throughput": {
-            "p50": 109,
-            "p75": 81,
-            "p90": 62,
-            "p95": 51,
-            "p99": 30
+            "p50": 120,
+            "p75": 91,
+            "p90": 73,
+            "p95": 61,
+            "p99": 37
           }
         },
         {
@@ -4954,44 +4945,21 @@ window.OPEN_MODEL_DATA = {
           "tier": null,
           "rates": [
             1,
-            0.1295,
-            3.5
+            0.1308,
+            3.4
           ],
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "fcd269ed-cf26-4492-a7de-57bb66d6b3ea",
-          "cacheHitRate": 0.9516766569817505,
+          "cacheHitRate": 0.9475120268182842,
           "streamCancellation": false,
           "throughput": {
-            "p50": 100,
-            "p75": 70,
-            "p90": 41,
-            "p95": 23,
-            "p99": 9
-          }
-        },
-        {
-          "provider": "Morph",
-          "tag": "morph/fp8",
-          "tier": null,
-          "rates": [
-            1.014,
-            0.205,
-            4.732
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "dd64dfe2-61e9-437b-bc86-c0755f48d630",
-          "cacheHitRate": 0.9034586085246821,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 82,
-            "p75": 62,
-            "p90": 44,
-            "p95": 34,
-            "p99": 20
+            "p50": 108.5,
+            "p75": 79,
+            "p90": 53,
+            "p95": 35,
+            "p99": 12
           }
         },
         {
@@ -5022,14 +4990,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "508f732f-12b5-4398-a704-9fcd1b855fd5",
-          "cacheHitRate": 0.8881233439167533,
+          "cacheHitRate": 0.9438483727345662,
           "streamCancellation": false,
           "throughput": {
-            "p50": 94,
-            "p75": 80,
-            "p90": 68,
-            "p95": 59,
-            "p99": 46
+            "p50": 124,
+            "p75": 85,
+            "p90": 63,
+            "p95": 51,
+            "p99": 26
           }
         },
         {
@@ -5045,14 +5013,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "d99be598-65f7-4ff0-9c18-92be7290f06e",
-          "cacheHitRate": 0.4669798755153074,
+          "cacheHitRate": 0.5081272068864914,
           "streamCancellation": true,
           "throughput": {
-            "p50": 48,
-            "p75": 39,
-            "p90": 32,
-            "p95": 27,
-            "p99": 18
+            "p50": 42,
+            "p75": 33,
+            "p90": 27,
+            "p95": 23,
+            "p99": 17
           }
         },
         {
@@ -5068,14 +5036,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "726a4847-fff4-47e6-926d-f0ad8c970f9c",
-          "cacheHitRate": 0.7345074063401363,
+          "cacheHitRate": 0.952037460305779,
           "streamCancellation": false,
           "throughput": {
-            "p50": 54,
-            "p75": 42,
-            "p90": 35,
-            "p95": 32,
-            "p99": 23
+            "p50": 61,
+            "p75": 39,
+            "p90": 26,
+            "p95": 19,
+            "p99": 12.6
           }
         },
         {
@@ -5091,14 +5059,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "23dcedc3-0ac4-4aa3-b70a-673c020ff7ce",
-          "cacheHitRate": 0.8278838025737129,
+          "cacheHitRate": 0.8954598194887131,
           "streamCancellation": true,
           "throughput": {
-            "p50": 64,
-            "p75": 57,
-            "p90": 49,
-            "p95": 43.25,
-            "p99": 36
+            "p50": 95,
+            "p75": 61,
+            "p90": 53,
+            "p95": 50,
+            "p99": 44
           }
         },
         {
@@ -5114,14 +5082,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "235a0f49-0546-4324-a5f1-e4f21d824302",
-          "cacheHitRate": 0.5943221902377847,
+          "cacheHitRate": 0.749429504619715,
           "streamCancellation": true,
           "throughput": {
-            "p50": 102,
-            "p75": 87,
-            "p90": 74,
-            "p95": 62.25,
-            "p99": 40.45
+            "p50": 94,
+            "p75": 80,
+            "p90": 64,
+            "p95": 52.6,
+            "p99": 33
           }
         },
         {
@@ -5137,14 +5105,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "07c1449f-f75e-41c9-8a0b-7276fbf332cc",
-          "cacheHitRate": 0.9284745254632756,
+          "cacheHitRate": 0.9255921513515586,
           "streamCancellation": false,
           "throughput": {
-            "p50": 112,
-            "p75": 90,
-            "p90": 72,
-            "p95": 57,
-            "p99": 29
+            "p50": 123,
+            "p75": 95,
+            "p90": 78.4,
+            "p95": 68,
+            "p99": 34.64
           }
         },
         {
@@ -5160,14 +5128,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "b285f84b-c9d4-4afa-9eda-031f3ac350a0",
-          "cacheHitRate": 0.8435471959877572,
+          "cacheHitRate": 0.6408829347724732,
           "streamCancellation": true,
           "throughput": {
-            "p50": 71,
-            "p75": 51,
-            "p90": 33,
-            "p95": 22,
-            "p99": 7
+            "p50": 70,
+            "p75": 47,
+            "p90": 27,
+            "p95": 17,
+            "p99": 6.93
           }
         },
         {
@@ -5183,14 +5151,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "7597ff18-b922-4a8b-afdf-1cfe97d986e3",
-          "cacheHitRate": 0.8190027838294237,
+          "cacheHitRate": 0.7700420802051375,
           "streamCancellation": false,
           "throughput": {
-            "p50": 42,
-            "p75": 24,
-            "p90": 12,
-            "p95": 8,
-            "p99": 4
+            "p50": 50.5,
+            "p75": 33,
+            "p90": 22,
+            "p95": 16,
+            "p99": 12
           }
         },
         {
@@ -5206,14 +5174,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "0efcf3da-b4cd-4f92-9ab9-e1fe3d666108",
-          "cacheHitRate": 0.8873296611289486,
+          "cacheHitRate": 0.9804474000312539,
           "streamCancellation": false,
           "throughput": {
-            "p50": 104,
-            "p75": 71,
-            "p90": 48,
-            "p95": 33,
-            "p99": 16
+            "p50": 57,
+            "p75": 32,
+            "p90": 15,
+            "p95": 8,
+            "p99": 4
           }
         },
         {
@@ -5229,14 +5197,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "5e1c1e2e-7a35-4a5a-b406-0a68a100a4b8",
-          "cacheHitRate": 0.8985934657155484,
+          "cacheHitRate": 0.9330830141905435,
           "streamCancellation": true,
           "throughput": {
-            "p50": 104,
-            "p75": 77,
-            "p90": 55.7,
-            "p95": 41,
-            "p99": 27
+            "p50": 128,
+            "p75": 89,
+            "p90": 64.2,
+            "p95": 45,
+            "p99": 28
           }
         },
         {
@@ -5252,14 +5220,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "90ba1d03-97d5-468d-b44c-f8c99e015583",
-          "cacheHitRate": 0.6839591053172016,
+          "cacheHitRate": 0.8883972467483349,
           "streamCancellation": true,
           "throughput": {
-            "p50": 199,
-            "p75": 128,
-            "p90": 62,
-            "p95": 35,
-            "p99": 12.6
+            "p50": 92,
+            "p75": 64,
+            "p90": 42,
+            "p95": 31,
+            "p99": 13
           }
         },
         {
@@ -5275,14 +5243,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "647ef611-8c3c-4ceb-80e3-1ced53f97444",
-          "cacheHitRate": 0.9719814339163025,
+          "cacheHitRate": 0.9503426530804475,
           "streamCancellation": true,
           "throughput": {
-            "p50": 129.5,
-            "p75": 91,
-            "p90": 77,
-            "p95": 69,
-            "p99": 39
+            "p50": 134,
+            "p75": 92,
+            "p90": 72,
+            "p95": 57,
+            "p99": 29.52
           }
         },
         {
@@ -5298,14 +5266,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "14352c48-92c0-4e0f-b73a-dcafd16057bf",
-          "cacheHitRate": 0.7792078887174567,
+          "cacheHitRate": 0.9010513634152649,
           "streamCancellation": true,
           "throughput": {
-            "p50": 119,
-            "p75": 91,
-            "p90": 73,
-            "p95": 61,
-            "p99": 27.4
+            "p50": 155,
+            "p75": 105,
+            "p90": 71,
+            "p95": 56.7,
+            "p99": 32.94
           }
         },
         {
@@ -5321,14 +5289,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "0ed0cc5a-aec4-4f60-b0d5-baef3b6a87f4",
-          "cacheHitRate": 0.9746285363432352,
+          "cacheHitRate": 0.9291522128461264,
           "streamCancellation": true,
           "throughput": {
-            "p50": 112,
-            "p75": 93,
-            "p90": 79,
-            "p95": 71,
-            "p99": 54
+            "p50": 126,
+            "p75": 94,
+            "p90": 78,
+            "p95": 68,
+            "p99": 52.2
           }
         },
         {
@@ -5344,14 +5312,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "98b6133d-ac3d-4d5c-856f-593d9d5fbaa0",
-          "cacheHitRate": 0.9210452819052465,
+          "cacheHitRate": 0.9543303395673093,
           "streamCancellation": true,
           "throughput": {
-            "p50": 111,
-            "p75": 73,
-            "p90": 56,
+            "p50": 112,
+            "p75": 76,
+            "p90": 56.7,
             "p95": 45,
-            "p99": 30
+            "p99": 28.57
           }
         },
         {
@@ -5367,14 +5335,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "3f8e9e83-5afe-4d89-8b50-295596798350",
-          "cacheHitRate": 0.9315777820980261,
+          "cacheHitRate": 0.9398220556621402,
           "streamCancellation": true,
           "throughput": {
-            "p50": 90,
-            "p75": 61,
-            "p90": 47,
-            "p95": 40.25,
-            "p99": 28
+            "p50": 89,
+            "p75": 65,
+            "p90": 50,
+            "p95": 44,
+            "p99": 36.22
           }
         },
         {
@@ -5390,14 +5358,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "db975786-e7f6-4838-9e56-3e0b77f1bdc2",
-          "cacheHitRate": 0.9132514555154138,
+          "cacheHitRate": 0.8923370882663054,
           "streamCancellation": true,
           "throughput": {
-            "p50": 58,
-            "p75": 42,
-            "p90": 31,
-            "p95": 27,
-            "p99": 17
+            "p50": 82,
+            "p75": 63,
+            "p90": 45,
+            "p95": 36,
+            "p99": 19
           }
         },
         {
@@ -5413,14 +5381,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "f8fc284a-08a0-491d-8718-52afb19007aa",
-          "cacheHitRate": 0.9097599158084352,
+          "cacheHitRate": 0.9011738057606199,
           "streamCancellation": true,
           "throughput": {
-            "p50": 110,
-            "p75": 86,
-            "p90": 68,
-            "p95": 57,
-            "p99": 25
+            "p50": 146,
+            "p75": 114,
+            "p90": 89,
+            "p95": 76,
+            "p99": 54
           }
         },
         {
@@ -5436,14 +5404,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "8d1d52b9-bf8e-4537-965e-46eba83fd1de",
-          "cacheHitRate": 0.646015448174553,
+          "cacheHitRate": 0.8407533925221259,
           "streamCancellation": false,
           "throughput": {
-            "p50": 86,
-            "p75": 72,
-            "p90": 44.8,
-            "p95": 38.4,
-            "p99": 27.8
+            "p50": 61.5,
+            "p75": 34.25,
+            "p90": 17,
+            "p95": 9.05,
+            "p99": 3.41
           }
         },
         {
@@ -5459,14 +5427,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "72e21902-3a27-4603-80b4-8e498c436474",
-          "cacheHitRate": 0.9852762200110496,
+          "cacheHitRate": 0.9862838449674721,
           "streamCancellation": false,
           "throughput": {
-            "p50": 82,
-            "p75": 37,
-            "p90": 21.4,
-            "p95": 16,
-            "p99": 11.88
+            "p50": 145,
+            "p75": 83,
+            "p90": 49.2,
+            "p95": 34,
+            "p99": 16.12
           },
           "write": 2.1
         },
@@ -5483,14 +5451,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "49171932-b2e3-4df4-80f9-53eadd830db9",
-          "cacheHitRate": 0.8344053318961385,
+          "cacheHitRate": 0.9303118028039512,
           "streamCancellation": false,
           "throughput": {
-            "p50": 82,
-            "p75": 56.5,
-            "p90": 44.8,
-            "p95": 36,
-            "p99": 24.74
+            "p50": 83,
+            "p75": 41,
+            "p90": 25,
+            "p95": 20,
+            "p99": 12
           }
         },
         {
@@ -5506,14 +5474,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "75de0972-1f60-4b1c-b2f3-5d18113ed54d",
-          "cacheHitRate": 0.8794414988714162,
+          "cacheHitRate": 0.9448926346460237,
           "streamCancellation": true,
           "throughput": {
-            "p50": 133,
-            "p75": 97,
-            "p90": 82,
-            "p95": 76,
-            "p99": 67
+            "p50": 142,
+            "p75": 102,
+            "p90": 75.5,
+            "p95": 57.25,
+            "p99": 27.05
           }
         },
         {
@@ -5529,14 +5497,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "6525e7bb-8248-47fc-a3fd-ea750187fdf8",
-          "cacheHitRate": 0.9347455571123664,
+          "cacheHitRate": 0.9046506660230241,
           "streamCancellation": true,
           "throughput": {
-            "p50": 121.5,
-            "p75": 75.25,
-            "p90": 49,
-            "p95": 36.85,
-            "p99": 21.77
+            "p50": 96,
+            "p75": 49,
+            "p90": 33,
+            "p95": 26.6,
+            "p99": 15
           }
         },
         {
@@ -5552,14 +5520,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "ad891376-6279-4fcd-8ffe-e1407c9fdadc",
-          "cacheHitRate": 0.7899589966696826,
+          "cacheHitRate": 0.8256616782041359,
           "streamCancellation": true,
           "throughput": {
-            "p50": 98,
-            "p75": 82,
-            "p90": 66,
-            "p95": 63,
-            "p99": 51.3
+            "p50": 169,
+            "p75": 132,
+            "p90": 99,
+            "p95": 79,
+            "p99": 36.92
           }
         },
         {
@@ -5575,14 +5543,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "2389eed6-6f28-41ce-aa04-4633a4532648",
-          "cacheHitRate": 0.6174123495541366,
+          "cacheHitRate": 0.9163712704056196,
           "streamCancellation": true,
           "throughput": {
-            "p50": 118.5,
-            "p75": 52.75,
-            "p90": 28.7,
-            "p95": 21.35,
-            "p99": 14
+            "p50": 148,
+            "p75": 110,
+            "p90": 71,
+            "p95": 51,
+            "p99": 25
           }
         },
         {
@@ -5598,14 +5566,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "a8f798b5-02d2-4271-81cf-d44b073aeab0",
-          "cacheHitRate": 0.7385952365196327,
+          "cacheHitRate": 0.8345586888275769,
           "streamCancellation": true,
           "throughput": {
-            "p50": 208,
-            "p75": 101,
-            "p90": 59,
-            "p95": 46.9,
-            "p99": 25
+            "p50": 218,
+            "p75": 121.75,
+            "p90": 76,
+            "p95": 61,
+            "p99": 40
           }
         },
         {
@@ -5621,14 +5589,45 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "1d1b0387-30bf-4b5a-a438-c232ebfc6b2c",
-          "cacheHitRate": 0.8130131577949047,
+          "cacheHitRate": 0.8595530411746564,
           "streamCancellation": true,
           "throughput": {
-            "p50": 199,
-            "p75": 111.75,
-            "p90": 60,
-            "p95": 47.95,
-            "p99": 23.77
+            "p50": 125.5,
+            "p75": 89,
+            "p90": 64.7,
+            "p95": 55,
+            "p99": 42.02
+          }
+        }
+      ]
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "Nemotron 3 Ultra (free)",
+      "rank": 8,
+      "volume": "4.33T",
+      "endpoints": [
+        {
+          "provider": "Nvidia",
+          "tag": "nvidia",
+          "tier": null,
+          "rates": [
+            0,
+            null,
+            0
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "train",
+          "endpointId": "72416acd-887a-4940-9ccc-1f22d9e17dbc",
+          "cacheHitRate": 0.9043580403679895,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 36,
+            "p75": 27,
+            "p90": 19,
+            "p95": 15,
+            "p99": 6
           }
         }
       ]
@@ -5637,7 +5636,7 @@ window.OPEN_MODEL_DATA = {
       "id": "baidu/ernie-5.5-flash-preview:free",
       "name": "ERNIE-5.5-Flash-Preview (free)",
       "rank": 9,
-      "volume": "3.05T",
+      "volume": "2.97T",
       "endpoints": [
         {
           "provider": "Baidu",
@@ -5652,14 +5651,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "d8f1ef6c-9e39-443a-adb0-e5c9d716c9b1",
-          "cacheHitRate": 0.9075447021399338,
+          "cacheHitRate": 0.8770192822769853,
           "streamCancellation": true,
           "throughput": {
-            "p50": 113,
-            "p75": 60,
-            "p90": 36,
-            "p95": 28,
-            "p99": 16
+            "p50": 76,
+            "p75": 40,
+            "p90": 24,
+            "p95": 18,
+            "p99": 10
           }
         }
       ]
@@ -5668,31 +5667,8 @@ window.OPEN_MODEL_DATA = {
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek V4 Flash 0731",
       "rank": 10,
-      "volume": "2.73T",
+      "volume": "2.78T",
       "endpoints": [
-        {
-          "provider": "Baidu",
-          "tag": "baidu/fp8",
-          "tier": null,
-          "rates": [
-            0.04532,
-            0.001442,
-            0.13596
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "223c54e7-4db1-4098-980f-47741e7637ab",
-          "cacheHitRate": 0.8226930275810923,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 136,
-            "p75": 91,
-            "p90": 71,
-            "p95": 61,
-            "p99": 40
-          }
-        },
         {
           "provider": "Wafer",
           "tag": "wafer/us",
@@ -5706,14 +5682,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "7ff39bf4-2128-455b-b2b5-42e48371865e",
-          "cacheHitRate": 0.5852630545823959,
+          "cacheHitRate": 0.631228189265756,
           "streamCancellation": true,
           "throughput": {
-            "p50": 135.5,
-            "p75": 110,
-            "p90": 90,
-            "p95": 79,
-            "p99": 58.91
+            "p50": 111,
+            "p75": 89,
+            "p90": 73,
+            "p95": 64,
+            "p99": 46
           }
         },
         {
@@ -5744,14 +5720,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "c1980fff-0a72-4bce-8d62-a7d3fc582200",
-          "cacheHitRate": 0.44250561124025767,
+          "cacheHitRate": 0.4622258782266455,
           "streamCancellation": true,
           "throughput": {
-            "p50": 86,
-            "p75": 73,
-            "p90": 60,
-            "p95": 51,
-            "p99": 34
+            "p50": 57,
+            "p75": 40,
+            "p90": 24,
+            "p95": 19,
+            "p99": 13
           }
         },
         {
@@ -5767,37 +5743,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "57c1bfab-049c-4d6a-ab34-ac1007a6043b",
-          "cacheHitRate": 0.6210113990972659,
+          "cacheHitRate": 0.869654484756673,
           "streamCancellation": true,
           "throughput": {
-            "p50": 182,
-            "p75": 128,
-            "p90": 81,
-            "p95": 60,
-            "p99": 32.91
-          }
-        },
-        {
-          "provider": "StreamLake",
-          "tag": "streamlake/fp8",
-          "tier": null,
-          "rates": [
-            0.088,
-            0.0028,
-            0.264
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "d880a270-04ff-479c-b312-6246c0f985b0",
-          "cacheHitRate": 0.8908260720392297,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 61,
-            "p75": 46,
-            "p90": 35,
-            "p95": 29,
-            "p99": 17
+            "p50": 134,
+            "p75": 104,
+            "p90": 84,
+            "p95": 69.55,
+            "p99": 45
           }
         },
         {
@@ -5813,14 +5766,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "6adda83c-1b10-42e2-a4af-708cbc1a29f6",
-          "cacheHitRate": 0.6365046147353728,
+          "cacheHitRate": 0.5762753926274721,
           "streamCancellation": true,
           "throughput": {
-            "p50": 157,
-            "p75": 120,
-            "p90": 83,
-            "p95": 70,
-            "p99": 48
+            "p50": 79,
+            "p75": 54,
+            "p90": 36,
+            "p95": 27,
+            "p99": 16
           }
         },
         {
@@ -5836,14 +5789,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "8c159387-cf23-4595-970c-589478abda17",
-          "cacheHitRate": 0.7608712652002487,
+          "cacheHitRate": 0.7151230006798814,
           "streamCancellation": true,
           "throughput": {
-            "p50": 149,
-            "p75": 114,
-            "p90": 87,
-            "p95": 69,
-            "p99": 45
+            "p50": 129,
+            "p75": 97,
+            "p90": 72,
+            "p95": 56,
+            "p99": 23.91
           }
         },
         {
@@ -5859,14 +5812,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "cb029acf-a84f-4280-8103-909d269e1e5f",
-          "cacheHitRate": 0.8580192438614331,
+          "cacheHitRate": 0.8426340236713806,
           "streamCancellation": true,
           "throughput": {
-            "p50": 133,
-            "p75": 122,
-            "p90": 107,
-            "p95": 94,
-            "p99": 66.91
+            "p50": 145,
+            "p75": 103,
+            "p90": 70.1,
+            "p95": 55,
+            "p99": 33
           }
         },
         {
@@ -5882,14 +5835,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "4d5286fc-8f37-40c2-a518-e1ae100d45fc",
-          "cacheHitRate": 0.5201796333900653,
+          "cacheHitRate": 0.44316567586611444,
           "streamCancellation": true,
           "throughput": {
-            "p50": 186,
-            "p75": 151,
-            "p90": 112,
-            "p95": 97,
-            "p99": 75
+            "p50": 122,
+            "p75": 98,
+            "p90": 82,
+            "p95": 73,
+            "p99": 55
           }
         },
         {
@@ -5905,14 +5858,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "47a93b18-a9c6-485b-9a47-2afb6ca790dc",
-          "cacheHitRate": 0.48710992651170715,
+          "cacheHitRate": 0.5794020432146529,
           "streamCancellation": true,
           "throughput": {
-            "p50": 187,
-            "p75": 127.5,
-            "p90": 85,
-            "p95": 67,
-            "p99": 43
+            "p50": 123,
+            "p75": 81,
+            "p90": 53,
+            "p95": 41,
+            "p99": 25
           }
         },
         {
@@ -5928,14 +5881,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp32",
           "privacy": "private",
           "endpointId": "ceaae883-4cba-45dd-b986-5cd0e6bf06af",
-          "cacheHitRate": 0.46087527250093613,
+          "cacheHitRate": 0.5783639919894847,
           "streamCancellation": true,
           "throughput": {
-            "p50": 183,
-            "p75": 114.25,
-            "p90": 71.7,
-            "p95": 56,
-            "p99": 37
+            "p50": 105,
+            "p75": 63,
+            "p90": 42,
+            "p95": 33,
+            "p99": 21
           }
         },
         {
@@ -5951,14 +5904,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "f45eb809-95d6-4a0b-8b13-7f56a7b86375",
-          "cacheHitRate": 0.727808237989193,
+          "cacheHitRate": 0.7869156959231454,
           "streamCancellation": true,
           "throughput": {
-            "p50": 176,
-            "p75": 128,
-            "p90": 93,
-            "p95": 78,
-            "p99": 49
+            "p50": 157,
+            "p75": 109,
+            "p90": 75,
+            "p95": 58,
+            "p99": 33
           }
         },
         {
@@ -5974,14 +5927,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "cbfecbd7-9a18-45ea-bcd1-fabaa868db5c",
-          "cacheHitRate": 0.5807192441103382,
+          "cacheHitRate": 0.5892993222912505,
           "streamCancellation": true,
           "throughput": {
-            "p50": 78,
-            "p75": 69,
-            "p90": 60,
-            "p95": 50,
-            "p99": 38
+            "p50": 76,
+            "p75": 44,
+            "p90": 34,
+            "p95": 31,
+            "p99": 23
           }
         },
         {
@@ -5997,14 +5950,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "89e67dfe-8499-4a5c-a1eb-2baf0e8d63ee",
-          "cacheHitRate": 0.8699741756310608,
+          "cacheHitRate": 0.8080842338037719,
           "streamCancellation": false,
           "throughput": {
-            "p50": 152,
-            "p75": 102,
-            "p90": 64.5,
-            "p95": 39.25,
-            "p99": 20.9
+            "p50": 54,
+            "p75": 33,
+            "p90": 23,
+            "p95": 19,
+            "p99": 11
+          }
+        },
+        {
+          "provider": "StreamLake",
+          "tag": "streamlake/fp8",
+          "tier": null,
+          "rates": [
+            0.132,
+            0.0042,
+            0.396
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "d880a270-04ff-479c-b312-6246c0f985b0",
+          "cacheHitRate": 0.6677011275504611,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 53,
+            "p75": 45,
+            "p90": 36,
+            "p95": 31,
+            "p99": 20
           }
         },
         {
@@ -6020,14 +5996,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "7ab874b8-b7a6-4a68-ac06-8e5e47f85ac9",
-          "cacheHitRate": 0.8228380177878843,
+          "cacheHitRate": 0.7902678079268258,
           "streamCancellation": false,
           "throughput": {
-            "p50": 155,
-            "p75": 103,
-            "p90": 66,
-            "p95": 51,
-            "p99": 30
+            "p50": 122,
+            "p75": 89,
+            "p90": 61.1,
+            "p95": 48,
+            "p99": 24
           }
         },
         {
@@ -6043,14 +6019,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "3dc8bdba-8bee-42b8-9c9e-0d295c28e385",
-          "cacheHitRate": 0.2823706516542596,
+          "cacheHitRate": 0.40139763985584603,
           "streamCancellation": true,
           "throughput": {
-            "p50": 94,
-            "p75": 70,
-            "p90": 44,
-            "p95": 32,
-            "p99": 17
+            "p50": 83,
+            "p75": 57,
+            "p90": 31,
+            "p95": 20,
+            "p99": 11
           }
         },
         {
@@ -6066,14 +6042,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "7ea04f8c-6dd4-48b6-826a-6c36b3c5e631",
-          "cacheHitRate": 0.6739215239702998,
+          "cacheHitRate": 0.48251684739508266,
           "streamCancellation": true,
           "throughput": {
-            "p50": 51,
-            "p75": 44,
-            "p90": 38,
-            "p95": 36,
-            "p99": 26.51
+            "p50": 36,
+            "p75": 30,
+            "p90": 26,
+            "p95": 24,
+            "p99": 18
           }
         },
         {
@@ -6089,14 +6065,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "5c1818a9-3b96-4418-b539-c1a28648f14d",
-          "cacheHitRate": 0.6561329113940214,
+          "cacheHitRate": 0.6026446414516063,
           "streamCancellation": true,
           "throughput": {
-            "p50": 47.5,
-            "p75": 37,
-            "p90": 30.7,
-            "p95": 29,
-            "p99": 26.97
+            "p50": 36,
+            "p75": 28,
+            "p90": 24,
+            "p95": 20,
+            "p99": 15.65
           }
         },
         {
@@ -6112,14 +6088,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "9c83b6fb-0614-4d50-b30b-123a09ba354a",
-          "cacheHitRate": 0.6744906906699081,
+          "cacheHitRate": 0.4543766339296021,
           "streamCancellation": true,
           "throughput": {
-            "p50": 108,
-            "p75": 79,
-            "p90": 57,
-            "p95": 45,
-            "p99": 27
+            "p50": 67,
+            "p75": 49,
+            "p90": 35,
+            "p95": 28,
+            "p99": 20.6
           }
         },
         {
@@ -6131,18 +6107,18 @@ window.OPEN_MODEL_DATA = {
             0.028,
             0.66
           ],
-          "status": -2,
+          "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "e48f3cc5-cecd-4095-99e2-297f51f36d7b",
-          "cacheHitRate": 0.6334149052493919,
+          "cacheHitRate": 0.9120929094025065,
           "streamCancellation": false,
           "throughput": {
-            "p50": 30,
-            "p75": 21,
-            "p90": 14,
-            "p95": 13,
-            "p99": 8.6
+            "p50": 35,
+            "p75": 15,
+            "p90": 13,
+            "p95": 12,
+            "p99": 11
           }
         },
         {
@@ -6158,14 +6134,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "f098dac5-389b-4ba6-baa1-327d1c2f73a6",
-          "cacheHitRate": 0.9206079061232663,
+          "cacheHitRate": 0.8418861158809853,
           "streamCancellation": false,
           "throughput": {
-            "p50": 112,
-            "p75": 85.5,
-            "p90": 60.6,
-            "p95": 51.4,
-            "p99": 41.08
+            "p50": 121,
+            "p75": 88,
+            "p90": 66.3,
+            "p95": 55.15,
+            "p99": 24
           },
           "schedule": [
             {
@@ -6201,14 +6177,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "7c625951-5a90-46e0-a2ba-c14b9fda1bed",
-          "cacheHitRate": 0.48745941178828656,
+          "cacheHitRate": 0.8278756126795623,
           "streamCancellation": false,
           "throughput": {
-            "p50": 90.5,
-            "p75": 65,
-            "p90": 44,
-            "p95": 33.15,
-            "p99": 20.23
+            "p50": 123,
+            "p75": 89,
+            "p90": 65,
+            "p95": 47.8,
+            "p99": 27
           },
           "schedule": [
             {
@@ -6244,14 +6220,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "a50c19c5-10cf-488f-b9cc-10e88e429de1",
-          "cacheHitRate": 0.4447334672397277,
+          "cacheHitRate": 0.5616596761955291,
           "streamCancellation": true,
           "throughput": {
-            "p50": 65,
-            "p75": 55,
-            "p90": 47,
-            "p95": 42,
-            "p99": 34
+            "p50": 31,
+            "p75": 22,
+            "p90": 15,
+            "p95": 12,
+            "p99": 9
           }
         },
         {
@@ -6267,14 +6243,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "0e109a51-3bc0-4d63-bb6f-5ef2583dad5a",
-          "cacheHitRate": 0.2879806573579284,
+          "cacheHitRate": 0.5570402428395396,
           "streamCancellation": true,
           "throughput": {
-            "p50": 30,
-            "p75": 25,
-            "p90": 20,
-            "p95": 18.2,
-            "p99": 10.28
+            "p50": 47,
+            "p75": 33,
+            "p90": 24,
+            "p95": 15,
+            "p99": 7
+          }
+        },
+        {
+          "provider": "Baidu",
+          "tag": "baidu/fp8",
+          "tier": null,
+          "rates": [
+            0.44,
+            0.014,
+            1.32
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "223c54e7-4db1-4098-980f-47741e7637ab",
+          "cacheHitRate": 0.6786558649771015,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 67,
+            "p75": 49,
+            "p90": 38,
+            "p95": 33,
+            "p99": 24.27
           }
         }
       ]
@@ -6283,7 +6282,7 @@ window.OPEN_MODEL_DATA = {
       "id": "nvidia/nemotron-3.5-super-vl:free",
       "name": "Nemotron 3.5 Super VL (free)",
       "rank": 11,
-      "volume": "2.64T",
+      "volume": "2.56T",
       "endpoints": [
         {
           "provider": "Nvidia",
@@ -6298,14 +6297,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "endpointId": "ff554746-2f23-41b4-a264-94ee70f62cc3",
-          "cacheHitRate": 0.8815982201385769,
+          "cacheHitRate": 0.8885716932948478,
           "streamCancellation": true,
           "throughput": {
-            "p50": 125,
-            "p75": 82,
-            "p90": 50,
-            "p95": 36,
-            "p99": 18
+            "p50": 99,
+            "p75": 64,
+            "p90": 41,
+            "p95": 30,
+            "p99": 14
           }
         }
       ]
@@ -6314,75 +6313,29 @@ window.OPEN_MODEL_DATA = {
       "id": "deepseek/deepseek-v4-flash",
       "name": "DeepSeek V4 Flash 0423",
       "rank": 12,
-      "volume": "1.87T",
+      "volume": "1.84T",
       "endpoints": [
         {
           "provider": "Relace",
           "tag": "relace/fp4",
           "tier": null,
           "rates": [
-            0.0224,
-            0.0224,
+            0.05,
+            0.05,
             0.45
           ],
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "f967eede-84b1-45f9-8c98-50f4feb2d8a8",
-          "cacheHitRate": 0.7341358304999983,
+          "cacheHitRate": 0.7240392624746452,
           "streamCancellation": true,
           "throughput": {
-            "p50": 63,
-            "p75": 51,
-            "p90": 43,
-            "p95": 39,
-            "p99": 31
-          }
-        },
-        {
-          "provider": "Baidu",
-          "tag": "baidu/fp8",
-          "tier": null,
-          "rates": [
-            0.02366,
-            0.004732,
-            0.04732
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "fa22fe84-7ea9-49b0-a8eb-4d87ede9de31",
-          "cacheHitRate": 0.6387334844661209,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 87,
-            "p75": 72,
+            "p50": 169,
+            "p75": 99,
             "p90": 56,
-            "p95": 48,
-            "p99": 37
-          }
-        },
-        {
-          "provider": "StreamLake",
-          "tag": "streamlake/fp8",
-          "tier": null,
-          "rates": [
-            0.028,
-            0.0056,
-            0.056
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "13515b01-fed6-4afb-a382-ca3b4d7d7b8b",
-          "cacheHitRate": 0.6623140001304991,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 54,
-            "p75": 42,
-            "p90": 33,
-            "p95": 28,
-            "p99": 20
+            "p95": 43,
+            "p99": 24
           }
         },
         {
@@ -6394,18 +6347,18 @@ window.OPEN_MODEL_DATA = {
             0.014,
             0.14
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "6c87821c-5d00-4143-99dd-0aeeacf04b74",
-          "cacheHitRate": 0.6327348013725351,
+          "cacheHitRate": 0.3692270119368984,
           "streamCancellation": true,
           "throughput": {
-            "p50": 63,
-            "p75": 49,
-            "p90": 37,
-            "p95": 28,
-            "p99": 10
+            "p50": 70,
+            "p75": 48,
+            "p90": 28,
+            "p95": 18,
+            "p99": 7
           }
         },
         {
@@ -6417,18 +6370,41 @@ window.OPEN_MODEL_DATA = {
             0.0144,
             0.144
           ],
-          "status": 0,
+          "status": -5,
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "2aa0d47a-c862-4825-b5ae-647e6551bd80",
-          "cacheHitRate": 0.829185474889191,
+          "cacheHitRate": 0.6256226211005798,
           "streamCancellation": true,
           "throughput": {
-            "p50": 52,
-            "p75": 33,
-            "p90": 22.4,
-            "p95": 17.7,
-            "p99": 13.34
+            "p50": 23,
+            "p75": 15,
+            "p90": 11,
+            "p95": 7,
+            "p99": 4
+          }
+        },
+        {
+          "provider": "StreamLake",
+          "tag": "streamlake/fp8",
+          "tier": null,
+          "rates": [
+            0.0826,
+            0.01652,
+            0.1652
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "13515b01-fed6-4afb-a382-ca3b4d7d7b8b",
+          "cacheHitRate": 0.6934075840090109,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 62,
+            "p75": 46,
+            "p90": 35,
+            "p95": 28,
+            "p99": 15
           }
         },
         {
@@ -6444,14 +6420,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "934a69f9-bd54-474b-beca-24560f721e12",
-          "cacheHitRate": 0.5782407372997099,
+          "cacheHitRate": 0.5403268353878842,
           "streamCancellation": true,
           "throughput": {
-            "p50": 96,
-            "p75": 47,
-            "p90": 27,
-            "p95": 21,
-            "p99": 14
+            "p50": 26,
+            "p75": 19,
+            "p90": 14,
+            "p95": 12,
+            "p99": 8
           }
         },
         {
@@ -6467,14 +6443,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "0e1551d3-81dd-4460-8d20-2377c799e90a",
-          "cacheHitRate": 0.721017672018003,
+          "cacheHitRate": 0.7519522142654963,
           "streamCancellation": true,
           "throughput": {
-            "p50": 139,
-            "p75": 100,
-            "p90": 72,
-            "p95": 58,
-            "p99": 37
+            "p50": 132,
+            "p75": 103,
+            "p90": 82,
+            "p95": 70,
+            "p99": 48
           }
         },
         {
@@ -6490,14 +6466,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "e0ed4c27-3f53-4928-bbee-2948494ec1f0",
-          "cacheHitRate": 0.6323228373998496,
+          "cacheHitRate": 0.8709281267674744,
           "streamCancellation": false,
           "throughput": {
-            "p50": 119,
-            "p75": 108,
-            "p90": 94,
-            "p95": 74,
-            "p99": 46
+            "p50": 105,
+            "p75": 71,
+            "p90": 43,
+            "p95": 31,
+            "p99": 16
           }
         },
         {
@@ -6513,14 +6489,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "6f98ee37-bfe4-4953-94f5-4601905adabc",
-          "cacheHitRate": 0.466400903698011,
+          "cacheHitRate": 0.5995114028841468,
           "streamCancellation": true,
           "throughput": {
-            "p50": 78.5,
-            "p75": 40,
-            "p90": 24,
-            "p95": 19,
-            "p99": 13
+            "p50": 17,
+            "p75": 12,
+            "p90": 8,
+            "p95": 6,
+            "p99": 3
           }
         },
         {
@@ -6536,14 +6512,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "e9c6a329-3555-418b-8686-a3cb8e787237",
-          "cacheHitRate": 0.32330831395333076,
+          "cacheHitRate": 0.3555036590046192,
           "streamCancellation": true,
           "throughput": {
-            "p50": 57,
-            "p75": 33,
-            "p90": 21,
-            "p95": 16,
-            "p99": 11
+            "p50": 22,
+            "p75": 16,
+            "p90": 12,
+            "p95": 10,
+            "p99": 7
           }
         },
         {
@@ -6559,14 +6535,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "5609cd31-6dfa-4256-a82a-c6595f8b3526",
-          "cacheHitRate": 0.34591756163016574,
+          "cacheHitRate": 0.6983371799522418,
           "streamCancellation": true,
           "throughput": {
-            "p50": 61,
-            "p75": 41,
-            "p90": 31,
-            "p95": 26.5,
-            "p99": 15
+            "p50": 46,
+            "p75": 34,
+            "p90": 26,
+            "p95": 20,
+            "p99": 11
+          }
+        },
+        {
+          "provider": "Baidu",
+          "tag": "baidu/fp8",
+          "tier": null,
+          "rates": [
+            0.14,
+            0.028,
+            0.28
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "fa22fe84-7ea9-49b0-a8eb-4d87ede9de31",
+          "cacheHitRate": 0.35987501257674204,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 119,
+            "p75": 96,
+            "p90": 73,
+            "p95": 56.5,
+            "p99": 40
           }
         },
         {
@@ -6582,14 +6581,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "e0865465-6069-4c7b-af2b-cc4d8f7fc617",
-          "cacheHitRate": 0.39793877316692816,
+          "cacheHitRate": 0.34957984829063454,
           "streamCancellation": true,
           "throughput": {
-            "p50": 115.5,
-            "p75": 84,
-            "p90": 58,
-            "p95": 45,
-            "p99": 24
+            "p50": 106,
+            "p75": 79,
+            "p90": 55,
+            "p95": 44,
+            "p99": 26
           }
         },
         {
@@ -6605,14 +6604,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "98376df9-af44-4693-8fb9-bb83b6f33118",
-          "cacheHitRate": 0.1990575132497199,
+          "cacheHitRate": 0.5510366244116424,
           "streamCancellation": true,
           "throughput": {
-            "p50": 71,
-            "p75": 41,
-            "p90": 27,
-            "p95": 22.45,
-            "p99": 19
+            "p50": 26,
+            "p75": 18,
+            "p90": 14,
+            "p95": 12,
+            "p99": 8.48
           }
         },
         {
@@ -6624,95 +6623,18 @@ window.OPEN_MODEL_DATA = {
             0.031,
             0.56
           ],
-          "status": -5,
+          "status": 0,
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "f371f6c3-f895-4fed-be39-7549dec64dbd",
-          "cacheHitRate": 0.6788958248407557,
+          "cacheHitRate": 0.8182093984636668,
           "streamCancellation": true,
           "throughput": {
-            "p50": 17,
-            "p75": 10,
-            "p90": 7,
-            "p95": 6,
-            "p99": 5
-          }
-        }
-      ]
-    },
-    {
-      "id": "tencent/hy4",
-      "name": "Hy4",
-      "rank": 13,
-      "volume": "1.49T",
-      "endpoints": [
-        {
-          "provider": "Tencent",
-          "tag": "tencent/fp4",
-          "tier": null,
-          "rates": [
-            0.417,
-            0.021,
-            1.2505
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "logs",
-          "endpointId": "b5b076de-19fd-4e5c-adc2-2420a425969e",
-          "cacheHitRate": 0.9630071364627086,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 57,
-            "p75": 32,
-            "p90": 18,
-            "p95": 14,
-            "p99": 7
-          }
-        },
-        {
-          "provider": "DeepInfra",
-          "tag": "deepinfra/fp4",
-          "tier": null,
-          "rates": [
-            0.834,
-            0.042,
-            2.501
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "5a80a95d-eac2-4bd6-bc5d-8c7ea5447905",
-          "cacheHitRate": 0.9644957529472151,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 58,
-            "p75": 46,
-            "p90": 32,
-            "p95": 21,
-            "p99": 14.28
-          }
-        },
-        {
-          "provider": "Together",
-          "tag": "together",
-          "tier": null,
-          "rates": [
-            0.834,
-            0.042,
-            2.501
-          ],
-          "status": 0,
-          "quantization": "unknown",
-          "privacy": "private",
-          "endpointId": "93cee100-42d7-43b4-a5b8-ac51f44dafea",
-          "cacheHitRate": 0.9734143418872956,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 89,
-            "p75": 66,
-            "p90": 43,
-            "p95": 34,
-            "p99": 15
+            "p50": 59,
+            "p75": 41,
+            "p90": 29,
+            "p95": 22,
+            "p99": 13
           }
         }
       ]
@@ -6720,8 +6642,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "xiaomi/mimo-v2.6-flash",
       "name": "MiMo-V2.6-Flash",
-      "rank": 14,
-      "volume": "1.49T",
+      "rank": 13,
+      "volume": "1.5T",
       "endpoints": [
         {
           "provider": "Darkbloom",
@@ -6736,14 +6658,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "endpointId": "e4495a5b-36ee-45b8-be70-95af1fa34dc7",
-          "cacheHitRate": 0.05300296465887549,
+          "cacheHitRate": 0.18754298911078904,
           "streamCancellation": false,
           "throughput": {
-            "p50": 22,
+            "p50": 18,
             "p75": 13,
-            "p90": 8,
-            "p95": 6,
-            "p99": 3
+            "p90": 9,
+            "p95": 8,
+            "p99": 5
           }
         },
         {
@@ -6759,14 +6681,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "11acf9dd-150f-425d-a435-0a977e7c212a",
-          "cacheHitRate": 0.8499146520950464,
+          "cacheHitRate": 0.8295544635812466,
           "streamCancellation": true,
           "throughput": {
-            "p50": 90,
-            "p75": 47,
-            "p90": 15,
-            "p95": 8,
-            "p99": 4
+            "p50": 45,
+            "p75": 33,
+            "p90": 24,
+            "p95": 18,
+            "p99": 9
           }
         },
         {
@@ -6782,14 +6704,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "784c9d91-dce7-4a89-adc1-98960547e58e",
-          "cacheHitRate": 0.7287127079978263,
+          "cacheHitRate": 0.7371126622867096,
           "streamCancellation": true,
           "throughput": {
-            "p50": 123,
-            "p75": 71,
-            "p90": 32,
-            "p95": 20,
-            "p99": 8
+            "p50": 109,
+            "p75": 72,
+            "p90": 49,
+            "p95": 35,
+            "p99": 17
           }
         },
         {
@@ -6801,18 +6723,18 @@ window.OPEN_MODEL_DATA = {
             0.0028,
             0.28
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "5a4f83c9-eb01-4268-a607-eaf6d5ce435a",
-          "cacheHitRate": 0.9363279865876047,
+          "cacheHitRate": 0.9329904216775413,
           "streamCancellation": true,
           "throughput": {
-            "p50": 58,
-            "p75": 36,
-            "p90": 21,
-            "p95": 15,
-            "p99": 3
+            "p50": 46.5,
+            "p75": 27,
+            "p90": 17,
+            "p95": 11,
+            "p99": 6
           }
         },
         {
@@ -6828,14 +6750,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "8f1a1d4b-adc8-465f-860a-4dc2aad88765",
-          "cacheHitRate": 0.8873883867444614,
+          "cacheHitRate": 0.9087148940785862,
           "streamCancellation": true,
           "throughput": {
-            "p50": 84,
-            "p75": 47,
-            "p90": 23,
-            "p95": 15,
-            "p99": 8
+            "p50": 53,
+            "p75": 31,
+            "p90": 17,
+            "p95": 11,
+            "p99": 6
           }
         },
         {
@@ -6851,14 +6773,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "6f7ea660-c5e2-492e-8a39-ec254953b3ae",
-          "cacheHitRate": 0.9329493220285896,
+          "cacheHitRate": 0.9293887881589186,
           "streamCancellation": false,
           "throughput": {
-            "p50": 36,
-            "p75": 28,
-            "p90": 21,
-            "p95": 16,
-            "p99": 9
+            "p50": 28,
+            "p75": 22,
+            "p90": 15,
+            "p95": 12,
+            "p99": 6
           }
         },
         {
@@ -6870,18 +6792,18 @@ window.OPEN_MODEL_DATA = {
             0.03,
             0.48
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "db2974fc-c652-453b-a8b2-35e2d63de966",
-          "cacheHitRate": 0.3228493597976357,
+          "cacheHitRate": 0.689671359449943,
           "streamCancellation": true,
           "throughput": {
-            "p50": 179,
-            "p75": 97,
-            "p90": 56,
-            "p95": 33.3,
-            "p99": 12.64
+            "p50": 189,
+            "p75": 81.25,
+            "p90": 50.1,
+            "p95": 36,
+            "p99": 13
           }
         },
         {
@@ -6897,92 +6819,91 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "3331e09c-fd08-44fc-a81c-12142f4570ef",
-          "cacheHitRate": 0.7087607222221644,
+          "cacheHitRate": 0.9153931421020086,
           "streamCancellation": false,
           "throughput": {
-            "p50": 35,
-            "p75": 31.25,
-            "p90": 29,
-            "p95": 28,
-            "p99": 14.76
+            "p50": 28,
+            "p75": 22,
+            "p90": 18,
+            "p95": 17,
+            "p99": 12.25
           }
         }
       ]
     },
     {
-      "id": "qwen/qwen3.8-flash",
-      "name": "Qwen3.8 Flash",
-      "rank": 15,
-      "volume": "929B",
+      "id": "tencent/hy4",
+      "name": "Hy4",
+      "rank": 14,
+      "volume": "1.12T",
       "endpoints": [
         {
-          "provider": "Alibaba",
-          "tag": "alibaba/us-east-1",
+          "provider": "Tencent",
+          "tag": "tencent/fp4",
           "tier": null,
           "rates": [
-            0.15,
-            0.016,
-            0.47
+            0.417,
+            0.021,
+            1.2505
           ],
           "status": 0,
-          "quantization": "unknown",
+          "quantization": "fp4",
           "privacy": "logs",
-          "endpointId": "c00f8f3f-fcaf-4087-92b2-60d0b8402813",
-          "cacheHitRate": 0.8866870079564255,
+          "endpointId": "b5b076de-19fd-4e5c-adc2-2420a425969e",
+          "cacheHitRate": 0.9622910031456341,
           "streamCancellation": false,
           "throughput": {
-            "p50": 66,
-            "p75": 48,
-            "p90": 34,
-            "p95": 24,
-            "p99": 12
+            "p50": 44,
+            "p75": 26,
+            "p90": 14,
+            "p95": 9,
+            "p99": 4
           }
         },
         {
-          "provider": "Alibaba",
-          "tag": "alibaba",
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4",
           "tier": null,
           "rates": [
-            0.15,
-            0.016,
-            0.47
+            0.834,
+            0.042,
+            2.501
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "5a80a95d-eac2-4bd6-bc5d-8c7ea5447905",
+          "cacheHitRate": 0.9690246857979606,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 50,
+            "p75": 42,
+            "p90": 33,
+            "p95": 26,
+            "p99": 10
+          }
+        },
+        {
+          "provider": "Together",
+          "tag": "together",
+          "tier": null,
+          "rates": [
+            0.834,
+            0.042,
+            2.501
           ],
           "status": 0,
           "quantization": "unknown",
-          "privacy": "logs",
-          "endpointId": "84b1e4a7-5aed-4464-818f-1994f0b4ee18",
-          "cacheHitRate": 0.9106717850816204,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 79,
-            "p75": 62,
-            "p90": 47,
-            "p95": 39,
-            "p99": 23
-          },
-          "write": 0.2
-        },
-        {
-          "provider": "Featherless",
-          "tag": "featherless/fp8",
-          "tier": null,
-          "rates": [
-            0.15,
-            0.03,
-            0.5
-          ],
-          "status": 0,
-          "quantization": "fp8",
           "privacy": "private",
-          "endpointId": "8662cb53-8652-42d5-bb80-e47e590163b8",
-          "cacheHitRate": 0.8087967077160052,
+          "endpointId": "93cee100-42d7-43b4-a5b8-ac51f44dafea",
+          "cacheHitRate": 0.9627456959251202,
           "streamCancellation": true,
           "throughput": {
-            "p50": 28,
-            "p75": 24,
-            "p90": 19,
-            "p95": 15,
-            "p99": 5
+            "p50": 60,
+            "p75": 36,
+            "p90": 18,
+            "p95": 11,
+            "p99": 4
           }
         }
       ]
@@ -6990,8 +6911,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "z-ai/glm-5.2",
       "name": "GLM 5.2",
-      "rank": 16,
-      "volume": "926B",
+      "rank": 15,
+      "volume": "937B",
       "endpoints": [
         {
           "provider": "Relace",
@@ -7006,14 +6927,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "86222e91-4c6b-4fd6-823d-9e3de0b044fa",
-          "cacheHitRate": 0.6617419544471611,
+          "cacheHitRate": 0.6952612970252378,
           "streamCancellation": true,
           "throughput": {
-            "p50": 106,
-            "p75": 82,
-            "p90": 64,
-            "p95": 54.8,
-            "p99": 39.56
+            "p50": 62,
+            "p75": 50,
+            "p90": 38,
+            "p95": 30,
+            "p99": 19
           }
         },
         {
@@ -7029,37 +6950,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "109db0e9-3511-468c-9a73-a8128eed7137",
-          "cacheHitRate": 0.9092878032788427,
+          "cacheHitRate": 0.9024264690385683,
           "streamCancellation": true,
           "throughput": {
-            "p50": 163,
-            "p75": 123,
-            "p90": 86.1,
-            "p95": 63,
-            "p99": 29
-          }
-        },
-        {
-          "provider": "Baidu",
-          "tag": "baidu/fp8",
-          "tier": null,
-          "rates": [
-            0.189,
-            0.0351,
-            0.594
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "515ff417-d0f5-4455-9f58-b5a82be6d842",
-          "cacheHitRate": 0.835227882016236,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 57,
-            "p75": 52,
-            "p90": 44,
-            "p95": 37,
-            "p99": 21
+            "p50": 176,
+            "p75": 132,
+            "p90": 84,
+            "p95": 58,
+            "p99": 28
           }
         },
         {
@@ -7075,37 +6973,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "f63eff9a-3ae9-4bad-9303-ba1709491054",
-          "cacheHitRate": 0.8983838699965428,
+          "cacheHitRate": 0.8939589874704723,
           "streamCancellation": true,
           "throughput": {
-            "p50": 149,
-            "p75": 122.5,
-            "p90": 98.2,
-            "p95": 80.5,
-            "p99": 37.28
-          }
-        },
-        {
-          "provider": "StreamLake",
-          "tag": "streamlake/fp8",
-          "tier": null,
-          "rates": [
-            0.28,
-            0.052,
-            0.88
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "d3402db2-8df2-4611-8495-9c1c08ebc154",
-          "cacheHitRate": 0.9059745416006251,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 53,
-            "p75": 43,
-            "p90": 32,
-            "p95": 25,
-            "p99": 15
+            "p50": 176,
+            "p75": 131,
+            "p90": 89,
+            "p95": 61,
+            "p99": 26
           }
         },
         {
@@ -7121,14 +6996,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "58d896f7-129c-4687-9f6b-8fe19dba81b8",
-          "cacheHitRate": 0.5654491130885317,
+          "cacheHitRate": 0.7503564177197997,
           "streamCancellation": true,
           "throughput": {
-            "p50": 53,
-            "p75": 38.25,
-            "p90": 27,
-            "p95": 19.1,
-            "p99": 14.43
+            "p50": 41,
+            "p75": 25,
+            "p90": 16,
+            "p95": 13,
+            "p99": 8.76
           }
         },
         {
@@ -7140,18 +7015,41 @@ window.OPEN_MODEL_DATA = {
             0.105,
             1.8
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "6260c35a-6fd4-44be-98c0-3c3d4edbb56f",
-          "cacheHitRate": 0.521966711518458,
+          "cacheHitRate": 0.5773766571653328,
           "streamCancellation": true,
           "throughput": {
-            "p50": 52,
-            "p75": 35,
-            "p90": 21,
-            "p95": 15.95,
-            "p99": 8
+            "p50": 34,
+            "p75": 19,
+            "p90": 10,
+            "p95": 7,
+            "p99": 3
+          }
+        },
+        {
+          "provider": "StreamLake",
+          "tag": "streamlake/fp8",
+          "tier": null,
+          "rates": [
+            0.61306,
+            0.113854,
+            1.92676
+          ],
+          "status": -2,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "d3402db2-8df2-4611-8495-9c1c08ebc154",
+          "cacheHitRate": 0.8777111580383002,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 47,
+            "p75": 42,
+            "p90": 32,
+            "p95": 25,
+            "p99": 15
           }
         },
         {
@@ -7167,37 +7065,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "c2317f99-2076-48bf-87aa-2c27ab98f70e",
-          "cacheHitRate": 0.7222677011293511,
+          "cacheHitRate": 0.7436077967676724,
           "streamCancellation": true,
           "throughput": {
-            "p50": 219,
-            "p75": 169,
-            "p90": 118,
-            "p95": 82,
-            "p99": 54
-          }
-        },
-        {
-          "provider": "Morph",
-          "tag": "morph/fp8",
-          "tier": null,
-          "rates": [
-            0.643,
-            0.217,
-            1.978
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "1a04bc11-2f37-41df-9b63-b0bd605a32df",
-          "cacheHitRate": 0.4467331341906533,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 88,
-            "p75": 69,
-            "p90": 57,
-            "p95": 46.2,
-            "p99": 31.24
+            "p50": 273,
+            "p75": 174,
+            "p90": 109,
+            "p95": 81,
+            "p99": 53
           }
         },
         {
@@ -7213,14 +7088,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "ae3052d2-2dc9-42c7-b7ec-45b3a9c57f7e",
-          "cacheHitRate": 0.8200014620967376,
+          "cacheHitRate": 0.8553417226975706,
           "streamCancellation": false,
           "throughput": {
-            "p50": 73,
-            "p75": 67,
-            "p90": 61,
-            "p95": 58,
-            "p99": 48
+            "p50": 55,
+            "p75": 43,
+            "p90": 36,
+            "p95": 33,
+            "p99": 23.93
           }
         },
         {
@@ -7236,14 +7111,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "2bb351d3-a495-4291-9a64-662c53c5b113",
-          "cacheHitRate": 0.7500140428062338,
+          "cacheHitRate": 0.7173413977407035,
           "streamCancellation": true,
           "throughput": {
-            "p50": 96,
-            "p75": 74,
-            "p90": 55,
-            "p95": 41.25,
-            "p99": 21.45
+            "p50": 68,
+            "p75": 54,
+            "p90": 39,
+            "p95": 29.1,
+            "p99": 14
           }
         },
         {
@@ -7255,19 +7130,12 @@ window.OPEN_MODEL_DATA = {
             0.143,
             2.42
           ],
-          "status": 0,
+          "status": -5,
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "3aeb6605-8a07-4494-a5d7-e89fee4fa47e",
-          "cacheHitRate": 0.7993667980715338,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 96,
-            "p75": 88.75,
-            "p90": 81,
-            "p95": 73,
-            "p99": 53.64
-          }
+          "cacheHitRate": 0.7666256127090902,
+          "streamCancellation": true
         },
         {
           "provider": "Featherless",
@@ -7282,14 +7150,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "ba212ec2-c6fd-4672-aaa6-4589bf6be0bf",
-          "cacheHitRate": 0.05267303786261132,
+          "cacheHitRate": 0.6841225661432695,
           "streamCancellation": true,
           "throughput": {
-            "p50": 35.5,
-            "p75": 23,
-            "p90": 12,
-            "p95": 9.85,
-            "p99": 6
+            "p50": 45,
+            "p75": 30,
+            "p90": 19,
+            "p95": 15,
+            "p99": 9.28
           }
         },
         {
@@ -7301,18 +7169,18 @@ window.OPEN_MODEL_DATA = {
             0.1575,
             2.7
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "05df9019-c427-4841-84e6-b20a20abccbb",
-          "cacheHitRate": 0.5063082248498639,
+          "cacheHitRate": 0.33073744614351946,
           "streamCancellation": true,
           "throughput": {
-            "p50": 59,
-            "p75": 36.75,
-            "p90": 18.5,
-            "p95": 13,
-            "p99": 7
+            "p50": 34,
+            "p75": 19,
+            "p90": 10,
+            "p95": 7,
+            "p99": 3
           }
         },
         {
@@ -7328,14 +7196,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "98eed1d3-8593-4a46-a8a6-c47e8fb2ab0f",
-          "cacheHitRate": 0.8840998946789792,
+          "cacheHitRate": 0.8553365648775948,
           "streamCancellation": false,
           "throughput": {
-            "p50": 58,
-            "p75": 33.75,
-            "p90": 27.1,
-            "p95": 25.05,
-            "p99": 21.61
+            "p50": 65,
+            "p75": 51,
+            "p90": 39,
+            "p95": 34,
+            "p99": 20.36
           }
         },
         {
@@ -7351,14 +7219,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "cf619326-0fce-4c6e-8143-510941e091b0",
-          "cacheHitRate": 0.5715725934770377,
+          "cacheHitRate": 0.7012115583182429,
           "streamCancellation": false,
           "throughput": {
-            "p50": 57,
-            "p75": 50,
-            "p90": 40,
-            "p95": 34.6,
-            "p99": 25.92
+            "p50": 46,
+            "p75": 39,
+            "p90": 32.1,
+            "p95": 30,
+            "p99": 24
           }
         },
         {
@@ -7374,14 +7242,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "f842b990-479a-4ef3-b883-0caaf1da5932",
-          "cacheHitRate": 0.5479616218924814,
+          "cacheHitRate": 0.5294778994665595,
           "streamCancellation": false,
           "throughput": {
-            "p50": 84,
-            "p75": 66,
-            "p90": 49,
-            "p95": 37,
-            "p99": 8
+            "p50": 82,
+            "p75": 61,
+            "p90": 44,
+            "p95": 35,
+            "p99": 14
           }
         },
         {
@@ -7397,14 +7265,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "5210e748-21d8-4569-a11f-92fa86f9499a",
-          "cacheHitRate": 0.7789387259803797,
+          "cacheHitRate": 0.4112139382968897,
           "streamCancellation": false,
           "throughput": {
-            "p50": 130,
-            "p75": 93.25,
-            "p90": 75.9,
-            "p95": 60.95,
-            "p99": 24.84
+            "p50": 67,
+            "p75": 47,
+            "p90": 33,
+            "p95": 26,
+            "p99": 14
           }
         },
         {
@@ -7420,14 +7288,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "78c8ae59-a960-4a40-bb26-0c94381848c9",
-          "cacheHitRate": 0.8253792768697418,
+          "cacheHitRate": 0.7343652993972801,
           "streamCancellation": true,
           "throughput": {
-            "p50": 74,
-            "p75": 54,
-            "p90": 36.2,
+            "p50": 86,
+            "p75": 64.5,
+            "p90": 39,
             "p95": 30,
-            "p99": 18.92
+            "p99": 19.14
           }
         },
         {
@@ -7443,15 +7311,30 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "aaf91835-0c0a-4e0e-8b83-af689c6a2a4e",
-          "cacheHitRate": 0.8417862401896841,
+          "cacheHitRate": 0.8378953445189937,
           "streamCancellation": true,
           "throughput": {
-            "p50": 148,
-            "p75": 120,
-            "p90": 97,
-            "p95": 83,
-            "p99": 62
+            "p50": 175,
+            "p75": 123,
+            "p90": 93,
+            "p95": 79,
+            "p99": 56
           }
+        },
+        {
+          "provider": "Baidu",
+          "tag": "baidu/fp8",
+          "tier": null,
+          "rates": [
+            1.4,
+            0.26,
+            4.4
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "515ff417-d0f5-4455-9f58-b5a82be6d842",
+          "streamCancellation": true
         },
         {
           "provider": "BaseTen",
@@ -7466,14 +7349,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "cd46df79-a451-442a-8522-77b509c7dd8d",
-          "cacheHitRate": 0.6019445571323144,
+          "cacheHitRate": 0.6900620414079979,
           "streamCancellation": true,
           "throughput": {
-            "p50": 76,
-            "p75": 57,
-            "p90": 42,
+            "p50": 62,
+            "p75": 50,
+            "p90": 41,
             "p95": 35,
-            "p99": 23
+            "p99": 26
           }
         },
         {
@@ -7489,14 +7372,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "e6efeae0-daac-444c-b612-6ea7295ac894",
-          "cacheHitRate": 0.4341331878919869,
+          "cacheHitRate": 0.3324791523121097,
           "streamCancellation": true,
           "throughput": {
-            "p50": 88,
-            "p75": 71,
-            "p90": 48.9,
-            "p95": 39,
-            "p99": 27.17
+            "p50": 39,
+            "p75": 23,
+            "p90": 12.1,
+            "p95": 8,
+            "p99": 3
           }
         },
         {
@@ -7512,14 +7395,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "8a4a8285-addf-4bb6-87fc-707f6f9eb3c5",
-          "cacheHitRate": 0.4786961821309782,
+          "cacheHitRate": 0.5156993082743991,
           "streamCancellation": true,
           "throughput": {
-            "p50": 115,
-            "p75": 82,
-            "p90": 65,
-            "p95": 58.7,
-            "p99": 28
+            "p50": 98,
+            "p75": 67,
+            "p90": 49,
+            "p95": 38,
+            "p99": 26.22
           }
         },
         {
@@ -7535,14 +7418,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "e7113236-8b75-417a-add3-b5a5579bcf38",
-          "cacheHitRate": 0.8086350249466312,
+          "cacheHitRate": 0.8818725897654044,
           "streamCancellation": true,
           "throughput": {
-            "p50": 170.5,
-            "p75": 139.25,
-            "p90": 114,
-            "p95": 100.25,
-            "p99": 66.95
+            "p50": 106,
+            "p75": 71,
+            "p90": 52,
+            "p95": 42,
+            "p99": 29.36
           }
         },
         {
@@ -7558,14 +7441,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "442ea97f-ad5e-40d5-b9a6-66e9e0417dce",
-          "cacheHitRate": 0.9316695434456487,
+          "cacheHitRate": 0.7958319481882833,
           "streamCancellation": true,
           "throughput": {
-            "p50": 46,
-            "p75": 39,
-            "p90": 31,
-            "p95": 25.25,
-            "p99": 16
+            "p50": 63,
+            "p75": 53,
+            "p90": 42,
+            "p95": 35,
+            "p99": 21
           }
         },
         {
@@ -7581,14 +7464,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "f1f2235c-fe8d-485e-b3b2-64b9c0665af1",
-          "cacheHitRate": 0.5403866927463612,
+          "cacheHitRate": 0.836133864290243,
           "streamCancellation": false,
           "throughput": {
-            "p50": 169,
-            "p75": 115,
-            "p90": 68,
-            "p95": 47,
-            "p99": 21
+            "p50": 68,
+            "p75": 47.5,
+            "p90": 31,
+            "p95": 25.3,
+            "p99": 13
           }
         },
         {
@@ -7604,14 +7487,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "4c134f42-ca48-4e2b-9668-3b7f118f90ba",
-          "cacheHitRate": 0.8608704513956786,
+          "cacheHitRate": 0.7586238086173318,
           "streamCancellation": true,
           "throughput": {
-            "p50": 324,
-            "p75": 225,
-            "p90": 129.7,
-            "p95": 90.45,
-            "p99": 55.01
+            "p50": 226,
+            "p75": 176.5,
+            "p90": 142,
+            "p95": 119.4,
+            "p99": 84.42
           }
         },
         {
@@ -7627,14 +7510,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "cec37412-e6c6-4859-8b2c-a3f547f49178",
-          "cacheHitRate": 0.8468520775896432,
+          "cacheHitRate": 0.7847294937258715,
           "streamCancellation": true,
           "throughput": {
-            "p50": 310,
-            "p75": 208,
-            "p90": 136,
-            "p95": 113.75,
-            "p99": 59.9
+            "p50": 202,
+            "p75": 169,
+            "p90": 144,
+            "p95": 126.1,
+            "p99": 93.82
           }
         },
         {
@@ -7650,14 +7533,92 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "7bd34824-0f4a-4ef4-a9b6-94856b97b491",
-          "cacheHitRate": 0.26084342633364466,
+          "cacheHitRate": 0.598998017655433,
           "streamCancellation": false,
           "throughput": {
-            "p50": 120,
-            "p75": 84,
-            "p90": 45.6,
-            "p95": 36,
-            "p99": 23
+            "p50": 103.5,
+            "p75": 57,
+            "p90": 32.5,
+            "p95": 24,
+            "p99": 19.65
+          }
+        }
+      ]
+    },
+    {
+      "id": "qwen/qwen3.8-flash",
+      "name": "Qwen3.8 Flash",
+      "rank": 16,
+      "volume": "864B",
+      "endpoints": [
+        {
+          "provider": "Alibaba",
+          "tag": "alibaba/us-east-1",
+          "tier": null,
+          "rates": [
+            0.15,
+            0.016,
+            0.47
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "logs",
+          "endpointId": "c00f8f3f-fcaf-4087-92b2-60d0b8402813",
+          "cacheHitRate": 0.8747043826471936,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 65,
+            "p75": 46,
+            "p90": 32,
+            "p95": 24,
+            "p99": 11
+          }
+        },
+        {
+          "provider": "Alibaba",
+          "tag": "alibaba",
+          "tier": null,
+          "rates": [
+            0.15,
+            0.016,
+            0.47
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "logs",
+          "endpointId": "84b1e4a7-5aed-4464-818f-1994f0b4ee18",
+          "cacheHitRate": 0.8865806197953003,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 76,
+            "p75": 54,
+            "p90": 40,
+            "p95": 32,
+            "p99": 15
+          },
+          "write": 0.2
+        },
+        {
+          "provider": "Featherless",
+          "tag": "featherless/fp8",
+          "tier": null,
+          "rates": [
+            0.15,
+            0.03,
+            0.5
+          ],
+          "status": -5,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "8662cb53-8652-42d5-bb80-e47e590163b8",
+          "cacheHitRate": 0.8621274461727504,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 9,
+            "p75": 5,
+            "p90": 4,
+            "p95": 3,
+            "p99": 2
           }
         }
       ]
@@ -7666,7 +7627,7 @@ window.OPEN_MODEL_DATA = {
       "id": "moonshotai/kimi-k3",
       "name": "Kimi K3",
       "rank": 17,
-      "volume": "781B",
+      "volume": "761B",
       "endpoints": [
         {
           "provider": "Relace",
@@ -7681,14 +7642,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "d7e7eb39-4ba4-44f2-a447-020dab97a25d",
-          "cacheHitRate": 0.9035119063732935,
+          "cacheHitRate": 0.8515161188133518,
           "streamCancellation": true,
           "throughput": {
-            "p50": 114,
-            "p75": 86,
-            "p90": 61,
-            "p95": 49,
-            "p99": 32.86
+            "p50": 112,
+            "p75": 79.25,
+            "p90": 54,
+            "p95": 44.85,
+            "p99": 28.37
           }
         },
         {
@@ -7704,14 +7665,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "8d85b0f2-4294-4402-b245-aa2cc23e718c",
-          "cacheHitRate": 0.9265028553660336,
+          "cacheHitRate": 0.9465472574505611,
           "streamCancellation": true,
           "throughput": {
-            "p50": 125,
-            "p75": 106,
-            "p90": 89,
-            "p95": 78,
-            "p99": 30
+            "p50": 99,
+            "p75": 83,
+            "p90": 69,
+            "p95": 57.85,
+            "p99": 26.34
           }
         },
         {
@@ -7727,14 +7688,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "7ca93c5c-e560-4e12-b256-d362cbaf2bca",
-          "cacheHitRate": 0.9645253089139794,
+          "cacheHitRate": 0.96943599001459,
           "streamCancellation": true,
           "throughput": {
-            "p50": 128,
-            "p75": 108,
-            "p90": 90.7,
-            "p95": 81,
-            "p99": 47.34
+            "p50": 108,
+            "p75": 87,
+            "p90": 66,
+            "p95": 53.6,
+            "p99": 15
           }
         },
         {
@@ -7750,14 +7711,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "3795e979-6dc5-4b37-8f21-2cff1eb4b055",
-          "cacheHitRate": 0.9375195986336409,
+          "cacheHitRate": 0.9624513980652493,
           "streamCancellation": true,
           "throughput": {
-            "p50": 109,
-            "p75": 91,
-            "p90": 74,
-            "p95": 64,
-            "p99": 40.58
+            "p50": 52,
+            "p75": 45,
+            "p90": 36,
+            "p95": 24.95,
+            "p99": 17.18
           }
         },
         {
@@ -7773,14 +7734,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "21fab3d0-2708-427e-b0dd-e37008d23179",
-          "cacheHitRate": 0.9598596223992065,
+          "cacheHitRate": 0.9427287324855076,
           "streamCancellation": true,
           "throughput": {
-            "p50": 106,
-            "p75": 87,
-            "p90": 72,
-            "p95": 57,
-            "p99": 42.17
+            "p50": 92,
+            "p75": 68,
+            "p90": 52,
+            "p95": 44.1,
+            "p99": 26
           }
         },
         {
@@ -7796,14 +7757,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "44015f85-120c-4d9f-84f8-b1d2e996e01e",
-          "cacheHitRate": 0.8013613592345967,
+          "cacheHitRate": 0.7401390107983014,
           "streamCancellation": false,
           "throughput": {
-            "p50": 86,
-            "p75": 63,
-            "p90": 45,
-            "p95": 35,
-            "p99": 11.55
+            "p50": 73,
+            "p75": 42,
+            "p90": 23,
+            "p95": 15,
+            "p99": 7
           }
         },
         {
@@ -7819,14 +7780,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "7ebfbbfa-66db-4673-a42b-cbd241283671",
-          "cacheHitRate": 0.9519050851113601,
+          "cacheHitRate": 0.9548948441461524,
           "streamCancellation": true,
           "throughput": {
-            "p50": 131,
-            "p75": 109,
-            "p90": 89,
-            "p95": 70,
-            "p99": 31
+            "p50": 106,
+            "p75": 78,
+            "p90": 52,
+            "p95": 32.15,
+            "p99": 11
           }
         },
         {
@@ -7857,14 +7818,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "5af115c5-b442-4e76-abae-92b15e3e0f9a",
-          "cacheHitRate": 0.9547517613205161,
+          "cacheHitRate": 0.9469959628717313,
           "streamCancellation": true,
           "throughput": {
-            "p50": 126,
-            "p75": 100,
-            "p90": 75,
-            "p95": 67,
-            "p99": 35
+            "p50": 103.5,
+            "p75": 77,
+            "p90": 54,
+            "p95": 43.45,
+            "p99": 29.98
           }
         },
         {
@@ -7880,14 +7841,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "0a1c4fd3-734e-41cd-88c1-60bb779a9968",
-          "cacheHitRate": 0.9438974008341505,
+          "cacheHitRate": 0.9696088568611102,
           "streamCancellation": true,
           "throughput": {
-            "p50": 122,
-            "p75": 100,
-            "p90": 78,
-            "p95": 62,
-            "p99": 34.44
+            "p50": 108,
+            "p75": 83,
+            "p90": 60,
+            "p95": 47.5,
+            "p99": 28.3
           }
         },
         {
@@ -7903,14 +7864,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "ef3af8e5-7a36-4eaa-af96-b68ca1dcdb68",
-          "cacheHitRate": 0.931034021751486,
+          "cacheHitRate": 0.8938845722478334,
           "streamCancellation": true,
           "throughput": {
-            "p50": 79,
-            "p75": 44,
-            "p90": 29,
-            "p95": 20,
-            "p99": 8
+            "p50": 53,
+            "p75": 43,
+            "p90": 38,
+            "p95": 36.45,
+            "p99": 34.89
           }
         },
         {
@@ -7926,14 +7887,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "logs",
           "endpointId": "eef7b4ee-55f8-466d-b0e9-4f991823345a",
-          "cacheHitRate": 0.2155740409891098,
+          "cacheHitRate": 0.2464899385834187,
           "streamCancellation": true,
           "throughput": {
-            "p50": 25.5,
-            "p75": 20,
-            "p90": 18,
-            "p95": 17.85,
-            "p99": 16
+            "p50": 26,
+            "p75": 21,
+            "p90": 17,
+            "p95": 15,
+            "p99": 11
           }
         },
         {
@@ -7949,14 +7910,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "41a52135-d32a-4e3d-bb99-6e83f56199e2",
-          "cacheHitRate": 0.3118978830122841,
+          "cacheHitRate": 0.8859078736881192,
           "streamCancellation": true,
           "throughput": {
-            "p50": 33,
-            "p75": 25,
-            "p90": 19,
-            "p95": 16,
-            "p99": 10
+            "p50": 34,
+            "p75": 27,
+            "p90": 22,
+            "p95": 19.2,
+            "p99": 11.84
           }
         },
         {
@@ -7972,14 +7933,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "2f9124ef-703c-48bb-aaca-5b200abc76df",
-          "cacheHitRate": 0.7828787915946477,
+          "cacheHitRate": 0.9587347128788788,
           "streamCancellation": true,
           "throughput": {
-            "p50": 99,
-            "p75": 82,
-            "p90": 52.2,
-            "p95": 38.6,
-            "p99": 25.36
+            "p50": 77,
+            "p75": 58,
+            "p90": 46,
+            "p95": 39,
+            "p99": 26
           }
         },
         {
@@ -7995,14 +7956,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "83aa329b-9ce3-4977-8b06-c0a1b6c7e05e",
-          "cacheHitRate": 0.16309570336620258,
+          "cacheHitRate": 0.9472243934386269,
           "streamCancellation": false,
           "throughput": {
-            "p50": 80.5,
-            "p75": 47,
-            "p90": 17,
-            "p95": 12,
-            "p99": 8
+            "p50": 115,
+            "p75": 87,
+            "p90": 65,
+            "p95": 57,
+            "p99": 40
           }
         },
         {
@@ -8018,14 +7979,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "063f6f18-deab-4ffd-892c-dd55f8ffea27",
-          "cacheHitRate": 0.18976668544994985,
+          "cacheHitRate": 0.4616157307988499,
           "streamCancellation": false,
           "throughput": {
-            "p50": 265,
-            "p75": 224,
-            "p90": 163.4,
-            "p95": 138,
-            "p99": 85.04
+            "p50": 165,
+            "p75": 131,
+            "p90": 113,
+            "p95": 103,
+            "p99": 73.38
           }
         },
         {
@@ -8041,14 +8002,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "8c250f96-37af-4986-97fd-728ab82a06d2",
-          "cacheHitRate": 0.9265158334098966,
+          "cacheHitRate": 0.9220182607988464,
           "streamCancellation": false,
           "throughput": {
-            "p50": 117,
-            "p75": 71,
-            "p90": 42,
-            "p95": 32,
-            "p99": 19.87
+            "p50": 83.5,
+            "p75": 43.25,
+            "p90": 20,
+            "p95": 11,
+            "p99": 5
           },
           "write": 3.75
         },
@@ -8065,14 +8026,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "8af1d210-6170-42c4-bcfc-a6c59a33ebbe",
-          "cacheHitRate": 0.287027719724529,
+          "cacheHitRate": 0.6701380434740556,
           "streamCancellation": true,
           "throughput": {
-            "p50": 59,
-            "p75": 49,
-            "p90": 42,
-            "p95": 37,
-            "p99": 31
+            "p50": 52,
+            "p75": 44,
+            "p90": 37,
+            "p95": 34.85,
+            "p99": 28.37
           }
         },
         {
@@ -8088,14 +8049,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "dc5986e0-9167-488a-b5a3-8a879ac5c373",
-          "cacheHitRate": 0.8674662663720822,
+          "cacheHitRate": 0.9388481095314029,
           "streamCancellation": true,
           "throughput": {
-            "p50": 103,
-            "p75": 88,
-            "p90": 69.8,
-            "p95": 57,
-            "p99": 43.24
+            "p50": 62,
+            "p75": 49.5,
+            "p90": 36.6,
+            "p95": 31,
+            "p99": 20.78
           }
         },
         {
@@ -8111,14 +8072,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "4f904c8c-3c21-4f73-81bd-d503fd3974e8",
-          "cacheHitRate": 0.6851585305008111,
+          "cacheHitRate": 0.8756898378688724,
           "streamCancellation": true,
           "throughput": {
-            "p50": 44,
-            "p75": 36.25,
-            "p90": 31,
-            "p95": 28,
-            "p99": 24.53
+            "p50": 50,
+            "p75": 40,
+            "p90": 32,
+            "p95": 29,
+            "p99": 24
           }
         },
         {
@@ -8134,14 +8095,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "c931306c-7eb4-4d77-be86-7cdf65f1ca9a",
-          "cacheHitRate": 0.9433417516416075,
+          "cacheHitRate": 0.9008727818876218,
           "streamCancellation": true,
           "throughput": {
-            "p50": 37,
-            "p75": 33,
-            "p90": 28,
-            "p95": 23,
-            "p99": 14.04
+            "p50": 44,
+            "p75": 35,
+            "p90": 18,
+            "p95": 15,
+            "p99": 7
           }
         },
         {
@@ -8157,14 +8118,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "1119cd79-663f-4b30-bb1b-84a862607544",
-          "cacheHitRate": 0.8659317460863156,
+          "cacheHitRate": 0.650082487523164,
           "streamCancellation": true,
           "throughput": {
-            "p50": 162,
-            "p75": 119,
-            "p90": 86.4,
-            "p95": 63.35,
-            "p99": 38.16
+            "p50": 186,
+            "p75": 127,
+            "p90": 90,
+            "p95": 74.7,
+            "p99": 39.37
           }
         },
         {
@@ -8180,14 +8141,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "650c9b12-7b6d-444d-8d92-df8daef84d7a",
-          "cacheHitRate": 0.842677613877801,
+          "cacheHitRate": 0.5824452530482599,
           "streamCancellation": true,
           "throughput": {
-            "p50": 29,
-            "p75": 25,
-            "p90": 21,
-            "p95": 18,
-            "p99": 16
+            "p50": 25,
+            "p75": 22,
+            "p90": 19,
+            "p95": 17,
+            "p99": 12
           }
         },
         {
@@ -8203,14 +8164,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "3b62c90d-95e4-410b-866c-3239a6e93dc1",
-          "cacheHitRate": 0.9332907082018956,
+          "cacheHitRate": 0.9612214974272082,
           "streamCancellation": false,
           "throughput": {
-            "p50": 119,
-            "p75": 57.75,
-            "p90": 34.7,
-            "p95": 21.35,
-            "p99": 13
+            "p50": 95,
+            "p75": 64,
+            "p90": 43,
+            "p95": 34.4,
+            "p99": 24
           },
           "write": 4.125
         },
@@ -8227,14 +8188,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "e028b763-82b2-4bfd-8269-7d787cd5c083",
-          "cacheHitRate": 0.662979566686285,
+          "cacheHitRate": 0.8498778567303221,
           "streamCancellation": false,
           "throughput": {
-            "p50": 32,
-            "p75": 26,
-            "p90": 17.8,
-            "p95": 15,
-            "p99": 12
+            "p50": 37,
+            "p75": 32,
+            "p90": 27,
+            "p95": 23,
+            "p99": 18
           }
         },
         {
@@ -8250,14 +8211,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "f50728fe-ff50-4cff-af66-e78eceec3dfc",
-          "cacheHitRate": 0.092303564241313,
+          "cacheHitRate": 0.2811870476836746,
           "streamCancellation": true,
           "throughput": {
-            "p50": 86,
-            "p75": 65,
-            "p90": 53.7,
-            "p95": 47.35,
-            "p99": 42
+            "p50": 105,
+            "p75": 61,
+            "p90": 53,
+            "p95": 46,
+            "p99": 38.28
           }
         },
         {
@@ -8273,14 +8234,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "40858a97-f093-4e81-9990-03f8d282ccc3",
-          "cacheHitRate": 0.9414821766397539,
+          "cacheHitRate": 0.8978203824163308,
           "streamCancellation": true,
           "throughput": {
-            "p50": 61,
-            "p75": 45,
-            "p90": 30,
-            "p95": 22,
-            "p99": 12
+            "p50": 59,
+            "p75": 35,
+            "p90": 18,
+            "p95": 12,
+            "p99": 6
           }
         },
         {
@@ -8296,14 +8257,91 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "3b35bc1d-1b58-48de-a137-fef1df4e426c",
-          "cacheHitRate": 0.7927327221471392,
+          "cacheHitRate": 0.9419246067763692,
           "streamCancellation": true,
           "throughput": {
-            "p50": 122,
+            "p50": 104,
+            "p75": 68,
+            "p90": 44,
+            "p95": 36,
+            "p99": 22.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "rank": 18,
+      "volume": "759B",
+      "endpoints": [
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp8",
+          "tier": null,
+          "rates": [
+            0.387,
+            0.00324,
+            0.783
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "2605413e-4a82-494f-ba65-d75f37ac3f11",
+          "cacheHitRate": 0.47947556850736994,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 50,
+            "p75": 34,
+            "p90": 22.1,
+            "p95": 17,
+            "p99": 8
+          }
+        },
+        {
+          "provider": "Xiaomi",
+          "tag": "xiaomi/fp8",
+          "tier": null,
+          "rates": [
+            0.435,
+            0.0036,
+            0.87
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "4354fc36-b8ab-4ced-aa8c-0efb6b4523f1",
+          "cacheHitRate": 0.8759076220350173,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 35,
+            "p75": 27,
+            "p90": 21,
+            "p95": 18,
+            "p99": 11
+          }
+        },
+        {
+          "provider": "PrimaLabs",
+          "tag": "primalabs/fp8",
+          "tier": null,
+          "rates": [
+            2.64,
+            0.024,
+            5.28
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "88c54a5a-ef06-404a-9445-9f998779850e",
+          "cacheHitRate": 0.9195989155291105,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 129,
             "p75": 87,
-            "p90": 71.5,
-            "p95": 61.5,
-            "p99": 32.1
+            "p90": 58,
+            "p95": 44,
+            "p99": 25
           }
         }
       ]
@@ -8311,7 +8349,7 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek V4 Pro 0813",
-      "rank": 18,
+      "rank": 19,
       "volume": "744B",
       "endpoints": [
         {
@@ -8327,14 +8365,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "7c95abfd-8b25-4b0e-9593-133c65327763",
-          "cacheHitRate": 0.7319839659414871,
+          "cacheHitRate": 0.7090136992345505,
           "streamCancellation": true,
           "throughput": {
-            "p50": 116,
-            "p75": 96,
-            "p90": 78,
-            "p95": 63,
-            "p99": 37.91
+            "p50": 101,
+            "p75": 78,
+            "p90": 57,
+            "p95": 43,
+            "p99": 22
           }
         },
         {
@@ -8350,14 +8388,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "ad29d296-177b-42da-8d62-dd507d9ec1be",
-          "cacheHitRate": 0.8153888783775552,
+          "cacheHitRate": 0.8497573059836971,
           "streamCancellation": true,
           "throughput": {
-            "p50": 96,
-            "p75": 74,
-            "p90": 60,
-            "p95": 50,
-            "p99": 28
+            "p50": 107,
+            "p75": 77,
+            "p90": 56.1,
+            "p95": 43,
+            "p99": 22
           }
         },
         {
@@ -8373,37 +8411,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "mxfp4",
           "privacy": "private",
           "endpointId": "9469918e-687e-4536-ad5e-cff40023919c",
-          "cacheHitRate": 0.7042309459107915,
+          "cacheHitRate": 0.8734208454237584,
           "streamCancellation": true,
           "throughput": {
-            "p50": 97,
+            "p50": 111,
             "p75": 83,
-            "p90": 72,
-            "p95": 66,
-            "p99": 47.46
-          }
-        },
-        {
-          "provider": "Baidu",
-          "tag": "baidu/fp8",
-          "tier": null,
-          "rates": [
-            0.65868,
-            0.020958,
-            1.97604
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "a040a5d7-5f1a-416e-bc79-f4b86d692ba5",
-          "cacheHitRate": 0.6988907293786468,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 49,
-            "p75": 43,
-            "p90": 32,
-            "p95": 28,
-            "p99": 23
+            "p90": 66,
+            "p95": 56,
+            "p99": 33
           }
         },
         {
@@ -8419,14 +8434,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "072c1c23-c069-4242-bb6d-1b30ca5f4eb8",
-          "cacheHitRate": 0.7465128312644345,
+          "cacheHitRate": 0.8295202289331444,
           "streamCancellation": true,
           "throughput": {
-            "p50": 32,
-            "p75": 26,
-            "p90": 23,
-            "p95": 21,
-            "p99": 17
+            "p50": 49,
+            "p75": 39,
+            "p90": 25,
+            "p95": 22,
+            "p99": 18
           }
         },
         {
@@ -8442,14 +8457,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "endpointId": "3b1b0465-08e5-4144-9b29-24eb9e7d572d",
-          "cacheHitRate": 0.8769669726843654,
+          "cacheHitRate": 0.8543885671700492,
           "streamCancellation": true,
           "throughput": {
-            "p50": 59,
-            "p75": 43,
-            "p90": 32,
-            "p95": 28,
-            "p99": 24
+            "p50": 38,
+            "p75": 32,
+            "p90": 28,
+            "p95": 26,
+            "p99": 21
           },
           "schedule": [
             {
@@ -8558,14 +8573,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "14acca78-ab55-4cb7-9886-89b36739b35f",
-          "cacheHitRate": 0.5181781359244604,
+          "cacheHitRate": 0.9310694771146725,
           "streamCancellation": true,
           "throughput": {
-            "p50": 42,
-            "p75": 33,
-            "p90": 27,
-            "p95": 21,
-            "p99": 10
+            "p50": 60,
+            "p75": 48,
+            "p90": 38,
+            "p95": 32.9,
+            "p99": 19.8
           }
         },
         {
@@ -8581,14 +8596,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "8c1a21b1-037c-4f76-a5b4-63929a2c1af5",
-          "cacheHitRate": 0.9261766442306266,
+          "cacheHitRate": 0.9270167358458973,
           "streamCancellation": false,
           "throughput": {
-            "p50": 91,
-            "p75": 50.75,
-            "p90": 30.6,
-            "p95": 19.2,
-            "p99": 13.47
+            "p50": 83,
+            "p75": 51.5,
+            "p90": 35.2,
+            "p95": 21.5,
+            "p99": 7.02
           }
         },
         {
@@ -8604,14 +8619,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "e719d276-b080-47ee-ae4f-63ed656a0b7a",
-          "cacheHitRate": 0.9748625850230944,
+          "cacheHitRate": 0.9037670641848,
           "streamCancellation": false,
           "throughput": {
-            "p50": 40,
-            "p75": 35,
-            "p90": 27,
-            "p95": 22,
-            "p99": 18
+            "p50": 47,
+            "p75": 43,
+            "p90": 35,
+            "p95": 28.4,
+            "p99": 16.88
           },
           "schedule": [
             {
@@ -8647,14 +8662,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "46f2098d-3994-4c59-b3f9-cbbbf44a2f45",
-          "cacheHitRate": 0.6065017681051107,
+          "cacheHitRate": 0.8242314131756538,
           "streamCancellation": true,
           "throughput": {
-            "p50": 57.5,
-            "p75": 50,
-            "p90": 44,
-            "p95": 41,
-            "p99": 35.85
+            "p50": 42,
+            "p75": 37,
+            "p90": 30,
+            "p95": 27,
+            "p99": 24
           }
         },
         {
@@ -8670,14 +8685,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "a69687f5-7209-4d1d-b4d6-50a9939aa5ce",
-          "cacheHitRate": 0.8019718707461109,
+          "cacheHitRate": 0.783884168663603,
           "streamCancellation": true,
           "throughput": {
-            "p50": 55,
-            "p75": 36,
-            "p90": 22,
-            "p95": 17,
-            "p99": 10
+            "p50": 54,
+            "p75": 41,
+            "p90": 31,
+            "p95": 25,
+            "p99": 16
           }
         },
         {
@@ -8689,11 +8704,19 @@ window.OPEN_MODEL_DATA = {
             0.044,
             3.96
           ],
-          "status": -5,
+          "status": 0,
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "15560c07-2edc-40a6-b5ee-30819e66728a",
-          "streamCancellation": true
+          "cacheHitRate": 0.5640133572518073,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 78,
+            "p75": 56,
+            "p90": 38,
+            "p95": 28.2,
+            "p99": 11.24
+          }
         },
         {
           "provider": "BaseTen",
@@ -8708,14 +8731,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "03770ab0-c9ed-45b5-9240-e2e7a2f72825",
-          "cacheHitRate": 0.24982244064092202,
+          "cacheHitRate": 0.5204964127048366,
           "streamCancellation": true,
           "throughput": {
-            "p50": 74,
-            "p75": 59,
-            "p90": 48,
-            "p95": 44,
-            "p99": 34.63
+            "p50": 76,
+            "p75": 60,
+            "p90": 48.1,
+            "p95": 41,
+            "p99": 33
           }
         },
         {
@@ -8731,14 +8754,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "11516d7f-b9d3-4852-bd07-c509e86d84d5",
-          "cacheHitRate": 0.8399610694373332,
+          "cacheHitRate": 0.9087078986590256,
           "streamCancellation": false,
           "throughput": {
-            "p50": 44,
-            "p75": 36,
-            "p90": 24,
-            "p95": 20,
-            "p99": 15
+            "p50": 34,
+            "p75": 26,
+            "p90": 19,
+            "p95": 17,
+            "p99": 10.33
           },
           "schedule": [
             {
@@ -8774,14 +8797,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "7b05d8aa-6b84-4392-b29d-7668584a6487",
-          "cacheHitRate": 0.8926451587945393,
+          "cacheHitRate": 0.8393702129681598,
           "streamCancellation": false,
           "throughput": {
-            "p50": 69,
-            "p75": 54,
-            "p90": 40.7,
-            "p95": 31,
-            "p99": 12.34
+            "p50": 56.5,
+            "p75": 40.25,
+            "p90": 26,
+            "p95": 15.5,
+            "p99": 6.3
+          }
+        },
+        {
+          "provider": "Baidu",
+          "tag": "baidu/fp8",
+          "tier": null,
+          "rates": [
+            1.32,
+            0.042,
+            3.96
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "a040a5d7-5f1a-416e-bc79-f4b86d692ba5",
+          "cacheHitRate": 0.6771502032052414,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 41,
+            "p75": 37,
+            "p90": 32,
+            "p95": 29,
+            "p99": 21
           }
         },
         {
@@ -8797,14 +8843,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "487a0ef9-ddaa-4d3d-b882-7912daa08555",
-          "cacheHitRate": 0.7241076250604099,
+          "cacheHitRate": 0.8896013248013068,
           "streamCancellation": true,
           "throughput": {
-            "p50": 63,
-            "p75": 56,
-            "p90": 48.1,
-            "p95": 41.05,
-            "p99": 26.87
+            "p50": 43,
+            "p75": 38.25,
+            "p90": 34,
+            "p95": 28.1,
+            "p99": 18.61
           }
         },
         {
@@ -8820,14 +8866,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "218b0cec-3278-4b88-8ee0-3f346eccd35f",
-          "cacheHitRate": 0.550354652136706,
+          "cacheHitRate": 0.7660285679777251,
           "streamCancellation": true,
           "throughput": {
-            "p50": 84,
-            "p75": 67,
-            "p90": 52,
-            "p95": 43,
-            "p99": 25
+            "p50": 107,
+            "p75": 76,
+            "p90": 60,
+            "p95": 50,
+            "p99": 23.26
           }
         },
         {
@@ -8843,14 +8889,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "928ab2e9-a85f-427f-adcb-15b2394c70d5",
-          "cacheHitRate": 0.6394220370122183,
+          "cacheHitRate": 0.874688448574942,
           "streamCancellation": true,
           "throughput": {
-            "p50": 82,
+            "p50": 98,
             "p75": 67,
-            "p90": 60,
-            "p95": 56,
-            "p99": 42
+            "p90": 54,
+            "p95": 47,
+            "p99": 28
           }
         },
         {
@@ -8866,14 +8912,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "65367950-3b6c-4abd-9cb0-d553a47de6d9",
-          "cacheHitRate": 0.3483451428686375,
+          "cacheHitRate": 0.36950495889381757,
           "streamCancellation": false,
           "throughput": {
-            "p50": 40,
-            "p75": 28,
+            "p50": 45,
+            "p75": 32,
             "p90": 24,
-            "p95": 22,
-            "p99": 17.24
+            "p95": 21,
+            "p99": 16.25
           }
         },
         {
@@ -8889,14 +8935,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "384f5057-1b09-483f-a28d-26fe1d0015bd",
-          "cacheHitRate": 0.7718504020564707,
+          "cacheHitRate": 0.8102283073521921,
           "streamCancellation": true,
           "throughput": {
-            "p50": 66,
-            "p75": 45,
-            "p90": 28,
-            "p95": 17,
-            "p99": 3
+            "p50": 47,
+            "p75": 34,
+            "p90": 25.6,
+            "p95": 21,
+            "p99": 9
           }
         },
         {
@@ -8912,14 +8958,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "86d7e4e1-4a9d-4531-be99-f984331abab8",
-          "cacheHitRate": 0.8545515920084061,
+          "cacheHitRate": 0.9196004494423126,
           "streamCancellation": true,
           "throughput": {
-            "p50": 45,
-            "p75": 31,
-            "p90": 23,
-            "p95": 20,
-            "p99": 13.2
+            "p50": 55,
+            "p75": 41,
+            "p90": 32,
+            "p95": 28,
+            "p99": 13.72
           }
         },
         {
@@ -8935,14 +8981,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "421043ac-2ac1-4a2a-a48f-3a70246e0430",
-          "cacheHitRate": 0.8902855744963704,
+          "cacheHitRate": 0.8968906988676346,
           "streamCancellation": true,
           "throughput": {
-            "p50": 83,
-            "p75": 69,
-            "p90": 54.2,
-            "p95": 42.5,
-            "p99": 32.34
+            "p50": 70,
+            "p75": 48,
+            "p90": 21.6,
+            "p95": 9.9,
+            "p99": 3.56
           }
         }
       ]
@@ -8950,30 +8996,30 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Gemma 4 26B A4B",
-      "rank": 19,
-      "volume": "736B",
+      "rank": 20,
+      "volume": "726B",
       "endpoints": [
         {
           "provider": "PrimeIntellect",
           "tag": "primeintellect/flex",
           "tier": "flex",
           "rates": [
-            0.045,
-            0.022,
-            0.161
+            0.047,
+            0.024,
+            0.17
           ],
           "status": 0,
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "d3ca3fc3-c859-4c86-8751-8b39349e85d5",
-          "cacheHitRate": 0.2806574233592647,
+          "cacheHitRate": 0.18334587300567776,
           "streamCancellation": false,
           "throughput": {
-            "p50": 114,
-            "p75": 88,
-            "p90": 65.4,
-            "p95": 53.2,
-            "p99": 30.72
+            "p50": 107,
+            "p75": 57,
+            "p90": 24.2,
+            "p95": 14,
+            "p99": 6
           }
         },
         {
@@ -8981,22 +9027,22 @@ window.OPEN_MODEL_DATA = {
           "tag": "darkbloom/int4",
           "tier": null,
           "rates": [
-            0.05,
+            0.04704,
             0.0125,
-            0.19
+            0.16954
           ],
           "status": 0,
           "quantization": "int4",
           "privacy": "logs",
           "endpointId": "0e9b72a2-e1eb-45bd-adc5-81f0f31e185f",
-          "cacheHitRate": 0.05250000716162421,
+          "cacheHitRate": 0.08052996315427166,
           "streamCancellation": false,
           "throughput": {
-            "p50": 69,
-            "p75": 56,
-            "p90": 38,
-            "p95": 29,
-            "p99": 20
+            "p50": 53,
+            "p75": 43,
+            "p90": 33,
+            "p95": 27,
+            "p99": 18
           }
         },
         {
@@ -9012,37 +9058,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "c8598ff0-05b9-4d36-ac6c-e2e7b848322a",
-          "cacheHitRate": 0.11761715390089028,
+          "cacheHitRate": 0.09602351399538273,
           "streamCancellation": true,
           "throughput": {
-            "p50": 94,
-            "p75": 68,
-            "p90": 52,
-            "p95": 44,
-            "p99": 27
-          }
-        },
-        {
-          "provider": "NextBit",
-          "tag": "nextbit/fp4",
-          "tier": null,
-          "rates": [
-            0.0675,
-            0.0375,
-            0.225
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "e22ce918-7adb-4e4f-b2e2-c6c5b3066b69",
-          "cacheHitRate": 0.2219582756571518,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 144,
-            "p75": 109,
-            "p90": 82,
-            "p95": 71,
-            "p99": 55.91
+            "p50": 61,
+            "p75": 50,
+            "p90": 41,
+            "p95": 34,
+            "p99": 23
           }
         },
         {
@@ -9058,14 +9081,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "3dd0f39c-eedd-4d04-8757-19e832b42f6f",
-          "cacheHitRate": 0.2040633808722614,
+          "cacheHitRate": 0.19041826067817735,
           "streamCancellation": true,
           "throughput": {
-            "p50": 127,
-            "p75": 95,
-            "p90": 69.5,
-            "p95": 52.25,
-            "p99": 34
+            "p50": 83,
+            "p75": 61,
+            "p90": 42,
+            "p95": 34,
+            "p99": 24
           }
         },
         {
@@ -9084,11 +9107,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 62,
-            "p75": 50,
-            "p90": 40,
-            "p95": 34.55,
-            "p99": 23
+            "p50": 54,
+            "p75": 34,
+            "p90": 26,
+            "p95": 22,
+            "p99": 13
           }
         },
         {
@@ -9104,14 +9127,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "a40c0765-b206-48bb-83bd-0be51924144d",
-          "cacheHitRate": 0.1561516205506141,
+          "cacheHitRate": 0.21919385613238607,
           "streamCancellation": true,
           "throughput": {
-            "p50": 137,
-            "p75": 90,
-            "p90": 68,
-            "p95": 60,
-            "p99": 48
+            "p50": 97,
+            "p75": 63,
+            "p90": 44,
+            "p95": 35,
+            "p99": 20
+          }
+        },
+        {
+          "provider": "NextBit",
+          "tag": "nextbit/fp4",
+          "tier": null,
+          "rates": [
+            0.09,
+            0.05,
+            0.3
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "e22ce918-7adb-4e4f-b2e2-c6c5b3066b69",
+          "cacheHitRate": 0.2744309002441113,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 105,
+            "p75": 77,
+            "p90": 59,
+            "p95": 51.55,
+            "p99": 39
           }
         },
         {
@@ -9127,14 +9173,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "78d135a1-6256-443f-9222-fbd9915ae306",
-          "cacheHitRate": 0.32368903015306566,
+          "cacheHitRate": 0.35664853782009487,
           "streamCancellation": true,
           "throughput": {
-            "p50": 134,
-            "p75": 106,
-            "p90": 78,
-            "p95": 45,
-            "p99": 25
+            "p50": 34,
+            "p75": 26,
+            "p90": 21,
+            "p95": 19,
+            "p99": 14
           }
         },
         {
@@ -9150,14 +9196,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "e2a16fa6-1f65-413e-9ecb-93901089ddb1",
-          "cacheHitRate": 0.06597379588591365,
+          "cacheHitRate": 0.06429918644268534,
           "streamCancellation": true,
           "throughput": {
-            "p50": 56,
-            "p75": 50,
-            "p90": 43,
-            "p95": 38,
-            "p99": 30
+            "p50": 42,
+            "p75": 38,
+            "p90": 32,
+            "p95": 28,
+            "p99": 20
           }
         },
         {
@@ -9173,14 +9219,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "484aa713-3b4b-456a-8586-e666d97114aa",
-          "cacheHitRate": 0.01774169769871301,
+          "cacheHitRate": 0.021394969825419212,
           "streamCancellation": false,
           "throughput": {
-            "p50": 97,
-            "p75": 60,
-            "p90": 26,
-            "p95": 15,
-            "p99": 5.91
+            "p50": 41,
+            "p75": 20,
+            "p90": 13,
+            "p95": 10,
+            "p99": 6
           }
         },
         {
@@ -9196,14 +9242,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "2e9daaa4-87bf-49f7-a44a-2c1d617c2c51",
-          "cacheHitRate": 0.08912374360551818,
+          "cacheHitRate": 0.10304311563205674,
           "streamCancellation": true,
           "throughput": {
-            "p50": 72,
-            "p75": 49.5,
-            "p90": 38.4,
-            "p95": 29.7,
-            "p99": 23.08
+            "p50": 89,
+            "p75": 67,
+            "p90": 51,
+            "p95": 42,
+            "p99": 27
           }
         },
         {
@@ -9219,14 +9265,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "91f05fe1-9a18-4bcf-8cfa-093c369d8cea",
-          "cacheHitRate": 0.22103668256447137,
+          "cacheHitRate": 0.31779385643888025,
           "streamCancellation": true,
           "throughput": {
-            "p50": 81,
-            "p75": 68,
-            "p90": 56,
-            "p95": 47,
-            "p99": 26
+            "p50": 94,
+            "p75": 71,
+            "p90": 54,
+            "p95": 45,
+            "p99": 24
           }
         },
         {
@@ -9242,14 +9288,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "eb382d64-dce1-42d5-b23d-6fefb91948a3",
-          "cacheHitRate": 0.17907387333823963,
+          "cacheHitRate": 0.3210860239154773,
           "streamCancellation": false,
           "throughput": {
-            "p50": 75.5,
-            "p75": 44.25,
-            "p90": 34,
-            "p95": 31.3,
-            "p99": 24.26
+            "p50": 61.5,
+            "p75": 49,
+            "p90": 36,
+            "p95": 29,
+            "p99": 20.95
           }
         },
         {
@@ -9265,13 +9311,13 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "safety",
           "endpointId": "f286e714-9e04-4948-8001-3b478b51e1ec",
-          "cacheHitRate": 0.5794665610069303,
+          "cacheHitRate": 0.42454958758165556,
           "streamCancellation": false,
           "throughput": {
             "p50": 41,
-            "p75": 31,
-            "p90": 25,
-            "p95": 22,
+            "p75": 34,
+            "p90": 27,
+            "p95": 23,
             "p99": 16
           }
         },
@@ -9288,14 +9334,229 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "eac29777-0f72-443c-82a3-98f8fba63016",
-          "cacheHitRate": 0.11701812697413495,
+          "cacheHitRate": 0.04240117402865935,
           "streamCancellation": false,
           "throughput": {
-            "p50": 111,
-            "p75": 81.25,
-            "p90": 57,
-            "p95": 32.25,
-            "p99": 8.7
+            "p50": 60,
+            "p75": 25,
+            "p90": 13,
+            "p95": 9,
+            "p99": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Inkling 2 Small",
+      "rank": 21,
+      "volume": "711B",
+      "endpoints": [
+        {
+          "provider": "PrimeIntellect",
+          "tag": "primeintellect/flex",
+          "tier": "flex",
+          "rates": [
+            0.075,
+            0.015,
+            0.25
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "05f7ae8d-5a6b-4ad0-98f0-6761bf580ada",
+          "cacheHitRate": 0.927260749468698,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 137,
+            "p75": 97,
+            "p90": 70,
+            "p95": 52.5,
+            "p99": 37.7
+          }
+        },
+        {
+          "provider": "PrimeIntellect",
+          "tag": "primeintellect/fp4",
+          "tier": null,
+          "rates": [
+            0.15,
+            0.03,
+            0.5
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "f3ffa6f6-7ad5-4e52-b474-180aa53e9c62",
+          "cacheHitRate": 0.9452180731995741,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 105,
+            "p75": 63,
+            "p90": 40,
+            "p95": 30,
+            "p99": 18
+          }
+        },
+        {
+          "provider": "Cloudflare",
+          "tag": "cloudflare",
+          "tier": null,
+          "rates": [
+            0.15,
+            0.03,
+            0.5
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "private",
+          "endpointId": "08ab65a7-9311-4af8-91c9-572b78619d03",
+          "cacheHitRate": 0.9464144612953701,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 196,
+            "p75": 167,
+            "p90": 135.7,
+            "p95": 117.85,
+            "p99": 67.28
+          }
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4",
+          "tier": null,
+          "rates": [
+            0.285,
+            0.0285,
+            0.95
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "bbdb95c2-f953-450c-b1f3-318e8d2f27ac",
+          "cacheHitRate": 0.9086646823494852,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 138,
+            "p75": 96,
+            "p90": 61,
+            "p95": 40,
+            "p99": 22.65
+          }
+        },
+        {
+          "provider": "Fireworks",
+          "tag": "fireworks",
+          "tier": null,
+          "rates": [
+            0.3,
+            0.03,
+            1
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "private",
+          "endpointId": "29930655-05ea-4bc8-a502-eb178f39df3f",
+          "cacheHitRate": 0.8380266860654325,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 51,
+            "p75": 39.5,
+            "p90": 33.4,
+            "p95": 31,
+            "p99": 27.14
+          }
+        },
+        {
+          "provider": "PrimeIntellect",
+          "tag": "primeintellect/fast",
+          "tier": "priority",
+          "rates": [
+            0.3,
+            0.06,
+            1
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "20d97dcb-e388-4982-898f-6093d42edc1b",
+          "cacheHitRate": 0.8756262070899684,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 170,
+            "p75": 127,
+            "p90": 102,
+            "p95": 81.6,
+            "p99": 44.52
+          }
+        },
+        {
+          "provider": "Modal",
+          "tag": "modal/nvfp4",
+          "tier": null,
+          "rates": [
+            0.3,
+            0.03,
+            1
+          ],
+          "status": 0,
+          "quantization": "nvfp4",
+          "privacy": "private",
+          "endpointId": "2ecd9d9a-0149-4973-895f-e83ebb873f27",
+          "cacheHitRate": 0.9442156460596254,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 173,
+            "p75": 136,
+            "p90": 100,
+            "p95": 65,
+            "p99": 19.91
+          }
+        },
+        {
+          "provider": "Nebius",
+          "tag": "nebius/fp4",
+          "tier": null,
+          "rates": [
+            0.3,
+            0.06,
+            1
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "821e0440-99a2-49d1-9d90-e230918def0e",
+          "cacheHitRate": 0.7907867881972539,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 34,
+            "p75": 24,
+            "p90": 15,
+            "p95": 13.5,
+            "p99": 8
+          }
+        },
+        {
+          "provider": "Together",
+          "tag": "together",
+          "tier": null,
+          "rates": [
+            0.3,
+            0.03,
+            1
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "private",
+          "endpointId": "bd577d0d-95e5-4587-847b-1d7b8f42f7ba",
+          "cacheHitRate": 0.921175304587507,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 284,
+            "p75": 209,
+            "p90": 127.2,
+            "p95": 65.8,
+            "p99": 11.36
           }
         }
       ]
@@ -9303,8 +9564,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "qwen/qwen3.8-27b",
       "name": "Qwen3.8 27B",
-      "rank": 20,
-      "volume": "734B",
+      "rank": 22,
+      "volume": "682B",
       "endpoints": [
         {
           "provider": "Darkbloom",
@@ -9319,14 +9580,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "endpointId": "c02dc976-15cf-47bb-9d26-bd5250f94b8d",
-          "cacheHitRate": 0.5418431813405357,
+          "cacheHitRate": 0.29988936916825243,
           "streamCancellation": false,
           "throughput": {
-            "p50": 44,
-            "p75": 35,
-            "p90": 24,
-            "p95": 12,
-            "p99": 4
+            "p50": 32,
+            "p75": 25,
+            "p90": 19,
+            "p95": 16,
+            "p99": 8.44
           }
         },
         {
@@ -9342,14 +9603,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "864c5d5b-af7f-4dda-a797-eb7d1e566f2f",
-          "cacheHitRate": 0.7150548788097584,
+          "cacheHitRate": 0.558256808640079,
           "streamCancellation": true,
           "throughput": {
-            "p50": 38,
-            "p75": 31,
-            "p90": 25,
-            "p95": 19,
-            "p99": 5
+            "p50": 41,
+            "p75": 32,
+            "p90": 26,
+            "p95": 23,
+            "p99": 11
           }
         },
         {
@@ -9365,14 +9626,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "c3111adb-ce3c-4a9b-9055-f66c1d7b9423",
-          "cacheHitRate": 0.8715816251788573,
+          "cacheHitRate": 0.6377065306882175,
           "streamCancellation": true,
           "throughput": {
-            "p50": 52,
-            "p75": 38,
-            "p90": 28,
-            "p95": 22.5,
-            "p99": 10
+            "p50": 89,
+            "p75": 55,
+            "p90": 42,
+            "p95": 33,
+            "p99": 19
           }
         },
         {
@@ -9388,14 +9649,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "360e373e-d445-4de9-ae30-e33d6198715b",
-          "cacheHitRate": 0.6792673060738497,
+          "cacheHitRate": 0.40247600266714784,
           "streamCancellation": true,
           "throughput": {
             "p50": 61,
-            "p75": 50,
-            "p90": 28,
-            "p95": 6,
-            "p99": 4
+            "p75": 52,
+            "p90": 43.7,
+            "p95": 38.85,
+            "p99": 27
           }
         },
         {
@@ -9411,14 +9672,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "efcd1b24-5dbe-40ac-afdd-270a04040bc2",
-          "cacheHitRate": 0.9401776818961695,
+          "cacheHitRate": 0.8316399584525433,
           "streamCancellation": true,
           "throughput": {
-            "p50": 126,
-            "p75": 91,
-            "p90": 62.2,
-            "p95": 45.2,
-            "p99": 21.52
+            "p50": 133.5,
+            "p75": 93,
+            "p90": 63,
+            "p95": 47,
+            "p99": 23.87
           }
         },
         {
@@ -9426,22 +9687,22 @@ window.OPEN_MODEL_DATA = {
           "tag": "primeintellect/flex",
           "tier": "flex",
           "rates": [
-            0.044,
-            0.037,
-            1.445
+            0.059,
+            0.049,
+            1.907
           ],
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "3b527ad0-c5e2-4b70-a913-8774d5b1a887",
-          "cacheHitRate": 0.6757403658109612,
+          "cacheHitRate": 0.10031417039098196,
           "streamCancellation": false,
           "throughput": {
-            "p50": 205,
-            "p75": 167,
-            "p90": 137,
-            "p95": 112.45,
-            "p99": 50.46
+            "p50": 110,
+            "p75": 66,
+            "p90": 38,
+            "p95": 30,
+            "p99": 19
           }
         },
         {
@@ -9457,14 +9718,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "ac64fd29-1011-4b18-9e66-42d1cecd983c",
-          "cacheHitRate": 0.706499861349873,
+          "cacheHitRate": 0.6768630425343255,
           "streamCancellation": true,
           "throughput": {
-            "p50": 375.5,
-            "p75": 162,
-            "p90": 106,
-            "p95": 91,
-            "p99": 68
+            "p50": 306,
+            "p75": 175,
+            "p90": 125,
+            "p95": 102,
+            "p99": 65
           }
         },
         {
@@ -9480,14 +9741,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "ad913edb-78e8-45d2-9380-5dfb3c25fef7",
-          "cacheHitRate": 0.8399116404738886,
+          "cacheHitRate": 0.7846529200541181,
           "streamCancellation": false,
           "throughput": {
-            "p50": 134,
-            "p75": 116,
-            "p90": 97,
-            "p95": 85,
-            "p99": 61.8
+            "p50": 116,
+            "p75": 72,
+            "p90": 46,
+            "p95": 38.3,
+            "p99": 27.06
           }
         },
         {
@@ -9503,14 +9764,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "fb446cbf-c76c-4d49-914b-473b5bb4ccc9",
-          "cacheHitRate": 0.6954862966539732,
+          "cacheHitRate": 0.7824572683757394,
           "streamCancellation": false,
           "throughput": {
-            "p50": 119,
-            "p75": 75,
-            "p90": 62,
-            "p95": 57.75,
-            "p99": 42.15
+            "p50": 90,
+            "p75": 56,
+            "p90": 37,
+            "p95": 32,
+            "p99": 25
           }
         },
         {
@@ -9526,14 +9787,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "7b8e2bf5-6bda-48ba-9561-51150e859c87",
-          "cacheHitRate": 0.11427746693444027,
+          "cacheHitRate": 0.12320408359666077,
           "streamCancellation": true,
           "throughput": {
-            "p50": 78,
-            "p75": 70,
-            "p90": 56,
-            "p95": 53.15,
-            "p99": 46.83
+            "p50": 68,
+            "p75": 53,
+            "p90": 42,
+            "p95": 36,
+            "p99": 30.29
           }
         },
         {
@@ -9549,14 +9810,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "214262f7-b9f8-44a9-860d-001c353a9fb7",
-          "cacheHitRate": 0.7217405212765768,
+          "cacheHitRate": 0.6637928469739448,
           "streamCancellation": false,
           "throughput": {
-            "p50": 108,
-            "p75": 86,
-            "p90": 63,
-            "p95": 49,
-            "p99": 31
+            "p50": 113,
+            "p75": 79,
+            "p90": 48,
+            "p95": 33,
+            "p99": 20
           }
         },
         {
@@ -9572,14 +9833,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "49f32a08-5bb2-47ee-ad99-1c7c0d65c757",
-          "cacheHitRate": 0.682558112049852,
+          "cacheHitRate": 0.5023335788404081,
           "streamCancellation": true,
           "throughput": {
-            "p50": 52,
-            "p75": 47,
-            "p90": 41,
-            "p95": 37,
-            "p99": 23
+            "p50": 47,
+            "p75": 40,
+            "p90": 33,
+            "p95": 29,
+            "p99": 21
           }
         },
         {
@@ -9595,14 +9856,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "7be5e9de-8a58-47e8-ae55-9aae2c3de86a",
-          "cacheHitRate": 0.10795889417193652,
+          "cacheHitRate": 0.12196170587916111,
           "streamCancellation": true,
           "throughput": {
-            "p50": 71,
-            "p75": 63.5,
-            "p90": 51.8,
-            "p95": 47.2,
-            "p99": 38.32
+            "p50": 91,
+            "p75": 65,
+            "p90": 49.8,
+            "p95": 42.3,
+            "p99": 32.76
           }
         },
         {
@@ -9614,41 +9875,18 @@ window.OPEN_MODEL_DATA = {
             0.09,
             2.5
           ],
-          "status": -2,
+          "status": 0,
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "20f01041-8f57-482c-adc3-3f3e5feff1cd",
-          "cacheHitRate": 0.7360806458004747,
+          "cacheHitRate": 0.6988573027715309,
           "streamCancellation": true,
           "throughput": {
-            "p50": 176.5,
-            "p75": 142.25,
-            "p90": 118.3,
-            "p95": 99,
-            "p99": 59.23
-          }
-        },
-        {
-          "provider": "PrimeIntellect",
-          "tag": "primeintellect/fp8",
-          "tier": null,
-          "rates": [
-            0.221,
-            0.046,
-            2.022
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "a5d87341-6ae9-4c73-94c3-447f3c3b6373",
-          "cacheHitRate": 0.05444701582382013,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 150,
-            "p75": 88,
-            "p90": 57,
-            "p95": 40,
-            "p99": 11.69
+            "p50": 222,
+            "p75": 196,
+            "p90": 159.4,
+            "p95": 138.2,
+            "p99": 63
           }
         },
         {
@@ -9664,14 +9902,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "c15e008c-6180-4155-8707-bde541bc7884",
-          "cacheHitRate": 0.38113611659110563,
+          "cacheHitRate": 0.4378366366318884,
           "streamCancellation": true,
           "throughput": {
-            "p50": 37,
-            "p75": 33,
-            "p90": 28,
-            "p95": 25,
-            "p99": 15
+            "p50": 38,
+            "p75": 32,
+            "p90": 27,
+            "p95": 24,
+            "p99": 18
+          }
+        },
+        {
+          "provider": "PrimeIntellect",
+          "tag": "primeintellect/fp8",
+          "tier": null,
+          "rates": [
+            0.24,
+            0.05,
+            2.2
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "a5d87341-6ae9-4c73-94c3-447f3c3b6373",
+          "cacheHitRate": 0.3792228074455589,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 138,
+            "p75": 99,
+            "p90": 66,
+            "p95": 52,
+            "p99": 30.6
           }
         },
         {
@@ -9687,14 +9948,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "a58a4a1f-4e83-4776-a40e-9f55b72783cb",
-          "cacheHitRate": 0.29638604418189907,
+          "cacheHitRate": 0.5321059794950104,
           "streamCancellation": true,
           "throughput": {
-            "p50": 89,
-            "p75": 58.25,
-            "p90": 32,
-            "p95": 27,
-            "p99": 17.33
+            "p50": 97,
+            "p75": 76,
+            "p90": 52,
+            "p95": 45,
+            "p99": 37
           }
         },
         {
@@ -9710,14 +9971,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "adcebe80-d2d9-40e1-a7a4-37444a12860e",
-          "cacheHitRate": 0.7436830133126655,
+          "cacheHitRate": 0.5135461026281676,
           "streamCancellation": true,
           "throughput": {
-            "p50": 95,
-            "p75": 73,
-            "p90": 55,
-            "p95": 45.25,
-            "p99": 25.15
+            "p50": 130,
+            "p75": 110.75,
+            "p90": 86,
+            "p95": 74,
+            "p99": 53.47
           }
         },
         {
@@ -9733,14 +9994,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "ad89633e-dcff-478f-bac3-31fceadc47d2",
-          "cacheHitRate": 0.016809182015676064,
+          "cacheHitRate": 0.05517425988509299,
           "streamCancellation": false,
           "throughput": {
-            "p50": 22,
-            "p75": 16,
-            "p90": 6,
-            "p95": 4,
-            "p99": 3
+            "p50": 25,
+            "p75": 18,
+            "p90": 13,
+            "p95": 11,
+            "p99": 6.23
           }
         },
         {
@@ -9756,14 +10017,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "255a02bd-df93-4ea7-bda9-44d4373aae18",
-          "cacheHitRate": 0.811728857108438,
+          "cacheHitRate": 0.7621155313821188,
           "streamCancellation": false,
           "throughput": {
-            "p50": 68,
-            "p75": 49,
-            "p90": 33.3,
-            "p95": 21,
-            "p99": 11.63
+            "p50": 49.5,
+            "p75": 29.75,
+            "p90": 18.9,
+            "p95": 9.8,
+            "p99": 3
           },
           "write": 0.53125
         },
@@ -9780,14 +10041,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "442be870-dbec-4945-9247-8f74095ee8b5",
-          "cacheHitRate": 0.9458450038417954,
+          "cacheHitRate": 0.9122339881815106,
           "streamCancellation": false,
           "throughput": {
-            "p50": 190,
-            "p75": 141,
-            "p90": 98,
-            "p95": 79,
-            "p99": 43
+            "p50": 198,
+            "p75": 148,
+            "p90": 115,
+            "p95": 92,
+            "p99": 50
           }
         },
         {
@@ -9803,14 +10064,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "11790578-9943-44c2-9d33-ffa8ab355460",
-          "cacheHitRate": 0.15141907367593913,
+          "cacheHitRate": 0.43909480454947397,
           "streamCancellation": false,
           "throughput": {
-            "p50": 162,
-            "p75": 111,
-            "p90": 72,
-            "p95": 53,
-            "p99": 23
+            "p50": 86,
+            "p75": 30,
+            "p90": 12,
+            "p95": 6.5,
+            "p99": 2
           }
         },
         {
@@ -9829,11 +10090,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 32.5,
-            "p75": 23,
-            "p90": 15.9,
-            "p95": 11.45,
-            "p99": 8.09
+            "p50": 20,
+            "p75": 13,
+            "p90": 7.5,
+            "p95": 6,
+            "p99": 3.45
           }
         },
         {
@@ -9849,14 +10110,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "15086968-df2f-4d69-86bb-c74c31644bb6",
-          "cacheHitRate": 0.2666961863932751,
+          "cacheHitRate": 0.2540028973284442,
           "streamCancellation": true,
           "throughput": {
-            "p50": 236,
-            "p75": 150,
-            "p90": 82.4,
-            "p95": 58,
-            "p99": 34
+            "p50": 191.5,
+            "p75": 99,
+            "p90": 60,
+            "p95": 47,
+            "p99": 33.47
           }
         },
         {
@@ -9872,283 +10133,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp16",
           "privacy": "private",
           "endpointId": "8eba9d88-f1f1-4280-a5da-29582a63cb76",
-          "cacheHitRate": 0.4376337056927776,
+          "cacheHitRate": 0.6019606687721841,
           "streamCancellation": true,
           "throughput": {
-            "p50": 1726,
-            "p75": 706.5,
-            "p90": 341.8,
-            "p95": 168.6,
-            "p99": 105.54
-          }
-        }
-      ]
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-pro",
-      "name": "MiMo-V2.6-Pro",
-      "rank": 21,
-      "volume": "732B",
-      "endpoints": [
-        {
-          "provider": "DeepInfra",
-          "tag": "deepinfra/fp8",
-          "tier": null,
-          "rates": [
-            0.387,
-            0.00324,
-            0.783
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "2605413e-4a82-494f-ba65-d75f37ac3f11",
-          "cacheHitRate": 0.5649740370312961,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 46,
-            "p75": 32,
-            "p90": 22,
-            "p95": 18,
-            "p99": 10
-          }
-        },
-        {
-          "provider": "Xiaomi",
-          "tag": "xiaomi/fp8",
-          "tier": null,
-          "rates": [
-            0.435,
-            0.0036,
-            0.87
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "4354fc36-b8ab-4ced-aa8c-0efb6b4523f1",
-          "cacheHitRate": 0.8969864191969508,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 36,
-            "p75": 30,
-            "p90": 23,
-            "p95": 19,
-            "p99": 11
-          }
-        },
-        {
-          "provider": "PrimaLabs",
-          "tag": "primalabs/fp8",
-          "tier": null,
-          "rates": [
-            2.64,
-            0.024,
-            5.28
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "88c54a5a-ef06-404a-9445-9f998779850e",
-          "cacheHitRate": 0.942169347448152,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 121,
-            "p75": 87,
-            "p90": 56,
-            "p95": 40,
-            "p99": 21
-          }
-        }
-      ]
-    },
-    {
-      "id": "thinkingmachines/inkling-2-small",
-      "name": "Inkling 2 Small",
-      "rank": 22,
-      "volume": "678B",
-      "endpoints": [
-        {
-          "provider": "PrimeIntellect",
-          "tag": "primeintellect/flex",
-          "tier": "flex",
-          "rates": [
-            0.075,
-            0.015,
-            0.25
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "05f7ae8d-5a6b-4ad0-98f0-6761bf580ada",
-          "cacheHitRate": 0.979426948339767,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 125,
-            "p75": 90,
-            "p90": 67,
-            "p95": 55,
-            "p99": 43.14
-          }
-        },
-        {
-          "provider": "PrimeIntellect",
-          "tag": "primeintellect/fp4",
-          "tier": null,
-          "rates": [
-            0.15,
-            0.03,
-            0.5
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "f3ffa6f6-7ad5-4e52-b474-180aa53e9c62",
-          "cacheHitRate": 0.9654653989158083,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 123,
-            "p75": 86,
-            "p90": 55,
-            "p95": 41,
-            "p99": 23.2
-          }
-        },
-        {
-          "provider": "DeepInfra",
-          "tag": "deepinfra/fp4",
-          "tier": null,
-          "rates": [
-            0.285,
-            0.0285,
-            0.95
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "bbdb95c2-f953-450c-b1f3-318e8d2f27ac",
-          "cacheHitRate": 0.968202409201908,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 119,
-            "p75": 71,
-            "p90": 38.9,
-            "p95": 28,
-            "p99": 13.99
-          }
-        },
-        {
-          "provider": "PrimeIntellect",
-          "tag": "primeintellect/fast",
-          "tier": "priority",
-          "rates": [
-            0.3,
-            0.06,
-            1
-          ],
-          "status": -2,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "20d97dcb-e388-4982-898f-6093d42edc1b",
-          "cacheHitRate": 0.9749145751406164,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 144,
-            "p75": 112,
-            "p90": 89.6,
-            "p95": 71.8,
-            "p99": 48.76
-          }
-        },
-        {
-          "provider": "Modal",
-          "tag": "modal/nvfp4",
-          "tier": null,
-          "rates": [
-            0.3,
-            0.03,
-            1
-          ],
-          "status": 0,
-          "quantization": "nvfp4",
-          "privacy": "private",
-          "endpointId": "2ecd9d9a-0149-4973-895f-e83ebb873f27",
-          "cacheHitRate": 0.9333349370616705,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 156,
-            "p75": 117,
-            "p90": 82,
-            "p95": 57,
-            "p99": 21.24
-          }
-        },
-        {
-          "provider": "Nebius",
-          "tag": "nebius/fp4",
-          "tier": null,
-          "rates": [
-            0.3,
-            0.06,
-            1
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "821e0440-99a2-49d1-9d90-e230918def0e",
-          "cacheHitRate": 0.9630187601014043,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 14.5,
-            "p75": 5,
-            "p90": 4,
-            "p95": 3,
-            "p99": 3
-          }
-        },
-        {
-          "provider": "Together",
-          "tag": "together",
-          "tier": null,
-          "rates": [
-            0.3,
-            0.03,
-            1
-          ],
-          "status": 0,
-          "quantization": "unknown",
-          "privacy": "private",
-          "endpointId": "bd577d0d-95e5-4587-847b-1d7b8f42f7ba",
-          "cacheHitRate": 0.9185610581422862,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 169,
-            "p75": 112,
-            "p90": 72.1,
-            "p95": 49.05,
-            "p99": 11.81
-          }
-        },
-        {
-          "provider": "Cloudflare",
-          "tag": "cloudflare",
-          "tier": null,
-          "rates": [
-            0.3,
-            0.03,
-            1
-          ],
-          "status": 0,
-          "quantization": "unknown",
-          "privacy": "private",
-          "endpointId": "08ab65a7-9311-4af8-91c9-572b78619d03",
-          "cacheHitRate": 0.9721378655469518,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 208,
-            "p75": 126.25,
-            "p90": 65.9,
-            "p95": 46,
-            "p99": 26.09
+            "p50": 595,
+            "p75": 348,
+            "p90": 254,
+            "p95": 201,
+            "p99": 125
           }
         }
       ]
@@ -10157,60 +10149,14 @@ window.OPEN_MODEL_DATA = {
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek V4 Pro 0423",
       "rank": 23,
-      "volume": "674B",
+      "volume": "665B",
       "endpoints": [
-        {
-          "provider": "Baidu",
-          "tag": "baidu/fp8",
-          "tier": null,
-          "rates": [
-            0.20787,
-            0.01722,
-            0.41574
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "48f7c1a9-3b0c-4f31-a55b-4650d37e35f3",
-          "cacheHitRate": 0.8507995953151848,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 58,
-            "p75": 50,
-            "p90": 39,
-            "p95": 34,
-            "p99": 27
-          }
-        },
-        {
-          "provider": "StreamLake",
-          "tag": "streamlake/fp8",
-          "tier": null,
-          "rates": [
-            0.2088,
-            0.0174,
-            0.4176
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "b3598fb1-4093-4373-93ec-4c671abaf943",
-          "cacheHitRate": 0.8547077053475063,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 42,
-            "p75": 37,
-            "p90": 31,
-            "p95": 28,
-            "p99": 21
-          }
-        },
         {
           "provider": "Relace",
           "tag": "relace/fp4",
           "tier": null,
           "rates": [
-            0.89,
+            0.888188,
             0.2,
             1.5069
           ],
@@ -10218,14 +10164,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "2ea81970-3427-4ca6-a707-824832e58904",
-          "cacheHitRate": 0.8334740280996374,
+          "cacheHitRate": 0.8173337698715127,
           "streamCancellation": true,
           "throughput": {
-            "p50": 81,
-            "p75": 41,
-            "p90": 24,
-            "p95": 19,
-            "p99": 11
+            "p50": 92,
+            "p75": 68,
+            "p90": 44,
+            "p95": 29,
+            "p99": 12
+          }
+        },
+        {
+          "provider": "StreamLake",
+          "tag": "streamlake/fp8",
+          "tier": null,
+          "rates": [
+            0.898188,
+            0.074849,
+            1.796376
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "b3598fb1-4093-4373-93ec-4c671abaf943",
+          "cacheHitRate": 0.8664858699303889,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 39,
+            "p75": 33,
+            "p90": 27,
+            "p95": 23,
+            "p99": 15
           }
         },
         {
@@ -10237,18 +10206,18 @@ window.OPEN_MODEL_DATA = {
             0.08,
             1.7
           ],
-          "status": 0,
+          "status": -5,
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "6ee768ff-a2d0-4d3c-8318-0d7ffd338418",
-          "cacheHitRate": 0.6053260881430694,
+          "cacheHitRate": 0.8232609241589077,
           "streamCancellation": false,
           "throughput": {
-            "p50": 40,
-            "p75": 35,
-            "p90": 30,
-            "p95": 27,
-            "p99": 23
+            "p50": 35,
+            "p75": 30,
+            "p90": 24,
+            "p95": 16.4,
+            "p99": 3
           }
         },
         {
@@ -10264,14 +10233,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "704e044d-eeb4-468d-902d-ac25b913bdb9",
-          "cacheHitRate": 0.7972736457934386,
+          "cacheHitRate": 0.5574870243982929,
           "streamCancellation": true,
           "throughput": {
-            "p50": 43,
-            "p75": 32,
-            "p90": 26,
-            "p95": 21.2,
-            "p99": 14
+            "p50": 51.5,
+            "p75": 37,
+            "p90": 31.5,
+            "p95": 30,
+            "p99": 28.65
           }
         },
         {
@@ -10287,14 +10256,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "9b918aa8-bd4d-4489-b665-df3f6df60aec",
-          "cacheHitRate": 0.6534549438648868,
+          "cacheHitRate": 0.8085932821653102,
           "streamCancellation": true,
           "throughput": {
-            "p50": 59,
-            "p75": 49,
-            "p90": 41,
-            "p95": 36,
-            "p99": 30
+            "p50": 52,
+            "p75": 43,
+            "p90": 35,
+            "p95": 29,
+            "p99": 17
           }
         },
         {
@@ -10310,14 +10279,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "b78e06e2-7021-47a2-b71e-53534b9ef7e8",
-          "cacheHitRate": 0.6826359560630633,
+          "cacheHitRate": 0.8319492292977034,
           "streamCancellation": true,
           "throughput": {
-            "p50": 56,
-            "p75": 45,
-            "p90": 36,
-            "p95": 31,
-            "p99": 15.36
+            "p50": 49,
+            "p75": 35,
+            "p90": 24,
+            "p95": 19,
+            "p99": 10
           }
         },
         {
@@ -10333,14 +10302,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "8cd1049b-ad0c-440b-a5a5-1639856d255d",
-          "cacheHitRate": 0.7184786903892348,
+          "cacheHitRate": 0.8613614981594742,
           "streamCancellation": false,
           "throughput": {
-            "p50": 40,
-            "p75": 35,
-            "p90": 29,
-            "p95": 26,
-            "p99": 19.61
+            "p50": 35,
+            "p75": 26,
+            "p90": 21,
+            "p95": 17,
+            "p99": 11
           }
         },
         {
@@ -10356,14 +10325,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "643784db-707e-46ae-9de6-1a9893b66826",
-          "cacheHitRate": 0.8795796823406533,
+          "cacheHitRate": 0.7717954835603309,
           "streamCancellation": false,
           "throughput": {
-            "p50": 38,
-            "p75": 36,
-            "p90": 32.2,
-            "p95": 29,
-            "p99": 25
+            "p50": 44,
+            "p75": 40,
+            "p90": 33,
+            "p95": 28,
+            "p99": 17.18
           }
         },
         {
@@ -10379,14 +10348,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "8b7cc94e-51ee-4ae6-ad04-5351067df6b1",
-          "cacheHitRate": 0.3656263904722003,
+          "cacheHitRate": 0.6602783076890444,
           "streamCancellation": true,
           "throughput": {
-            "p50": 60,
-            "p75": 48,
+            "p50": 33.5,
+            "p75": 25,
+            "p90": 16.7,
+            "p95": 13,
+            "p99": 9
+          }
+        },
+        {
+          "provider": "Baidu",
+          "tag": "baidu/fp8",
+          "tier": null,
+          "rates": [
+            1.69,
+            0.14,
+            3.38
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "48f7c1a9-3b0c-4f31-a55b-4650d37e35f3",
+          "cacheHitRate": 0.675163407691482,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 48,
+            "p75": 41,
             "p90": 35,
-            "p95": 28.45,
-            "p99": 16.18
+            "p95": 30,
+            "p99": 21.78
           }
         },
         {
@@ -10402,14 +10394,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "6796208c-d124-4f20-b1bd-b27d93dd1d8d",
-          "cacheHitRate": 0.837578045251288,
+          "cacheHitRate": 0.790358909022779,
           "streamCancellation": true,
           "throughput": {
-            "p50": 70,
-            "p75": 49,
-            "p90": 37,
-            "p95": 31,
-            "p99": 16.01
+            "p50": 83,
+            "p75": 54,
+            "p90": 35,
+            "p95": 27,
+            "p99": 14
           }
         },
         {
@@ -10425,45 +10417,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "c102b371-8bf2-45bf-85e2-5404566a23d1",
-          "cacheHitRate": 0.8036960319815128,
+          "cacheHitRate": 0.8575669420709726,
           "streamCancellation": true,
           "throughput": {
-            "p50": 50,
-            "p75": 39,
-            "p90": 32,
-            "p95": 23,
-            "p99": 11.54
-          }
-        }
-      ]
-    },
-    {
-      "id": "nvidia/nemotron-3.5-lightning:free",
-      "name": "Nemotron 3.5 Lightning (free)",
-      "rank": 24,
-      "volume": "631B",
-      "endpoints": [
-        {
-          "provider": "Nvidia",
-          "tag": "nvidia/nvfp4",
-          "tier": null,
-          "rates": [
-            0,
-            null,
-            0
-          ],
-          "status": 0,
-          "quantization": "nvfp4",
-          "privacy": "train",
-          "endpointId": "022e8198-179c-47a3-a359-9147cb1b8909",
-          "cacheHitRate": 0.8038550413138383,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 98,
-            "p75": 66,
-            "p90": 41,
-            "p95": 28,
-            "p99": 7
+            "p50": 46,
+            "p75": 34,
+            "p90": 25,
+            "p95": 20,
+            "p99": 12
           }
         }
       ]
@@ -10471,8 +10432,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "google/gemma-4-31b-it",
       "name": "Gemma 4 31B",
-      "rank": 25,
-      "volume": "625B",
+      "rank": 24,
+      "volume": "638B",
       "endpoints": [
         {
           "provider": "KT",
@@ -10487,14 +10448,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "3e3da00f-bda9-4758-9b95-0743c3b8c727",
-          "cacheHitRate": 0.2189407779541858,
+          "cacheHitRate": 0.1911596758001165,
           "streamCancellation": false,
           "throughput": {
-            "p50": 123.5,
-            "p75": 80,
-            "p90": 40,
-            "p95": 25,
-            "p99": 9.91
+            "p50": 131,
+            "p75": 87,
+            "p90": 51,
+            "p95": 32,
+            "p99": 11
           }
         },
         {
@@ -10510,14 +10471,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "a3bb7748-8088-4463-a894-4b19c64045bd",
-          "cacheHitRate": 0.5258176268141002,
+          "cacheHitRate": 0.49345234444302516,
           "streamCancellation": true,
           "throughput": {
-            "p50": 65,
+            "p50": 69,
             "p75": 51,
-            "p90": 38,
-            "p95": 29,
-            "p99": 15
+            "p90": 35,
+            "p95": 28,
+            "p99": 17
           }
         },
         {
@@ -10533,14 +10494,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "29b94af5-d8f8-419a-9cf1-ae1f2831142b",
-          "cacheHitRate": 0.40653468667479337,
+          "cacheHitRate": 0.428259243203766,
           "streamCancellation": true,
           "throughput": {
-            "p50": 45,
-            "p75": 37,
-            "p90": 28,
-            "p95": 23,
-            "p99": 16
+            "p50": 44,
+            "p75": 35,
+            "p90": 27,
+            "p95": 22,
+            "p99": 14
           }
         },
         {
@@ -10556,14 +10517,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "endpointId": "5a7d69c8-0cb3-4b4b-995d-c711e42bd42e",
-          "cacheHitRate": 0.6723920617702991,
+          "cacheHitRate": 0.8269784992985691,
           "streamCancellation": true,
           "throughput": {
-            "p50": 23,
-            "p75": 20,
-            "p90": 16,
-            "p95": 12,
-            "p99": 6.46
+            "p50": 21,
+            "p75": 18,
+            "p90": 15,
+            "p95": 13,
+            "p99": 9
           }
         },
         {
@@ -10579,14 +10540,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "2865d685-c39a-4884-8e64-968d7e398872",
-          "cacheHitRate": 0.4166716020560082,
+          "cacheHitRate": 0.20712491085823034,
           "streamCancellation": false,
           "throughput": {
-            "p50": 93,
-            "p75": 72,
-            "p90": 52,
-            "p95": 41,
-            "p99": 20
+            "p50": 86,
+            "p75": 63,
+            "p90": 45,
+            "p95": 34,
+            "p99": 17
           }
         },
         {
@@ -10602,19 +10563,19 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "0178c93a-f177-44c9-8873-ac815d9ac7fe",
-          "cacheHitRate": 0.4515925817433988,
+          "cacheHitRate": 0.48276450061938675,
           "streamCancellation": true,
           "throughput": {
-            "p50": 61,
-            "p75": 49,
-            "p90": 38,
-            "p95": 31,
-            "p99": 14
+            "p50": 54,
+            "p75": 42,
+            "p90": 34,
+            "p95": 28,
+            "p99": 17
           }
         },
         {
           "provider": "Crusoe",
-          "tag": "crusoe/bf16",
+          "tag": "crusoe",
           "tier": null,
           "rates": [
             0.14,
@@ -10622,17 +10583,17 @@ window.OPEN_MODEL_DATA = {
             0.4
           ],
           "status": 0,
-          "quantization": "bf16",
+          "quantization": "unknown",
           "privacy": "private",
           "endpointId": "443b1870-80be-434d-81f5-919b8d44d17e",
-          "cacheHitRate": 0.39754718366212477,
+          "cacheHitRate": 0.3122078942613994,
           "streamCancellation": true,
           "throughput": {
-            "p50": 52,
-            "p75": 38,
-            "p90": 28,
-            "p95": 22,
-            "p99": 15
+            "p50": 79,
+            "p75": 55,
+            "p90": 40,
+            "p95": 34,
+            "p99": 25
           }
         },
         {
@@ -10648,14 +10609,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "5f39227d-1f41-4e5f-858f-5798bfb80e5e",
-          "cacheHitRate": 0.14938434152345564,
+          "cacheHitRate": 0.1275575820187342,
           "streamCancellation": true,
           "throughput": {
-            "p50": 90,
-            "p75": 64,
-            "p90": 44,
-            "p95": 33,
-            "p99": 19
+            "p50": 101,
+            "p75": 72,
+            "p90": 50,
+            "p95": 39,
+            "p99": 22
           }
         },
         {
@@ -10671,37 +10632,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "9d4644e9-a5e5-41f4-b810-d75f484d2c24",
-          "cacheHitRate": 0.30420611212207904,
+          "cacheHitRate": 0.3378020732596474,
           "streamCancellation": true,
           "throughput": {
-            "p50": 44,
-            "p75": 35,
-            "p90": 26,
-            "p95": 20,
-            "p99": 13
-          }
-        },
-        {
-          "provider": "PrimeIntellect",
-          "tag": "primeintellect/fp8",
-          "tier": null,
-          "rates": [
-            0.154,
-            0.077,
-            0.258
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "ea26af86-c836-47ea-a693-ec01e27aa096",
-          "cacheHitRate": 0.24927079046263537,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 38,
-            "p75": 23,
-            "p90": 13,
-            "p95": 11,
-            "p99": 6
+            "p50": 61,
+            "p75": 46,
+            "p90": 31,
+            "p95": 25,
+            "p99": 15
           }
         },
         {
@@ -10720,11 +10658,34 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 33,
-            "p75": 25,
-            "p90": 15,
-            "p95": 13,
-            "p99": 11
+            "p50": 19,
+            "p75": 14,
+            "p90": 10,
+            "p95": 9,
+            "p99": 5
+          }
+        },
+        {
+          "provider": "PrimeIntellect",
+          "tag": "primeintellect/fp8",
+          "tier": null,
+          "rates": [
+            0.186,
+            0.093,
+            0.312
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "ea26af86-c836-47ea-a693-ec01e27aa096",
+          "cacheHitRate": 0.35581706692365006,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 31,
+            "p75": 24,
+            "p90": 14,
+            "p95": 11.25,
+            "p99": 8
           }
         },
         {
@@ -10743,11 +10704,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 27,
+            "p50": 19,
             "p75": 15,
             "p90": 12,
             "p95": 10,
-            "p99": 6
+            "p99": 7
           }
         },
         {
@@ -10766,10 +10727,10 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 17,
-            "p75": 12,
+            "p50": 19,
+            "p75": 14,
             "p90": 9,
-            "p95": 7,
+            "p95": 8,
             "p99": 5
           }
         },
@@ -10786,14 +10747,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "69779263-75b9-49dd-ae98-7da89f4d9bae",
-          "cacheHitRate": 0.4472257218091248,
+          "cacheHitRate": 0.23605340930127722,
           "streamCancellation": true,
           "throughput": {
-            "p50": 137,
-            "p75": 94,
-            "p90": 72,
-            "p95": 63,
-            "p99": 39
+            "p50": 132,
+            "p75": 104,
+            "p90": 76,
+            "p95": 59,
+            "p99": 38
           }
         },
         {
@@ -10812,11 +10773,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 173,
-            "p75": 117.75,
-            "p90": 80.3,
-            "p95": 58.15,
-            "p99": 34.98
+            "p50": 171,
+            "p75": 118.25,
+            "p90": 87,
+            "p95": 62.5,
+            "p99": 32.3
           }
         },
         {
@@ -10832,14 +10793,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "bb363372-c31e-44ce-b876-9f32cb4b169f",
-          "cacheHitRate": 0.5484758077811954,
+          "cacheHitRate": 0.5347660958307529,
           "streamCancellation": true,
           "throughput": {
-            "p50": 240,
-            "p75": 197,
-            "p90": 161,
-            "p95": 128,
-            "p99": 88
+            "p50": 191,
+            "p75": 152.75,
+            "p90": 114,
+            "p95": 88,
+            "p99": 57
           }
         },
         {
@@ -10851,18 +10812,49 @@ window.OPEN_MODEL_DATA = {
             0.25,
             1
           ],
-          "status": -5,
+          "status": 0,
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "5cbbae78-c69d-4a66-94b4-159975f8634c",
-          "cacheHitRate": 0.351035803233376,
+          "cacheHitRate": 0.09302270741637259,
           "streamCancellation": false,
           "throughput": {
-            "p50": 58,
-            "p75": 55,
-            "p90": 47,
-            "p95": 32.5,
-            "p99": 14.5
+            "p50": 45,
+            "p75": 37,
+            "p90": 26,
+            "p95": 17,
+            "p99": 6.49
+          }
+        }
+      ]
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "Nemotron 3.5 Lightning (free)",
+      "rank": 25,
+      "volume": "514B",
+      "endpoints": [
+        {
+          "provider": "Nvidia",
+          "tag": "nvidia/nvfp4",
+          "tier": null,
+          "rates": [
+            0,
+            null,
+            0
+          ],
+          "status": 0,
+          "quantization": "nvfp4",
+          "privacy": "train",
+          "endpointId": "022e8198-179c-47a3-a359-9147cb1b8909",
+          "cacheHitRate": 0.7937321010431112,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 103,
+            "p75": 70,
+            "p90": 43,
+            "p95": 30,
+            "p99": 11
           }
         }
       ]
@@ -10871,31 +10863,8 @@ window.OPEN_MODEL_DATA = {
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen3.6 35B A3B",
       "rank": 26,
-      "volume": "592B",
+      "volume": "491B",
       "endpoints": [
-        {
-          "provider": "PrimeIntellect",
-          "tag": "primeintellect/flex",
-          "tier": "flex",
-          "rates": [
-            0.05,
-            0.045,
-            0.376
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "3c1cf9fa-ff00-42ec-8ee8-01b7d47f1b91",
-          "cacheHitRate": 0.17745267632086195,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 285,
-            "p75": 144.5,
-            "p90": 86.6,
-            "p95": 62,
-            "p99": 31.06
-          }
-        },
         {
           "provider": "Darkbloom",
           "tag": "darkbloom/fp4",
@@ -10909,14 +10878,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "endpointId": "babd4746-9e93-4855-8578-4b40539a5f4a",
-          "cacheHitRate": 0.1272598470521927,
+          "cacheHitRate": 0.42823482049779166,
           "streamCancellation": false,
           "throughput": {
-            "p50": 45,
-            "p75": 38,
-            "p90": 32,
-            "p95": 29,
-            "p99": 19
+            "p50": 53,
+            "p75": 37,
+            "p90": 27,
+            "p95": 21,
+            "p99": 12
+          }
+        },
+        {
+          "provider": "PrimeIntellect",
+          "tag": "primeintellect/flex",
+          "tier": "flex",
+          "rates": [
+            0.06,
+            0.054,
+            0.45
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "3c1cf9fa-ff00-42ec-8ee8-01b7d47f1b91",
+          "cacheHitRate": 0.2962732442702331,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 376.5,
+            "p75": 340,
+            "p90": 297.2,
+            "p95": 276.35,
+            "p99": 184.49
           }
         },
         {
@@ -10932,15 +10924,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "1202fc7c-2fd7-4678-ab1b-a43c8aeb3465",
-          "cacheHitRate": 0.6917294818629358,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 135,
-            "p75": 94,
-            "p90": 67,
-            "p95": 57,
-            "p99": 47.36
-          }
+          "cacheHitRate": 0.6944302826658361,
+          "streamCancellation": true
         },
         {
           "provider": "Ambient",
@@ -10955,14 +10940,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "c0a694e3-0317-4a15-8c53-14a8cf4d116a",
-          "cacheHitRate": 0.4334927289284429,
+          "cacheHitRate": 0.29105563259644185,
           "streamCancellation": false,
           "throughput": {
-            "p50": 125,
-            "p75": 90.5,
-            "p90": 68,
-            "p95": 59,
-            "p99": 35.36
+            "p50": 100.5,
+            "p75": 69,
+            "p90": 48,
+            "p95": 39,
+            "p99": 25
           }
         },
         {
@@ -10978,14 +10963,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "13884dd2-337d-4b36-a853-606e5eb1049a",
-          "cacheHitRate": 0.39568407240604964,
+          "cacheHitRate": 0.28858223266871863,
           "streamCancellation": true,
           "throughput": {
-            "p50": 127,
-            "p75": 118,
-            "p90": 102,
-            "p95": 81,
-            "p99": 52
+            "p50": 156,
+            "p75": 128,
+            "p90": 93,
+            "p95": 74,
+            "p99": 51.1
           }
         },
         {
@@ -11001,14 +10986,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "4b2c2cec-2b41-42d0-adf6-131c28558141",
-          "cacheHitRate": 0.07757279717453312,
+          "cacheHitRate": 0.4990532683033491,
           "streamCancellation": true,
           "throughput": {
-            "p50": 71,
-            "p75": 64,
-            "p90": 57,
-            "p95": 52,
-            "p99": 38
+            "p50": 77,
+            "p75": 69,
+            "p90": 61,
+            "p95": 55,
+            "p99": 32
           }
         },
         {
@@ -11024,14 +11009,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "8858bfd6-7383-41fa-8cc1-f14511cb2e09",
-          "cacheHitRate": 0.2437684110459263,
+          "cacheHitRate": 0.45321256351940725,
           "streamCancellation": true,
           "throughput": {
-            "p50": 151,
-            "p75": 114,
-            "p90": 78,
-            "p95": 54,
-            "p99": 32.68
+            "p50": 192,
+            "p75": 167,
+            "p90": 124.5,
+            "p95": 35.45,
+            "p99": 19
           }
         },
         {
@@ -11047,14 +11032,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "35f996a0-1f00-4ec8-bf24-b0e4c510ef6d",
-          "cacheHitRate": 0.5469309053462491,
+          "cacheHitRate": 0.7044437686773866,
           "streamCancellation": true,
           "throughput": {
-            "p50": 146,
-            "p75": 121,
-            "p90": 84.9,
-            "p95": 56.9,
-            "p99": 38.96
+            "p50": 55,
+            "p75": 32,
+            "p90": 22,
+            "p95": 16,
+            "p99": 5.71
           }
         },
         {
@@ -11062,22 +11047,22 @@ window.OPEN_MODEL_DATA = {
           "tag": "primeintellect/fp8",
           "tier": null,
           "rates": [
-            0.116,
-            0.105,
-            0.872
+            0.114,
+            0.103,
+            0.857
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "1c5860b5-80d6-41c5-aea6-70a8bdb7b694",
-          "cacheHitRate": 0.37685573551286605,
+          "cacheHitRate": 0.6012694677929376,
           "streamCancellation": false,
           "throughput": {
-            "p50": 231,
-            "p75": 158,
-            "p90": 105,
-            "p95": 81.9,
-            "p99": 50.98
+            "p50": 242,
+            "p75": 161,
+            "p90": 112,
+            "p95": 89,
+            "p99": 58
           }
         },
         {
@@ -11093,14 +11078,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "e7e13863-80ed-4593-8244-13d22d5983b9",
-          "cacheHitRate": 0.35847792945268153,
+          "cacheHitRate": 0.3944469831111265,
           "streamCancellation": true,
           "throughput": {
-            "p50": 184.5,
-            "p75": 152.75,
-            "p90": 122.6,
-            "p95": 96.45,
-            "p99": 40.29
+            "p50": 193,
+            "p75": 42,
+            "p90": 29,
+            "p95": 22,
+            "p99": 10.06
           }
         },
         {
@@ -11116,14 +11101,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "a491b9f8-152a-4bfc-a416-c065ab794417",
-          "cacheHitRate": 0.33063571431868977,
+          "cacheHitRate": 0.4756317077362704,
           "streamCancellation": false,
           "throughput": {
-            "p50": 391,
-            "p75": 277.25,
-            "p90": 165.6,
-            "p95": 131.65,
-            "p99": 84.3
+            "p50": 383,
+            "p75": 308,
+            "p90": 166,
+            "p95": 109.15,
+            "p99": 68
           }
         },
         {
@@ -11142,11 +11127,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 30,
-            "p75": 12,
-            "p90": 4,
-            "p95": 3,
-            "p99": 3
+            "p50": 36,
+            "p75": 29,
+            "p90": 21.6,
+            "p95": 20,
+            "p99": 18.58
           }
         }
       ]
@@ -11155,7 +11140,7 @@ window.OPEN_MODEL_DATA = {
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Inkling 2 Mini",
       "rank": 27,
-      "volume": "562B",
+      "volume": "473B",
       "endpoints": [
         {
           "provider": "Darkbloom",
@@ -11163,21 +11148,21 @@ window.OPEN_MODEL_DATA = {
           "tier": null,
           "rates": [
             0.02625,
-            0.013125,
+            0.01176,
             0.105
           ],
           "status": 0,
           "quantization": "nvfp4",
           "privacy": "logs",
           "endpointId": "38496bf2-cd9b-44a3-a49d-fdc850780cef",
-          "cacheHitRate": 0.7492882440037387,
+          "cacheHitRate": 0.5330631835197466,
           "streamCancellation": false,
           "throughput": {
-            "p50": 43,
-            "p75": 29,
-            "p90": 21,
-            "p95": 16,
-            "p99": 7.94
+            "p50": 42,
+            "p75": 33,
+            "p90": 24,
+            "p95": 19,
+            "p99": 9.23
           }
         },
         {
@@ -11193,14 +11178,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "8bf76872-6b27-4330-a856-b778aaec0143",
-          "cacheHitRate": 0.9077799763612844,
+          "cacheHitRate": 0.9021641478329946,
           "streamCancellation": false,
           "throughput": {
-            "p50": 50,
-            "p75": 33.5,
-            "p90": 25,
-            "p95": 22,
-            "p99": 18.38
+            "p50": 68,
+            "p75": 43.25,
+            "p90": 21,
+            "p95": 12,
+            "p99": 7
           }
         },
         {
@@ -11216,14 +11201,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "d6bf0dca-c496-4e78-8c90-bf0a2f4d8b12",
-          "cacheHitRate": 0.9402068791874115,
+          "cacheHitRate": 0.9301756847075117,
           "streamCancellation": false,
           "throughput": {
-            "p50": 128,
-            "p75": 90,
-            "p90": 65,
-            "p95": 51.55,
-            "p99": 22
+            "p50": 182,
+            "p75": 116,
+            "p90": 73,
+            "p95": 50,
+            "p99": 19
           }
         },
         {
@@ -11239,14 +11224,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "57436017-1fca-40fe-a7f0-25e9c4977e2f",
-          "cacheHitRate": 0.7786843243282858,
+          "cacheHitRate": 0.8943065547808394,
           "streamCancellation": true,
           "throughput": {
-            "p50": 352,
-            "p75": 253,
-            "p90": 176.4,
-            "p95": 120,
-            "p99": 75
+            "p50": 139,
+            "p75": 84,
+            "p90": 58,
+            "p95": 45,
+            "p99": 26.9
           }
         },
         {
@@ -11262,14 +11247,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "79706ebb-13e8-4c8e-9a54-8c0d406c0f70",
-          "cacheHitRate": 0.9166570361833899,
+          "cacheHitRate": 0.8772031440684909,
           "streamCancellation": true,
           "throughput": {
-            "p50": 69.5,
-            "p75": 51,
-            "p90": 29,
-            "p95": 14,
-            "p99": 4
+            "p50": 123,
+            "p75": 76,
+            "p90": 35.8,
+            "p95": 26.8,
+            "p99": 20.4
           }
         },
         {
@@ -11285,14 +11270,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "f0f11365-4a95-4745-8913-6f6ee0711667",
-          "cacheHitRate": 0.8945349489979779,
+          "cacheHitRate": 0.9286788883003395,
           "streamCancellation": false,
           "throughput": {
-            "p50": 246,
-            "p75": 164,
-            "p90": 94,
-            "p95": 64.65,
-            "p99": 41.73
+            "p50": 120,
+            "p75": 83,
+            "p90": 66,
+            "p95": 55.2,
+            "p99": 41.04
           }
         }
       ]
@@ -11301,7 +11286,7 @@ window.OPEN_MODEL_DATA = {
       "id": "mistralai/mistral-nemo",
       "name": "Mistral Nemo",
       "rank": 28,
-      "volume": "431B",
+      "volume": "444B",
       "endpoints": [
         {
           "provider": "Io Net",
@@ -11316,14 +11301,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "3a7bd110-77e6-43b7-aa15-c18f1f68feb8",
-          "cacheHitRate": 0.48487217292007945,
+          "cacheHitRate": 0.44882677741343424,
           "streamCancellation": true,
           "throughput": {
-            "p50": 56,
-            "p75": 46,
-            "p90": 38,
-            "p95": 33,
-            "p99": 20
+            "p50": 39,
+            "p75": 33,
+            "p90": 28,
+            "p95": 25,
+            "p99": 16
           }
         },
         {
@@ -11342,11 +11327,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 34,
-            "p75": 29,
-            "p90": 22,
-            "p95": 15.8,
-            "p99": 13.16
+            "p50": 60,
+            "p75": 51,
+            "p90": 41,
+            "p95": 38.5,
+            "p99": 34.5
           }
         },
         {
@@ -11365,10 +11350,10 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 33,
-            "p75": 29,
-            "p90": 26,
-            "p95": 24,
+            "p50": 38,
+            "p75": 33,
+            "p90": 29,
+            "p95": 26,
             "p99": 20
           }
         },
@@ -11385,14 +11370,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "endpointId": "b965261d-82bb-42e7-8612-c843f41fe0fd",
-          "cacheHitRate": 0.5176918910296425,
+          "cacheHitRate": 0.4047888892996545,
           "streamCancellation": false,
           "throughput": {
             "p50": 42,
-            "p75": 35,
-            "p90": 26,
-            "p95": 17,
-            "p99": 8
+            "p75": 36,
+            "p90": 30,
+            "p95": 24,
+            "p99": 10
           }
         },
         {
@@ -11404,18 +11389,18 @@ window.OPEN_MODEL_DATA = {
             null,
             0.03
           ],
-          "status": -5,
+          "status": 0,
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "0e9c6d0e-d8d9-4bdb-a33c-e54a7d3dfb4e",
-          "cacheHitRate": 0.1373372344824524,
+          "cacheHitRate": 0.10236275887219075,
           "streamCancellation": true,
           "throughput": {
-            "p50": 20,
-            "p75": 16,
-            "p90": 12,
-            "p95": 9.75,
-            "p99": 3.75
+            "p50": 75,
+            "p75": 60,
+            "p90": 43,
+            "p95": 32.05,
+            "p99": 20
           }
         },
         {
@@ -11431,14 +11416,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "7976d48d-5d84-4f0f-b54f-336663ad26d7",
-          "cacheHitRate": 0.7619661125022692,
+          "cacheHitRate": 0.7626767832113347,
           "streamCancellation": false,
           "throughput": {
-            "p50": 98,
-            "p75": 78,
-            "p90": 60,
-            "p95": 49.2,
-            "p99": 21
+            "p50": 96,
+            "p75": 72,
+            "p90": 58,
+            "p95": 51,
+            "p99": 37
           }
         }
       ]
@@ -11447,7 +11432,7 @@ window.OPEN_MODEL_DATA = {
       "id": "minimax/minimax-m3",
       "name": "MiniMax M3",
       "rank": 29,
-      "volume": "425B",
+      "volume": "395B",
       "endpoints": [
         {
           "provider": "DeepInfra",
@@ -11462,14 +11447,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "32731525-634b-41b6-a582-5f6a1a95fc9d",
-          "cacheHitRate": 0.8416437454535604,
+          "cacheHitRate": 0.7806817895370545,
           "streamCancellation": true,
           "throughput": {
-            "p50": 31,
-            "p75": 19.75,
-            "p90": 8,
-            "p95": 4.75,
-            "p99": 3
+            "p50": 33.5,
+            "p75": 24,
+            "p90": 20.5,
+            "p95": 14.95,
+            "p99": 11.37
           }
         },
         {
@@ -11485,14 +11470,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "b4c27216-5aed-4eac-ac2e-e3109cc778e7",
-          "cacheHitRate": 0.8445220734407166,
+          "cacheHitRate": 0.752965565396277,
           "streamCancellation": true,
           "throughput": {
-            "p50": 175,
-            "p75": 114,
-            "p90": 79,
-            "p95": 63,
-            "p99": 40
+            "p50": 117,
+            "p75": 82,
+            "p90": 59,
+            "p95": 46,
+            "p99": 30
           }
         },
         {
@@ -11508,14 +11493,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "b7674b48-d188-4cd1-96af-e7cf9643d3c8",
-          "cacheHitRate": 0.5634499728558883,
+          "cacheHitRate": 0.8066437325079602,
           "streamCancellation": true,
           "throughput": {
-            "p50": 47,
-            "p75": 39,
-            "p90": 25,
-            "p95": 14,
-            "p99": 5
+            "p50": 32,
+            "p75": 27,
+            "p90": 23,
+            "p95": 20,
+            "p99": 11
           }
         },
         {
@@ -11531,14 +11516,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "54f0ed93-658b-4143-ba10-65f20bf0da95",
-          "cacheHitRate": 0.8261618759425476,
+          "cacheHitRate": 0.8199785577600088,
           "streamCancellation": true,
           "throughput": {
-            "p50": 41,
-            "p75": 28,
-            "p90": 12,
-            "p95": 7,
-            "p99": 2.75
+            "p50": 56,
+            "p75": 33,
+            "p90": 26,
+            "p95": 21,
+            "p99": 12
           }
         },
         {
@@ -11554,14 +11539,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "20cc2ca2-c6bd-40f6-8ad9-ad93bc8d20a7",
-          "cacheHitRate": 0.8092207456285655,
+          "cacheHitRate": 0.8484139711254367,
           "streamCancellation": true,
           "throughput": {
-            "p50": 129,
-            "p75": 94,
-            "p90": 61.2,
-            "p95": 46,
-            "p99": 26.24
+            "p50": 74,
+            "p75": 56,
+            "p90": 38,
+            "p95": 28.7,
+            "p99": 12
           }
         },
         {
@@ -11577,14 +11562,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "03ef79d0-404d-4955-92c8-242957fe371a",
-          "cacheHitRate": 0.749658798222279,
+          "cacheHitRate": 0.802551749453226,
           "streamCancellation": true,
           "throughput": {
-            "p50": 135,
-            "p75": 107,
-            "p90": 83,
-            "p95": 54.25,
-            "p99": 26.15
+            "p50": 52,
+            "p75": 34,
+            "p90": 20,
+            "p95": 11,
+            "p99": 5.96
           }
         }
       ]
@@ -11593,7 +11578,7 @@ window.OPEN_MODEL_DATA = {
       "id": "openai/gpt-oss-120b",
       "name": "gpt-oss-120b",
       "rank": 30,
-      "volume": "383B",
+      "volume": "393B",
       "endpoints": [
         {
           "provider": "Near AI",
@@ -11608,14 +11593,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "cb90ebe8-debc-4bf6-a79f-c1f0f2fbbe88",
-          "cacheHitRate": 0.2419376167313474,
+          "cacheHitRate": 0.7494603668451421,
           "streamCancellation": true,
           "throughput": {
-            "p50": 28,
-            "p75": 22,
-            "p90": 18,
-            "p95": 15,
-            "p99": 9
+            "p50": 83,
+            "p75": 67,
+            "p90": 57,
+            "p95": 52,
+            "p99": 42
           }
         },
         {
@@ -11631,14 +11616,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "endpointId": "060d5b0c-6673-45f8-9b66-5679aa6e6d51",
-          "cacheHitRate": 0.8901695634507543,
+          "cacheHitRate": 0.8539423940829541,
           "streamCancellation": true,
           "throughput": {
-            "p50": 13,
-            "p75": 12,
-            "p90": 11,
-            "p95": 11,
-            "p99": 10
+            "p50": 53,
+            "p75": 49,
+            "p90": 40,
+            "p95": 36,
+            "p99": 27
           }
         },
         {
@@ -11654,14 +11639,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "5595698f-9ce8-4aa8-8037-f0d7d3c13d2a",
-          "cacheHitRate": 0.11285203760244587,
+          "cacheHitRate": 0.6816658595392486,
           "streamCancellation": true,
           "throughput": {
-            "p50": 65,
-            "p75": 55,
-            "p90": 47,
-            "p95": 42,
-            "p99": 34
+            "p50": 107,
+            "p75": 90,
+            "p90": 75,
+            "p95": 66,
+            "p99": 53
           }
         },
         {
@@ -11677,14 +11662,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "08a6dab7-09b5-4875-8f9b-f498f8f4173a",
-          "cacheHitRate": 0.16882199303898004,
+          "cacheHitRate": 0.5312478888871925,
           "streamCancellation": true,
           "throughput": {
-            "p50": 45,
-            "p75": 40,
-            "p90": 34,
-            "p95": 30,
-            "p99": 24
+            "p50": 102,
+            "p75": 81,
+            "p90": 66,
+            "p95": 59,
+            "p99": 44
           }
         },
         {
@@ -11700,14 +11685,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "85835306-dba3-4334-87bc-ab9ffa5c9c62",
-          "cacheHitRate": 0.3789176466154704,
+          "cacheHitRate": 0.4422781144891995,
           "streamCancellation": true,
           "throughput": {
-            "p50": 39,
-            "p75": 31,
-            "p90": 24,
-            "p95": 21.55,
-            "p99": 17
+            "p50": 51,
+            "p75": 37,
+            "p90": 25.1,
+            "p95": 21,
+            "p99": 15
           }
         },
         {
@@ -11723,14 +11708,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "77161aa8-a8ac-484e-b8b5-641de35b4af9",
-          "cacheHitRate": 0.49297195085003365,
+          "cacheHitRate": 0.532866873602612,
           "streamCancellation": true,
           "throughput": {
-            "p50": 210,
-            "p75": 177,
-            "p90": 151,
-            "p95": 135,
-            "p99": 101
+            "p50": 227,
+            "p75": 189,
+            "p90": 158,
+            "p95": 139,
+            "p99": 96
           }
         },
         {
@@ -11746,14 +11731,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "f731010c-7359-4b80-b327-eea871e58f55",
-          "cacheHitRate": 0.6083310061489668,
+          "cacheHitRate": 0.4557286906883281,
           "streamCancellation": true,
           "throughput": {
-            "p50": 57,
-            "p75": 51,
-            "p90": 44,
-            "p95": 39,
-            "p99": 30
+            "p50": 49,
+            "p75": 41,
+            "p90": 33,
+            "p95": 27,
+            "p99": 26
           }
         },
         {
@@ -11769,14 +11754,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "d4a6816a-826d-4988-a8ed-2caa3f7f398d",
-          "cacheHitRate": 0.21207225785901873,
+          "cacheHitRate": 0.5005673946523287,
           "streamCancellation": true,
           "throughput": {
-            "p50": 89,
-            "p75": 74.75,
-            "p90": 61,
-            "p95": 55.75,
-            "p99": 42.75
+            "p50": 55,
+            "p75": 41,
+            "p90": 35.3,
+            "p95": 34,
+            "p99": 33
           }
         },
         {
@@ -11792,14 +11777,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "safety",
           "endpointId": "93ec7f6d-c7aa-44c1-b9a7-2cd664a17b13",
-          "cacheHitRate": 0.4924397952568857,
+          "cacheHitRate": 0.4553933810743674,
           "streamCancellation": false,
           "throughput": {
-            "p50": 223,
-            "p75": 194,
-            "p90": 162.1,
-            "p95": 139,
-            "p99": 97.91
+            "p50": 222,
+            "p75": 187,
+            "p90": 150,
+            "p95": 127,
+            "p99": 87
           }
         },
         {
@@ -11815,14 +11800,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "8727923e-c4b6-4dac-b5d5-6f2238b35a25",
-          "cacheHitRate": 0.5103730186457024,
+          "cacheHitRate": 0.6634659301947079,
           "streamCancellation": true,
           "throughput": {
-            "p50": 212,
-            "p75": 181,
-            "p90": 152,
-            "p95": 135,
-            "p99": 103.58
+            "p50": 218,
+            "p75": 185,
+            "p90": 153,
+            "p95": 133,
+            "p99": 98
           }
         },
         {
@@ -11838,14 +11823,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "000e507a-4d52-4dee-927a-8ece3a7b0c28",
-          "cacheHitRate": 0.5580116393547155,
+          "cacheHitRate": 0.45748269618977333,
           "streamCancellation": true,
           "throughput": {
-            "p50": 209,
-            "p75": 179,
-            "p90": 151,
-            "p95": 135,
-            "p99": 107
+            "p50": 213,
+            "p75": 172,
+            "p90": 139,
+            "p95": 124,
+            "p99": 98
           }
         },
         {
@@ -11861,14 +11846,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "cedca069-169c-4bc2-963a-7ad3a21380c8",
-          "cacheHitRate": 0.43540720402679695,
+          "cacheHitRate": 0.3982826614630962,
           "streamCancellation": true,
           "throughput": {
-            "p50": 164.5,
-            "p75": 127,
-            "p90": 97,
-            "p95": 86,
-            "p99": 67
+            "p50": 126,
+            "p75": 102,
+            "p90": 84,
+            "p95": 74,
+            "p99": 41.96
           }
         },
         {
@@ -11887,11 +11872,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 223.5,
-            "p75": 161.5,
-            "p90": 72.8,
-            "p95": 40.45,
-            "p99": 22.69
+            "p50": 184,
+            "p75": 93,
+            "p90": 61,
+            "p95": 49,
+            "p99": 22.2
           }
         },
         {
@@ -11910,11 +11895,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 178,
-            "p75": 141,
-            "p90": 112,
-            "p95": 98.8,
-            "p99": 74.49
+            "p50": 168,
+            "p75": 136,
+            "p90": 107,
+            "p95": 90,
+            "p99": 63
           }
         },
         {
@@ -11930,14 +11915,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "de9b9344-2116-44ea-b30a-fd9ec94b1157",
-          "cacheHitRate": 0.900164485103632,
+          "cacheHitRate": 0.8438059183747127,
           "streamCancellation": false,
           "throughput": {
-            "p50": 238.5,
-            "p75": 207,
-            "p90": 176,
-            "p95": 144,
-            "p99": 106.57
+            "p50": 241,
+            "p75": 163,
+            "p90": 118.2,
+            "p95": 91.1,
+            "p99": 46.04
           }
         },
         {
@@ -11956,11 +11941,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 295.5,
-            "p75": 223.25,
-            "p90": 179,
-            "p95": 135.65,
-            "p99": 80.86
+            "p50": 331,
+            "p75": 253,
+            "p90": 185,
+            "p95": 153,
+            "p99": 92
           }
         },
         {
@@ -11979,11 +11964,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 59,
-            "p75": 42.5,
-            "p90": 30.1,
-            "p95": 29.55,
-            "p99": 26
+            "p50": 66,
+            "p75": 39,
+            "p90": 14,
+            "p95": 9,
+            "p99": 6
           }
         },
         {
@@ -11999,14 +11984,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "c7cc0654-cfe3-4531-bd8a-68cd162ba020",
-          "cacheHitRate": 0.4803817336169633,
+          "cacheHitRate": 0.5184218097009011,
           "streamCancellation": true,
           "throughput": {
-            "p50": 134,
-            "p75": 126,
-            "p90": 116.4,
-            "p95": 112.6,
-            "p99": 104.4
+            "p50": 75,
+            "p75": 69,
+            "p90": 63,
+            "p95": 60,
+            "p99": 47
           }
         },
         {
@@ -12022,14 +12007,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "900c5273-4931-4e9f-bb52-57935dd154b4",
-          "cacheHitRate": 0.3764293577551996,
+          "cacheHitRate": 0.4437322247144197,
           "streamCancellation": false,
           "throughput": {
-            "p50": 379,
-            "p75": 311,
-            "p90": 232,
-            "p95": 179,
-            "p99": 99
+            "p50": 325,
+            "p75": 237,
+            "p90": 152.1,
+            "p95": 109,
+            "p99": 49
           }
         },
         {
@@ -12045,14 +12030,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "281b622a-375e-4852-852f-bc708fc289ea",
-          "cacheHitRate": 0.40989204842335397,
+          "cacheHitRate": 0.437091799154098,
           "streamCancellation": true,
           "throughput": {
-            "p50": 167,
-            "p75": 146,
-            "p90": 119.2,
-            "p95": 104.5,
-            "p99": 79.34
+            "p50": 156,
+            "p75": 117,
+            "p90": 97,
+            "p95": 88,
+            "p99": 67
           }
         },
         {
@@ -12060,22 +12045,22 @@ window.OPEN_MODEL_DATA = {
           "tag": "primeintellect/fp4",
           "tier": null,
           "rates": [
-            0.35,
-            0.315,
-            0.75
+            0.312,
+            0.281,
+            0.668
           ],
           "status": 0,
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "6a042b7a-82b2-425b-8d0f-4834f7be44dd",
-          "cacheHitRate": 0.5781795134409898,
+          "cacheHitRate": 0.5265134875918795,
           "streamCancellation": false,
           "throughput": {
-            "p50": 152,
-            "p75": 128,
-            "p90": 103,
-            "p95": 92.05,
-            "p99": 34.71
+            "p50": 132,
+            "p75": 102,
+            "p90": 78,
+            "p95": 70.5,
+            "p99": 51.5
           }
         },
         {
@@ -12091,14 +12076,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp16",
           "privacy": "private",
           "endpointId": "20cbeb96-747f-42b6-a371-266a1bcd1e6c",
-          "cacheHitRate": 0.5338446062018524,
+          "cacheHitRate": 0.5766718199341879,
           "streamCancellation": true,
           "throughput": {
-            "p50": 972.5,
-            "p75": 717.75,
-            "p90": 505.1,
-            "p95": 374.55,
-            "p99": 199
+            "p50": 794,
+            "p75": 533,
+            "p90": 334.1,
+            "p95": 255.55,
+            "p99": 151
           }
         }
       ]
@@ -12107,7 +12092,7 @@ window.OPEN_MODEL_DATA = {
       "id": "deepseek/deepseek-v3.2",
       "name": "DeepSeek V3.2",
       "rank": 31,
-      "volume": "296B",
+      "volume": "293B",
       "endpoints": [
         {
           "provider": "SiliconFlow",
@@ -12122,14 +12107,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "b39a588a-b338-43ba-b046-226b9e24afa8",
-          "cacheHitRate": 0.6201469576517927,
+          "cacheHitRate": 0.664542053671073,
           "streamCancellation": false,
           "throughput": {
-            "p50": 15,
+            "p50": 16,
             "p75": 13,
             "p90": 10,
             "p95": 8,
-            "p99": 5
+            "p99": 4
           }
         },
         {
@@ -12145,14 +12130,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "25415f3d-51aa-4d10-b465-dafe06e06d26",
-          "cacheHitRate": 0.5592947173485711,
+          "cacheHitRate": 0.5710522178449041,
           "streamCancellation": true,
           "throughput": {
-            "p50": 29,
-            "p75": 24,
-            "p90": 20,
-            "p95": 17,
-            "p99": 12.18
+            "p50": 18,
+            "p75": 14,
+            "p90": 12,
+            "p95": 10,
+            "p99": 6
           }
         },
         {
@@ -12168,14 +12153,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "f270e10b-1d21-4345-9e4e-662ddb5ba441",
-          "cacheHitRate": 0.7252131875082476,
+          "cacheHitRate": 0.6433396623757272,
           "streamCancellation": true,
           "throughput": {
-            "p50": 30,
-            "p75": 25,
-            "p90": 20,
-            "p95": 18,
-            "p99": 12
+            "p50": 18,
+            "p75": 14,
+            "p90": 10,
+            "p95": 8,
+            "p99": 6
           }
         },
         {
@@ -12191,68 +12176,29 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "75e0b00b-8cf7-407a-aa0a-6564f158b431",
-          "cacheHitRate": 0.6626486283115258,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 39,
-            "p75": 32,
-            "p90": 26,
-            "p95": 23,
-            "p99": 16
-          }
+          "streamCancellation": true
         },
         {
           "provider": "Featherless",
           "tag": "featherless/fp8",
           "tier": null,
           "rates": [
-            0.9,
-            0.1,
-            1.6
+            0.54,
+            0.06,
+            0.96
           ],
-          "status": 0,
+          "status": -2,
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "79268b39-fdd2-49ae-bdfc-ef3af90f0c3c",
-          "cacheHitRate": 0.5004630342942379,
+          "cacheHitRate": 0.43017672801284645,
           "streamCancellation": true,
           "throughput": {
-            "p50": 50,
-            "p75": 35,
-            "p90": 19,
-            "p95": 12,
+            "p50": 25,
+            "p75": 17,
+            "p90": 11,
+            "p95": 9,
             "p99": 6
-          }
-        }
-      ]
-    },
-    {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Flint (free)",
-      "rank": 32,
-      "volume": "193B",
-      "endpoints": [
-        {
-          "provider": "Recursive",
-          "tag": "recursive/bf16",
-          "tier": null,
-          "rates": [
-            0,
-            null,
-            0
-          ],
-          "status": 0,
-          "quantization": "bf16",
-          "privacy": "logs",
-          "endpointId": "f7fc4000-7bc0-4724-9f77-49f3b5a43926",
-          "cacheHitRate": 0.5997557018475091,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 43,
-            "p75": 33,
-            "p90": 24,
-            "p95": 19,
-            "p99": 13
           }
         }
       ]
@@ -12260,8 +12206,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "name": "Nemotron 3 Nano Omni (free)",
-      "rank": 33,
-      "volume": "188B",
+      "rank": 32,
+      "volume": "190B",
       "endpoints": [
         {
           "provider": "Nvidia",
@@ -12276,14 +12222,99 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "endpointId": "36402cf4-40a3-4188-b964-5625d8052cc0",
-          "cacheHitRate": 0.7470295204290076,
+          "cacheHitRate": 0.7705181151919412,
           "streamCancellation": true,
           "throughput": {
-            "p50": 98,
-            "p75": 69,
-            "p90": 45,
-            "p95": 33,
+            "p50": 100,
+            "p75": 73,
+            "p90": 50,
+            "p95": 38,
+            "p99": 23
+          }
+        }
+      ]
+    },
+    {
+      "id": "recursive/flint-v1.0:free",
+      "name": "Flint (free)",
+      "rank": 33,
+      "volume": "190B",
+      "endpoints": [
+        {
+          "provider": "Recursive",
+          "tag": "recursive/bf16",
+          "tier": null,
+          "rates": [
+            0,
+            null,
+            0
+          ],
+          "status": 0,
+          "quantization": "bf16",
+          "privacy": "logs",
+          "endpointId": "f7fc4000-7bc0-4724-9f77-49f3b5a43926",
+          "cacheHitRate": 0.6036445140517046,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 29,
+            "p75": 24,
+            "p90": 19,
+            "p95": 16,
             "p99": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "mistralai/mistral-large-4-0",
+      "name": "Mistral Large 4",
+      "rank": 34,
+      "volume": "159B",
+      "endpoints": [
+        {
+          "provider": "Mistral",
+          "tag": "mistral/zdr",
+          "tier": null,
+          "rates": [
+            0.7,
+            0.07,
+            2.1
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "private",
+          "endpointId": "540e63db-cc7c-4556-bb67-d449579bcf1a",
+          "cacheHitRate": 0.9640901124314146,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 56,
+            "p75": 42,
+            "p90": 29,
+            "p95": 21,
+            "p99": 8
+          }
+        },
+        {
+          "provider": "Mistral",
+          "tag": "mistral/eu",
+          "tier": null,
+          "rates": [
+            0.77,
+            0.077,
+            2.31
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "private",
+          "endpointId": "844b115f-0b70-4262-a75f-4b8ae3e6ba2b",
+          "cacheHitRate": 0.9321763900847075,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 59,
+            "p75": 44,
+            "p90": 30,
+            "p95": 20,
+            "p99": 8.86
           }
         }
       ]
@@ -12291,8 +12322,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "openai/gpt-oss-20b",
       "name": "gpt-oss-20b",
-      "rank": 34,
-      "volume": "156B",
+      "rank": 35,
+      "volume": "141B",
       "endpoints": [
         {
           "provider": "Darkbloom",
@@ -12307,14 +12338,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "logs",
           "endpointId": "e5149726-1456-4cba-8f55-2fd44345af51",
-          "cacheHitRate": 0.27183296437219023,
+          "cacheHitRate": 0.14325566298512243,
           "streamCancellation": false,
           "throughput": {
-            "p50": 84,
-            "p75": 59,
-            "p90": 35,
-            "p95": 23,
-            "p99": 10
+            "p50": 87,
+            "p75": 71,
+            "p90": 51,
+            "p95": 38,
+            "p99": 19
           }
         },
         {
@@ -12330,14 +12361,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "b61e45c4-cd4f-49c1-945f-fbfc22213878",
-          "cacheHitRate": 0.5097942530565012,
+          "cacheHitRate": 0.28626553323800674,
           "streamCancellation": true,
           "throughput": {
             "p50": 80,
-            "p75": 59,
-            "p90": 41,
-            "p95": 33,
-            "p99": 22
+            "p75": 65,
+            "p90": 51,
+            "p95": 44,
+            "p99": 32.91
           }
         },
         {
@@ -12353,14 +12384,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "0e400035-efac-4d09-8615-b96787ff9573",
-          "cacheHitRate": 0.38130599139968874,
+          "cacheHitRate": 0.6300220676178765,
           "streamCancellation": true,
           "throughput": {
-            "p50": 108,
-            "p75": 90,
-            "p90": 79,
-            "p95": 61,
-            "p99": 32.04
+            "p50": 50,
+            "p75": 32,
+            "p90": 21,
+            "p95": 17,
+            "p99": 8.75
           }
         },
         {
@@ -12376,14 +12407,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "e668be79-ecd1-4163-9cec-7a3664486541",
-          "cacheHitRate": 0.15033662038917553,
+          "cacheHitRate": 0.157927938967719,
           "streamCancellation": true,
           "throughput": {
-            "p50": 240,
-            "p75": 208,
-            "p90": 180,
-            "p95": 162,
-            "p99": 113
+            "p50": 97,
+            "p75": 83,
+            "p90": 63,
+            "p95": 56,
+            "p99": 42
           }
         },
         {
@@ -12399,14 +12430,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "bfc33027-e2bd-4d16-9ee2-cee1913475f0",
-          "cacheHitRate": 0.35748122471603433,
+          "cacheHitRate": 0.33076666027799223,
           "streamCancellation": true,
           "throughput": {
-            "p50": 89,
-            "p75": 69,
-            "p90": 48,
-            "p95": 31,
-            "p99": 13.05
+            "p50": 116,
+            "p75": 103,
+            "p90": 90,
+            "p95": 81,
+            "p99": 62
           }
         },
         {
@@ -12422,14 +12453,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "8febad8c-bc14-42f6-9b78-67e46f6c0cfb",
-          "cacheHitRate": 0.36806985352482197,
+          "cacheHitRate": 0.5326277393909948,
           "streamCancellation": true,
           "throughput": {
-            "p50": 70,
-            "p75": 50,
-            "p90": 36,
-            "p95": 30,
-            "p99": 21.99
+            "p50": 120,
+            "p75": 110,
+            "p90": 90,
+            "p95": 65,
+            "p99": 38
           }
         },
         {
@@ -12448,11 +12479,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 67,
-            "p75": 48.5,
-            "p90": 33.4,
-            "p95": 30.1,
-            "p99": 13.44
+            "p50": 73,
+            "p75": 16,
+            "p90": 12,
+            "p95": 12,
+            "p99": 10.49
           }
         },
         {
@@ -12471,11 +12502,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 185,
-            "p75": 148,
-            "p90": 119,
-            "p95": 105,
-            "p99": 75.69
+            "p50": 64,
+            "p75": 45,
+            "p90": 30,
+            "p95": 25,
+            "p99": 16.09
           }
         },
         {
@@ -12494,11 +12525,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 303,
-            "p75": 239,
-            "p90": 182,
-            "p95": 156,
-            "p99": 105
+            "p50": 372,
+            "p75": 266,
+            "p90": 196,
+            "p95": 163.3,
+            "p99": 110
           }
         },
         {
@@ -12514,14 +12545,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "60654a45-42cc-48ee-8b1d-47bd44d0ecb0",
-          "cacheHitRate": 0.30605904518752913,
+          "cacheHitRate": 0.36549905992194215,
           "streamCancellation": false,
           "throughput": {
-            "p50": 421,
-            "p75": 275,
-            "p90": 186,
-            "p95": 144,
-            "p99": 93
+            "p50": 485,
+            "p75": 309,
+            "p90": 184.1,
+            "p95": 140,
+            "p99": 85
           }
         },
         {
@@ -12537,129 +12568,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "e51a0e22-c86d-4fce-8344-5989e5d68461",
-          "cacheHitRate": 0.41473354384971667,
+          "cacheHitRate": 0.48098476942580637,
           "streamCancellation": false,
           "throughput": {
-            "p50": 209,
-            "p75": 162,
-            "p90": 124,
+            "p50": 125.5,
+            "p75": 113.75,
+            "p90": 106.7,
             "p95": 103,
-            "p99": 48
-          }
-        }
-      ]
-    },
-    {
-      "id": "mistralai/mistral-large-4-0",
-      "name": "Mistral Large 4",
-      "rank": 35,
-      "volume": "128B",
-      "endpoints": [
-        {
-          "provider": "Mistral",
-          "tag": "mistral/zdr",
-          "tier": null,
-          "rates": [
-            0.7,
-            0.07,
-            2.1
-          ],
-          "status": 0,
-          "quantization": "unknown",
-          "privacy": "private",
-          "endpointId": "540e63db-cc7c-4556-bb67-d449579bcf1a",
-          "cacheHitRate": 0.9591054481244514,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 92,
-            "p75": 70,
-            "p90": 47,
-            "p95": 33,
-            "p99": 13
-          }
-        },
-        {
-          "provider": "Mistral",
-          "tag": "mistral/eu",
-          "tier": null,
-          "rates": [
-            0.77,
-            0.077,
-            2.31
-          ],
-          "status": 0,
-          "quantization": "unknown",
-          "privacy": "private",
-          "endpointId": "844b115f-0b70-4262-a75f-4b8ae3e6ba2b",
-          "cacheHitRate": 0.9274126316732972,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 80,
-            "p75": 47,
-            "p90": 22.6,
-            "p95": 16,
-            "p99": 5
-          }
-        }
-      ]
-    },
-    {
-      "id": "dots-studio/dots-3-note-preview:free",
-      "name": "Dots3-Note Preview (free)",
-      "rank": 36,
-      "volume": "126B",
-      "endpoints": []
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash",
-      "name": "Ling 3.0 Flash",
-      "rank": 37,
-      "volume": "116B",
-      "endpoints": [
-        {
-          "provider": "Ant Digital",
-          "tag": "antdigital/fp8",
-          "tier": null,
-          "rates": [
-            0.021,
-            0.0042,
-            0.063
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "28ebd5d9-ead0-4950-b885-42cc91eac251",
-          "cacheHitRate": 0.5227991185175869,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 101,
-            "p75": 85,
-            "p90": 68,
-            "p95": 57,
-            "p99": 39
-          }
-        },
-        {
-          "provider": "DeepInfra",
-          "tag": "deepinfra/fp4",
-          "tier": null,
-          "rates": [
-            0.06,
-            0.012,
-            0.18
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "6f2011e4-e17d-433a-9030-2bc4a40662f6",
-          "cacheHitRate": 0.45032430823973496,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 123,
-            "p75": 85,
-            "p90": 61,
-            "p95": 49.55,
-            "p99": 36
+            "p99": 90.27
           }
         }
       ]
@@ -12667,8 +12583,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "nvidia/nemotron-3.5-super-vl",
       "name": "Nemotron 3.5 Super VL",
-      "rank": 38,
-      "volume": "113B",
+      "rank": 36,
+      "volume": "128B",
       "endpoints": [
         {
           "provider": "Darkbloom",
@@ -12683,14 +12599,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "logs",
           "endpointId": "e114048d-f073-4ea2-be12-05d113480be9",
-          "cacheHitRate": 0.2663347328224466,
+          "cacheHitRate": 0.4171094085260585,
           "streamCancellation": false,
           "throughput": {
-            "p50": 8,
-            "p75": 6,
-            "p90": 4,
-            "p95": 4,
-            "p99": 2.98
+            "p50": 30,
+            "p75": 18,
+            "p90": 12,
+            "p95": 11,
+            "p99": 9
           }
         },
         {
@@ -12706,14 +12622,37 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "719d0b53-cc58-4aa8-856f-dc7192f78729",
-          "cacheHitRate": 0.6888652370247205,
+          "cacheHitRate": 0.18425578592139802,
           "streamCancellation": true,
           "throughput": {
-            "p50": 166,
-            "p75": 105,
-            "p90": 79,
-            "p95": 65,
-            "p99": 50
+            "p50": 212.5,
+            "p75": 181,
+            "p90": 159,
+            "p95": 146,
+            "p99": 118.53
+          }
+        },
+        {
+          "provider": "Io Net",
+          "tag": "io-net/nvfp4",
+          "tier": null,
+          "rates": [
+            0.14,
+            0.05,
+            0.44
+          ],
+          "status": 0,
+          "quantization": "nvfp4",
+          "privacy": "private",
+          "endpointId": "e8814018-a4b1-47b7-b428-0ee09ed36de6",
+          "cacheHitRate": 0.631679277714409,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 88,
+            "p75": 76,
+            "p90": 62,
+            "p95": 51.9,
+            "p99": 18
           }
         },
         {
@@ -12729,14 +12668,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "c67bf88d-b29d-4b95-98f6-85d7acadc0ee",
-          "cacheHitRate": 0.8716521518146703,
+          "cacheHitRate": 0.8347430791217348,
           "streamCancellation": false,
           "throughput": {
-            "p50": 88.5,
-            "p75": 52.5,
-            "p90": 40.1,
-            "p95": 34.15,
-            "p99": 15.11
+            "p50": 86,
+            "p75": 53,
+            "p90": 33,
+            "p95": 26,
+            "p99": 15
           }
         },
         {
@@ -12752,14 +12691,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "adca81e3-a0fd-4271-a210-7796fb89d3f3",
-          "cacheHitRate": 0.8330484759693597,
+          "cacheHitRate": 0.8650234137819448,
           "streamCancellation": false,
           "throughput": {
-            "p50": 106,
-            "p75": 81.5,
-            "p90": 65,
-            "p95": 53.9,
-            "p99": 11
+            "p50": 137,
+            "p75": 108.5,
+            "p90": 83.2,
+            "p95": 64,
+            "p99": 22
           }
         },
         {
@@ -12775,30 +12714,15 @@ window.OPEN_MODEL_DATA = {
           "quantization": "nvfp4",
           "privacy": "private",
           "endpointId": "7c584b34-1286-491c-8ee6-d7909f84fc19",
-          "cacheHitRate": 0.9452785637026112,
+          "cacheHitRate": 0.5868575819533507,
           "streamCancellation": true,
           "throughput": {
-            "p50": 250,
-            "p75": 142,
-            "p90": 98,
-            "p95": 81,
-            "p99": 52.59
+            "p50": 170,
+            "p75": 144,
+            "p90": 108,
+            "p95": 89.95,
+            "p99": 62
           }
-        },
-        {
-          "provider": "PrimaLabs",
-          "tag": "primalabs/nvfp4",
-          "tier": null,
-          "rates": [
-            0.15,
-            0.02,
-            0.5
-          ],
-          "status": 0,
-          "quantization": "nvfp4",
-          "privacy": "private",
-          "endpointId": "1ac1274f-e860-4220-b129-d295f0f43da0",
-          "streamCancellation": false
         },
         {
           "provider": "Together",
@@ -12813,14 +12737,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "6a42a031-5822-4d00-a401-090b7f1bc351",
-          "cacheHitRate": 0.7610353753521443,
+          "cacheHitRate": 0.6190207242536154,
           "streamCancellation": true,
           "throughput": {
-            "p50": 200,
-            "p75": 113,
+            "p50": 233,
+            "p75": 146,
             "p90": 81,
-            "p95": 68,
-            "p99": 49
+            "p95": 61.1,
+            "p99": 31
           }
         },
         {
@@ -12836,14 +12760,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "53e78594-2a96-4584-bc98-584e0508e436",
-          "cacheHitRate": 0.8976859307003465,
+          "cacheHitRate": 0.5986697373087375,
           "streamCancellation": true,
           "throughput": {
-            "p50": 192,
-            "p75": 117,
-            "p90": 83,
-            "p95": 70,
-            "p99": 52
+            "p50": 188,
+            "p75": 165,
+            "p90": 145,
+            "p95": 133,
+            "p99": 110
           }
         },
         {
@@ -12859,14 +12783,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "36dbe4f5-257e-47f0-a30a-5c4890eda440",
-          "cacheHitRate": 0.8039961916714323,
+          "cacheHitRate": 0.3369598955931116,
           "streamCancellation": true,
           "throughput": {
-            "p50": 462,
-            "p75": 327,
-            "p90": 196.6,
-            "p95": 162.4,
-            "p99": 151
+            "p50": 247,
+            "p75": 215,
+            "p90": 178.7,
+            "p95": 149.35,
+            "p99": 59.41
           }
         },
         {
@@ -12882,14 +12806,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "5384b3f0-0402-4832-9b8e-844dba62a32a",
-          "cacheHitRate": 0.7664669818827664,
+          "cacheHitRate": 0.7970069635117445,
           "streamCancellation": true,
           "throughput": {
-            "p50": 317,
-            "p75": 207.5,
-            "p90": 170,
-            "p95": 142.15,
-            "p99": 118.3
+            "p50": 285,
+            "p75": 201,
+            "p90": 147,
+            "p95": 123,
+            "p99": 78.02
           }
         },
         {
@@ -12905,37 +12829,267 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "9797188b-2888-4111-849c-78c9b49a2fd6",
-          "cacheHitRate": 0.9057904045194181,
+          "cacheHitRate": 0.08672619184672022,
           "streamCancellation": false,
           "throughput": {
-            "p50": 224,
-            "p75": 143,
-            "p90": 75,
-            "p95": 52,
-            "p99": 32
+            "p50": 265,
+            "p75": 137,
+            "p90": 70,
+            "p95": 56,
+            "p99": 37.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "dots-studio/dots-3-note-preview:free",
+      "name": "Dots3-Note Preview (free)",
+      "rank": 37,
+      "volume": "126B",
+      "endpoints": []
+    },
+    {
+      "id": "inclusionai/ling-3.0-flash",
+      "name": "Ling 3.0 Flash",
+      "rank": 38,
+      "volume": "119B",
+      "endpoints": [
+        {
+          "provider": "Ant Digital",
+          "tag": "antdigital/fp8",
+          "tier": null,
+          "rates": [
+            0.021,
+            0.0042,
+            0.063
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "28ebd5d9-ead0-4950-b885-42cc91eac251",
+          "cacheHitRate": 0.6120902637249344,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 100,
+            "p75": 82,
+            "p90": 63,
+            "p95": 49,
+            "p99": 30
           }
         },
         {
-          "provider": "Io Net",
-          "tag": "io-net/nvfp4",
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4",
           "tier": null,
           "rates": [
-            1.25,
-            0.22,
-            3
+            0.06,
+            0.012,
+            0.18
           ],
           "status": 0,
-          "quantization": "nvfp4",
+          "quantization": "fp4",
           "privacy": "private",
-          "endpointId": "e8814018-a4b1-47b7-b428-0ee09ed36de6",
-          "cacheHitRate": 0.21671811540991365,
+          "endpointId": "6f2011e4-e17d-433a-9030-2bc4a40662f6",
+          "cacheHitRate": 0.46689090402645644,
           "streamCancellation": true,
           "throughput": {
-            "p50": 82,
-            "p75": 61,
-            "p90": 47,
-            "p95": 37,
-            "p99": 20
+            "p50": 108,
+            "p75": 78,
+            "p90": 61,
+            "p95": 53,
+            "p99": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "Nemotron 3 Ultra",
+      "rank": 39,
+      "volume": "70.7B",
+      "endpoints": [
+        {
+          "provider": "KT",
+          "tag": "kt",
+          "tier": null,
+          "rates": [
+            0.25,
+            0.1,
+            2
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "logs",
+          "endpointId": "fb092d0f-7526-4865-877b-2a3572180a7c",
+          "cacheHitRate": 0.3664307811089838,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 164,
+            "p75": 144.75,
+            "p90": 116.2,
+            "p95": 97.2,
+            "p99": 50.53
+          }
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4/flex",
+          "tier": "flex",
+          "rates": [
+            0.4,
+            0.08,
+            1.76
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "e6ca9eee-c869-47fa-a310-87d4fb78362a",
+          "cacheHitRate": 0.1356118264643467,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 86,
+            "p75": 50,
+            "p90": 32.1,
+            "p95": 23.1,
+            "p99": 10.44
+          }
+        },
+        {
+          "provider": "CoreWeave",
+          "tag": "coreweave/bf16",
+          "tier": null,
+          "rates": [
+            0.5,
+            0.1,
+            2.15
+          ],
+          "status": 0,
+          "quantization": "bf16",
+          "privacy": "private",
+          "endpointId": "b532518d-d1f4-4a77-8006-b908aab3cb1c",
+          "cacheHitRate": 0.567384071945637,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 299,
+            "p75": 230,
+            "p90": 170.7,
+            "p95": 132.7,
+            "p99": 74.94
+          }
+        },
+        {
+          "provider": "Venice",
+          "tag": "venice/fp8",
+          "tier": null,
+          "rates": [
+            0.5,
+            0.1,
+            2.2
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "f37857fa-c111-47e7-a6ba-123d71371ace",
+          "cacheHitRate": 0.8201246324392926,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 206,
+            "p75": 155.5,
+            "p90": 104.5,
+            "p95": 81.5,
+            "p99": 62.2
+          }
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4",
+          "tier": null,
+          "rates": [
+            0.5,
+            0.1,
+            2.2
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "7d4f9061-1fd5-46d6-b439-e85b0b9fcd87",
+          "cacheHitRate": 0.447558736794235,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 168,
+            "p75": 139,
+            "p90": 108.8,
+            "p95": 94,
+            "p99": 76.08
+          }
+        },
+        {
+          "provider": "Fireworks",
+          "tag": "fireworks",
+          "tier": null,
+          "rates": [
+            0.6,
+            0.12,
+            2.4
+          ],
+          "status": 0,
+          "quantization": "unknown",
+          "privacy": "private",
+          "endpointId": "c0d6dd14-6409-4c52-8952-cc26c4da2f45",
+          "cacheHitRate": 0.5909284983942411,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 157.5,
+            "p75": 115.75,
+            "p90": 92,
+            "p95": 81,
+            "p99": 62.44
+          }
+        },
+        {
+          "provider": "BaseTen",
+          "tag": "baseten/fp4/us",
+          "tier": null,
+          "rates": [
+            0.6,
+            0.12,
+            2.4
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "9c07a229-5887-471b-ba3f-174838d8d44a",
+          "cacheHitRate": 0.16695707246122599,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 114,
+            "p75": 101,
+            "p90": 90,
+            "p95": 83,
+            "p99": 66.04
+          }
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4/priority",
+          "tier": "priority",
+          "rates": [
+            0.75,
+            0.15,
+            3.3
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "69a98300-c942-48d8-be06-e4abe11be476",
+          "cacheHitRate": 0.28589012617905485,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 40,
+            "p75": 26,
+            "p90": 19,
+            "p95": 17,
+            "p99": 12.91
           }
         }
       ]
@@ -12943,8 +13097,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "moonshotai/kimi-k2.6",
       "name": "Kimi K2.6",
-      "rank": 39,
-      "volume": "72.1B",
+      "rank": 40,
+      "volume": "69.3B",
       "endpoints": [
         {
           "provider": "Chutes",
@@ -12959,14 +13113,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "logs",
           "endpointId": "b16f9c10-99ee-4a75-bd5f-7f9b8b2b2b06",
-          "cacheHitRate": 0.4572064396982153,
+          "cacheHitRate": 0.4809482632684035,
           "streamCancellation": true,
           "throughput": {
-            "p50": 41,
-            "p75": 31,
-            "p90": 23,
-            "p95": 20.25,
-            "p99": 12.55
+            "p50": 32,
+            "p75": 25,
+            "p90": 19,
+            "p95": 14,
+            "p99": 6
           }
         },
         {
@@ -12982,14 +13136,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "2a0301df-dc82-4c78-96f7-1b55fef17ec6",
-          "cacheHitRate": 0.5001234945012183,
+          "cacheHitRate": 0.670769495952233,
           "streamCancellation": true,
           "throughput": {
-            "p50": 42,
-            "p75": 38,
-            "p90": 33.2,
-            "p95": 30,
-            "p99": 26.62
+            "p50": 45,
+            "p75": 38.5,
+            "p90": 34.4,
+            "p95": 29,
+            "p99": 14.42
           }
         },
         {
@@ -13005,14 +13159,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "225a0c22-0d82-4616-9171-261ee03beabc",
-          "cacheHitRate": 0.04474604343762339,
+          "cacheHitRate": 0.3847378892246904,
           "streamCancellation": true,
           "throughput": {
             "p50": 37,
-            "p75": 32,
-            "p90": 27,
-            "p95": 22,
-            "p99": 9
+            "p75": 30,
+            "p90": 24,
+            "p95": 18,
+            "p99": 11
           }
         },
         {
@@ -13028,15 +13182,8 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "594fca7f-d43f-49b3-83eb-a7c906810e8b",
-          "cacheHitRate": 0.30614888881506824,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 89,
-            "p75": 55.25,
-            "p90": 28,
-            "p95": 23.5,
-            "p99": 18.25
-          }
+          "cacheHitRate": 0.394926963943217,
+          "streamCancellation": true
         },
         {
           "provider": "Inceptron",
@@ -13051,14 +13198,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "endpointId": "9bdd7d54-5cfa-4fa8-988b-345ef4b9fd68",
-          "cacheHitRate": 0.6011078278910047,
+          "cacheHitRate": 0.7482919035265142,
           "streamCancellation": false,
           "throughput": {
-            "p50": 101.5,
-            "p75": 79,
-            "p90": 64,
-            "p95": 57,
-            "p99": 42
+            "p50": 58,
+            "p75": 45,
+            "p90": 34,
+            "p95": 25.85,
+            "p99": 11.94
           }
         },
         {
@@ -13074,14 +13221,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "e69ee126-96d0-46cd-89e8-7519b66ad0b1",
-          "cacheHitRate": 0.6323149593425011,
+          "cacheHitRate": 0.7003884168665973,
           "streamCancellation": true,
           "throughput": {
-            "p50": 117,
-            "p75": 70,
-            "p90": 49,
-            "p95": 34,
-            "p99": 18
+            "p50": 67,
+            "p75": 49,
+            "p90": 36,
+            "p95": 28,
+            "p99": 13
           }
         },
         {
@@ -13097,14 +13244,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "6543d82c-39bc-43f3-b686-5a30533f6ad7",
-          "cacheHitRate": 0.65966593398277,
+          "cacheHitRate": 0.6712213750813237,
           "streamCancellation": true,
           "throughput": {
-            "p50": 63,
-            "p75": 52,
-            "p90": 44,
-            "p95": 39,
-            "p99": 28.4
+            "p50": 52,
+            "p75": 38,
+            "p90": 29,
+            "p95": 26,
+            "p99": 19
           }
         },
         {
@@ -13120,14 +13267,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "a2828210-ff0a-4882-9a4f-cce2aca73946",
-          "cacheHitRate": 0.7889391679967952,
+          "cacheHitRate": 0.8532841735127021,
           "streamCancellation": true,
           "throughput": {
-            "p50": 72,
-            "p75": 56,
-            "p90": 32.2,
-            "p95": 24,
-            "p99": 15.82
+            "p50": 66,
+            "p75": 52,
+            "p90": 38,
+            "p95": 31,
+            "p99": 23
           }
         },
         {
@@ -13143,14 +13290,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "endpointId": "aa515fc0-facb-44e0-934b-aa0fd1e5e60f",
-          "cacheHitRate": 0.5857390590316547,
+          "cacheHitRate": 0.8247311929846886,
           "streamCancellation": true,
           "throughput": {
-            "p50": 91,
-            "p75": 68,
-            "p90": 52,
-            "p95": 46,
-            "p99": 32.4
+            "p50": 46,
+            "p75": 32,
+            "p90": 25,
+            "p95": 22,
+            "p99": 13.49
           }
         },
         {
@@ -13166,14 +13313,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "endpointId": "add59ea9-3c98-449b-b159-c5ff38127068",
-          "cacheHitRate": 0.3976613402220079,
+          "cacheHitRate": 0.7517649060734504,
           "streamCancellation": true,
           "throughput": {
-            "p50": 42,
-            "p75": 32,
-            "p90": 23.4,
-            "p95": 19.8,
-            "p99": 9.82
+            "p50": 47.5,
+            "p75": 40,
+            "p90": 31,
+            "p95": 27,
+            "p99": 15.82
           }
         },
         {
@@ -13189,14 +13336,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "6ebc1d51-2760-4277-8c1e-c8ce9e01c18e",
-          "cacheHitRate": 0.7459830092232804,
+          "cacheHitRate": 0.5285122768317905,
           "streamCancellation": false,
           "throughput": {
-            "p50": 22,
-            "p75": 17,
+            "p50": 21,
+            "p75": 18,
             "p90": 15,
-            "p95": 14,
-            "p99": 10.34
+            "p95": 13,
+            "p99": 8
           }
         },
         {
@@ -13212,13 +13359,13 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "90b5957c-b5ba-485a-9b23-d3e9a8abffc1",
-          "cacheHitRate": 0.6999034438295315,
+          "cacheHitRate": 0.8042418515385593,
           "streamCancellation": true,
           "throughput": {
-            "p50": 36,
-            "p75": 28,
-            "p90": 21,
-            "p95": 18,
+            "p50": 30,
+            "p75": 25,
+            "p90": 20,
+            "p95": 17,
             "p99": 11
           }
         },
@@ -13235,14 +13382,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "b76c0aab-9b92-40d1-93cc-2e39523475e2",
-          "cacheHitRate": 0.7459665905412147,
+          "cacheHitRate": 0.7617996523817254,
           "streamCancellation": true,
           "throughput": {
-            "p50": 63,
-            "p75": 36,
-            "p90": 26,
-            "p95": 22.8,
-            "p99": 19.88
+            "p50": 61,
+            "p75": 47,
+            "p90": 32.6,
+            "p95": 24.8,
+            "p99": 16
           }
         }
       ]
@@ -13250,8 +13397,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "liquid/lfm-3-1.7b:free",
       "name": "LFM3-1.7B (free)",
-      "rank": 40,
-      "volume": "65.8B",
+      "rank": 41,
+      "volume": "65.4B",
       "endpoints": [
         {
           "provider": "Liquid",
@@ -13266,84 +13413,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "train",
           "endpointId": "c1b4dced-1eb7-474c-bd0e-f4ea9d2d789d",
-          "cacheHitRate": 0.5274347931370087,
+          "cacheHitRate": 0.5274083681832317,
           "streamCancellation": true,
           "throughput": {
-            "p50": 220,
-            "p75": 154,
-            "p90": 97,
-            "p95": 65,
-            "p99": 31
-          }
-        }
-      ]
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash-vision-exp",
-      "name": "DeepSeek V4 Flash Vision Exp",
-      "rank": 41,
-      "volume": "54.7B",
-      "endpoints": [
-        {
-          "provider": "DeepInfra",
-          "tag": "deepinfra/fp8/flex",
-          "tier": "flex",
-          "rates": [
-            0.17248,
-            0.005488,
-            0.51744
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "2ae2016d-4913-47c3-8f95-3e0870ff2da6",
-          "cacheHitRate": 0,
-          "streamCancellation": true
-        },
-        {
-          "provider": "DeepInfra",
-          "tag": "deepinfra/fp8",
-          "tier": null,
-          "rates": [
-            0.2156,
-            0.00686,
-            0.6468
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "53d3d2f0-295e-4fcc-8031-a4f19d41a9cd",
-          "cacheHitRate": 0.8782214018843897,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 74,
-            "p75": 49,
-            "p90": 33,
-            "p95": 26,
-            "p99": 11
-          }
-        },
-        {
-          "provider": "DeepInfra",
-          "tag": "deepinfra/fp8/priority",
-          "tier": "priority",
-          "rates": [
-            0.3234,
-            0.01029,
-            0.9702
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "private",
-          "endpointId": "712a7e6c-9757-47c6-850a-a5212ae40554",
-          "cacheHitRate": 0.4477483202782015,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 73,
-            "p75": 50,
-            "p90": 34,
-            "p95": 27.6,
-            "p99": 11
+            "p50": 214,
+            "p75": 149,
+            "p90": 86,
+            "p95": 58,
+            "p99": 27
           }
         }
       ]
@@ -13352,7 +13429,7 @@ window.OPEN_MODEL_DATA = {
       "id": "meta/muse-spark-open",
       "name": "Muse Spark Open",
       "rank": 42,
-      "volume": "53.7B",
+      "volume": "55.1B",
       "endpoints": [
         {
           "provider": "Modal",
@@ -13367,14 +13444,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "9ada1928-cfa6-495d-9f13-5eaca58b041f",
-          "cacheHitRate": 0.9440566966093471,
+          "cacheHitRate": 0.700729179655243,
           "streamCancellation": true,
           "throughput": {
-            "p50": 226,
-            "p75": 155,
-            "p90": 111,
-            "p95": 91,
-            "p99": 74.86
+            "p50": 199,
+            "p75": 151,
+            "p90": 127,
+            "p95": 107,
+            "p99": 46.9
           }
         },
         {
@@ -13390,14 +13467,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "f430128a-1660-4b33-9823-02498513bb5a",
-          "cacheHitRate": 0.8948234838050827,
+          "cacheHitRate": 0.8160736921704899,
           "streamCancellation": true,
           "throughput": {
-            "p50": 158,
-            "p75": 111.25,
-            "p90": 59,
-            "p95": 42,
-            "p99": 25
+            "p50": 54,
+            "p75": 39,
+            "p90": 26,
+            "p95": 19,
+            "p99": 8
           }
         },
         {
@@ -13413,14 +13490,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "cd0c3f0e-ce4a-492e-a53b-baad7e808641",
-          "cacheHitRate": 0.8647069644633182,
+          "cacheHitRate": 0.5442953124131025,
           "streamCancellation": false,
           "throughput": {
-            "p50": 154,
-            "p75": 109,
-            "p90": 63.7,
-            "p95": 45.05,
-            "p99": 33.47
+            "p50": 90.5,
+            "p75": 29,
+            "p90": 19,
+            "p95": 15,
+            "p99": 8.85
           }
         },
         {
@@ -13436,14 +13513,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "8d4bf3a3-81ba-4284-a631-695182cf5e2d",
-          "cacheHitRate": 0.9270081355348082,
+          "cacheHitRate": 0.7516122250305888,
           "streamCancellation": true,
           "throughput": {
-            "p50": 208,
-            "p75": 178.25,
-            "p90": 127.3,
-            "p95": 107.1,
-            "p99": 84.55
+            "p50": 192,
+            "p75": 145,
+            "p90": 102,
+            "p95": 81,
+            "p99": 47.13
           }
         },
         {
@@ -13459,14 +13536,91 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "2523f926-ac6d-405d-82d3-3313aad1336f",
-          "cacheHitRate": 0.8524438869618653,
+          "cacheHitRate": 0.7827998036590263,
           "streamCancellation": true,
           "throughput": {
-            "p50": 253,
-            "p75": 203,
-            "p90": 163,
-            "p95": 142.15,
-            "p99": 104
+            "p50": 232.5,
+            "p75": 188,
+            "p90": 162,
+            "p95": 146.35,
+            "p99": 107.35
+          }
+        }
+      ]
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3.1",
+      "name": "DeepSeek V3.1",
+      "rank": 43,
+      "volume": "52.3B",
+      "endpoints": [
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4",
+          "tier": null,
+          "rates": [
+            0.25,
+            0.13,
+            0.95
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "private",
+          "endpointId": "012f7d1f-23d4-4d03-9aa3-432d8ad82757",
+          "cacheHitRate": 0.4497857456091577,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 61,
+            "p75": 46,
+            "p90": 35,
+            "p95": 30,
+            "p99": 20
+          }
+        },
+        {
+          "provider": "SiliconFlow",
+          "tag": "siliconflow/fp8",
+          "tier": null,
+          "rates": [
+            0.27,
+            null,
+            1
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "logs",
+          "endpointId": "5d5c9c1d-af0d-4e4a-8aee-c5cd2b3883f3",
+          "cacheHitRate": 0.7063467556494348,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 19,
+            "p75": 16.75,
+            "p90": 14.5,
+            "p95": 13.75,
+            "p99": 9.5
+          }
+        },
+        {
+          "provider": "CoreWeave",
+          "tag": "coreweave/fp8",
+          "tier": null,
+          "rates": [
+            0.5,
+            0.2,
+            1.5
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "c55d8fd3-2319-4fe0-b929-12a6abe79e52",
+          "cacheHitRate": 0.6136704349070096,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 88,
+            "p75": 76,
+            "p90": 65,
+            "p95": 58,
+            "p99": 37.14
           }
         }
       ]
@@ -13474,8 +13628,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "moonshotai/kimi-k2.7-code",
       "name": "Kimi K2.7 Code",
-      "rank": 43,
-      "volume": "53B",
+      "rank": 44,
+      "volume": "51.4B",
       "endpoints": [
         {
           "provider": "CoreWeave",
@@ -13490,14 +13644,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "int4",
           "privacy": "private",
           "endpointId": "e8970c45-7333-4e54-8456-7c8e696474c0",
-          "cacheHitRate": 0.7861800138538978,
+          "cacheHitRate": 0.7424905426219279,
           "streamCancellation": true,
           "throughput": {
-            "p50": 124,
-            "p75": 93,
-            "p90": 72,
-            "p95": 59,
-            "p99": 42
+            "p50": 139,
+            "p75": 110,
+            "p90": 79,
+            "p95": 54.7,
+            "p99": 18.08
           }
         },
         {
@@ -13505,22 +13659,22 @@ window.OPEN_MODEL_DATA = {
           "tag": "inceptron/int4",
           "tier": null,
           "rates": [
-            0.65,
-            0.17,
-            3.55
+            0.63,
+            0.15,
+            3.5
           ],
           "status": 0,
           "quantization": "int4",
           "privacy": "private",
           "endpointId": "7371d3a6-b4b2-4175-9efa-7f75319aa509",
-          "cacheHitRate": 0.7407566977472543,
+          "cacheHitRate": 0.8348657049720734,
           "streamCancellation": false,
           "throughput": {
-            "p50": 64,
-            "p75": 50,
-            "p90": 39,
-            "p95": 29,
-            "p99": 11
+            "p50": 72,
+            "p75": 53,
+            "p90": 38,
+            "p95": 26.7,
+            "p99": 14
           }
         },
         {
@@ -13536,13 +13690,13 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "097b43e0-9746-4c41-8606-0636206ec985",
-          "cacheHitRate": 0.39081361720519975,
+          "cacheHitRate": 0.7879520400107479,
           "streamCancellation": true,
           "throughput": {
-            "p50": 78,
-            "p75": 57,
-            "p90": 30,
-            "p95": 20,
+            "p50": 53,
+            "p75": 40,
+            "p90": 24.5,
+            "p95": 17,
             "p99": 12
           }
         },
@@ -13559,14 +13713,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "40cb12bf-2be8-4938-959d-7635ac774d25",
-          "cacheHitRate": 0.9103795080022251,
+          "cacheHitRate": 0.8184927704385644,
           "streamCancellation": false,
           "throughput": {
-            "p50": 21,
-            "p75": 19,
-            "p90": 17,
-            "p95": 16,
-            "p99": 12.2
+            "p50": 24,
+            "p75": 23,
+            "p90": 22,
+            "p95": 21,
+            "p99": 18.58
           }
         },
         {
@@ -13582,14 +13736,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "ddb46cb3-7a0d-46af-9d0c-dc73857999f8",
-          "cacheHitRate": 0.7847847375095393,
+          "cacheHitRate": 0.8284274782092854,
           "streamCancellation": false,
           "throughput": {
-            "p50": 83,
-            "p75": 78,
-            "p90": 58,
-            "p95": 46,
-            "p99": 29
+            "p50": 85,
+            "p75": 73,
+            "p90": 48,
+            "p95": 40,
+            "p99": 28
           }
         },
         {
@@ -13605,14 +13759,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "71c89bc8-f596-4940-a9d6-fc996d99e5b1",
-          "cacheHitRate": 0.7345690971238006,
+          "cacheHitRate": 0.8188821080612668,
           "streamCancellation": true,
           "throughput": {
-            "p50": 82,
-            "p75": 58,
-            "p90": 34,
-            "p95": 24,
-            "p99": 14
+            "p50": 53,
+            "p75": 42,
+            "p90": 25.5,
+            "p95": 19.75,
+            "p99": 12.95
           }
         },
         {
@@ -13628,91 +13782,84 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "571461af-99ef-45f0-8b18-b13b9d4fa17e",
-          "cacheHitRate": 0.7360057542786782,
+          "cacheHitRate": 0.756213317426313,
           "streamCancellation": true,
           "throughput": {
-            "p50": 107,
-            "p75": 56,
-            "p90": 29,
-            "p95": 21,
-            "p99": 12
+            "p50": 145,
+            "p75": 55,
+            "p90": 26.2,
+            "p95": 20.7,
+            "p99": 12.58
           }
         }
       ]
     },
     {
-      "id": "deepseek/deepseek-chat-v3.1",
-      "name": "DeepSeek V3.1",
-      "rank": 44,
-      "volume": "52.3B",
+      "id": "deepseek/deepseek-v4-flash-vision-exp",
+      "name": "DeepSeek V4 Flash Vision Exp",
+      "rank": 45,
+      "volume": "49.1B",
       "endpoints": [
         {
           "provider": "DeepInfra",
-          "tag": "deepinfra/fp4",
-          "tier": null,
+          "tag": "deepinfra/fp8/flex",
+          "tier": "flex",
           "rates": [
-            0.25,
-            0.13,
-            0.95
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "private",
-          "endpointId": "012f7d1f-23d4-4d03-9aa3-432d8ad82757",
-          "cacheHitRate": 0.42825809882598914,
-          "streamCancellation": true,
-          "throughput": {
-            "p50": 34,
-            "p75": 27,
-            "p90": 22,
-            "p95": 19,
-            "p99": 13
-          }
-        },
-        {
-          "provider": "SiliconFlow",
-          "tag": "siliconflow/fp8",
-          "tier": null,
-          "rates": [
-            0.27,
-            null,
-            1
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "5d5c9c1d-af0d-4e4a-8aee-c5cd2b3883f3",
-          "cacheHitRate": 0.6712262302316638,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 19,
-            "p75": 16.75,
-            "p90": 13,
-            "p95": 10.05,
-            "p99": 5.67
-          }
-        },
-        {
-          "provider": "CoreWeave",
-          "tag": "coreweave/fp8",
-          "tier": null,
-          "rates": [
-            0.5,
-            0.2,
-            1.5
+            0.17248,
+            0.005488,
+            0.51744
           ],
           "status": 0,
           "quantization": "fp8",
           "privacy": "private",
-          "endpointId": "c55d8fd3-2319-4fe0-b929-12a6abe79e52",
-          "cacheHitRate": 0.6352974594367548,
+          "endpointId": "2ae2016d-4913-47c3-8f95-3e0870ff2da6",
+          "cacheHitRate": 0.6379423651310223,
+          "streamCancellation": true
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp8",
+          "tier": null,
+          "rates": [
+            0.2156,
+            0.00686,
+            0.6468
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "53d3d2f0-295e-4fcc-8031-a4f19d41a9cd",
+          "cacheHitRate": 0.9104533274486495,
           "streamCancellation": true,
           "throughput": {
-            "p50": 89,
-            "p75": 78,
-            "p90": 66,
-            "p95": 55,
-            "p99": 33.41
+            "p50": 58,
+            "p75": 40,
+            "p90": 27.9,
+            "p95": 22,
+            "p99": 12
+          }
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp8/priority",
+          "tier": "priority",
+          "rates": [
+            0.3234,
+            0.01029,
+            0.9702
+          ],
+          "status": 0,
+          "quantization": "fp8",
+          "privacy": "private",
+          "endpointId": "712a7e6c-9757-47c6-850a-a5212ae40554",
+          "cacheHitRate": 0.873418755516649,
+          "streamCancellation": true,
+          "throughput": {
+            "p50": 53,
+            "p75": 40,
+            "p90": 28,
+            "p95": 24.05,
+            "p99": 19
           }
         }
       ]
@@ -13720,8 +13867,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "qwen/qwen3.5-397b-a17b",
       "name": "Qwen3.5 397B A17B",
-      "rank": 45,
-      "volume": "47.6B",
+      "rank": 46,
+      "volume": "49B",
       "endpoints": [
         {
           "provider": "DeepInfra",
@@ -13736,7 +13883,7 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "2883e3cd-4c2b-43e1-89a9-79ec53226813",
-          "cacheHitRate": 0.7222274881268398,
+          "cacheHitRate": 0,
           "streamCancellation": true
         },
         {
@@ -13755,11 +13902,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": false,
           "throughput": {
-            "p50": 45,
-            "p75": 41,
-            "p90": 37,
-            "p95": 33,
-            "p99": 31.85
+            "p50": 22,
+            "p75": 17,
+            "p90": 14,
+            "p95": 11,
+            "p99": 7
           }
         },
         {
@@ -13775,14 +13922,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "43089c62-fc4d-4908-a8ca-188eaf2cbb9e",
-          "cacheHitRate": 0.7325687474826891,
+          "cacheHitRate": 0.666819385237641,
           "streamCancellation": true,
           "throughput": {
-            "p50": 44,
-            "p75": 40,
-            "p90": 34,
-            "p95": 30,
-            "p99": 19
+            "p50": 27,
+            "p75": 21,
+            "p90": 18,
+            "p95": 17,
+            "p99": 14
           }
         },
         {
@@ -13798,14 +13945,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "c44f326d-715f-4c77-9526-1ecc3416078e",
-          "cacheHitRate": 0.6593246363542632,
+          "cacheHitRate": 0.7599810208061885,
           "streamCancellation": true,
           "throughput": {
-            "p50": 87,
-            "p75": 72,
-            "p90": 55,
-            "p95": 43,
-            "p99": 27
+            "p50": 66,
+            "p75": 52,
+            "p90": 42,
+            "p95": 35,
+            "p99": 18.05
           }
         },
         {
@@ -13821,14 +13968,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "logs",
           "endpointId": "b32658ba-56b3-48a5-a2d3-2d05ab75612c",
-          "cacheHitRate": 0.01509653993453572,
+          "cacheHitRate": 0.010315568331205224,
           "streamCancellation": true,
           "throughput": {
-            "p50": 45,
-            "p75": 26,
-            "p90": 17,
-            "p95": 12,
-            "p99": 7
+            "p50": 53,
+            "p75": 47,
+            "p90": 32,
+            "p95": 25.5,
+            "p99": 23
           }
         },
         {
@@ -13844,14 +13991,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "8e7515d3-4907-4d36-a4ad-0e3c9c1fc33d",
-          "cacheHitRate": 0.7529308173979268,
+          "cacheHitRate": 0.7513600709032953,
           "streamCancellation": true,
           "throughput": {
-            "p50": 45,
-            "p75": 40,
-            "p90": 30.7,
-            "p95": 24.85,
-            "p99": 14.17
+            "p50": 52,
+            "p75": 41,
+            "p90": 22,
+            "p95": 19,
+            "p99": 16
           }
         },
         {
@@ -13867,14 +14014,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "b67fac87-8915-4264-950f-5e3662c346d1",
-          "cacheHitRate": 0.8323081570893848,
+          "cacheHitRate": 0.3547405276822272,
           "streamCancellation": true,
           "throughput": {
-            "p50": 44,
-            "p75": 40,
-            "p90": 35,
-            "p95": 34.45,
-            "p99": 28.69
+            "p50": 58,
+            "p75": 38,
+            "p90": 20,
+            "p95": 19.6,
+            "p99": 15.56
           }
         }
       ]
@@ -13882,8 +14029,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "qwen/qwen3-235b-a22b-2507",
       "name": "Qwen3 235B A22B Instruct 2507",
-      "rank": 46,
-      "volume": "47.5B",
+      "rank": 47,
+      "volume": "46.5B",
       "endpoints": [
         {
           "provider": "DeepInfra",
@@ -13901,11 +14048,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 21,
-            "p75": 16,
-            "p90": 12,
-            "p95": 10,
-            "p99": 5
+            "p50": 26,
+            "p75": 22,
+            "p90": 16,
+            "p95": 15,
+            "p99": 10.6
           }
         },
         {
@@ -13924,11 +14071,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 21,
-            "p75": 18,
-            "p90": 16,
-            "p95": 14,
-            "p99": 11
+            "p50": 26,
+            "p75": 22,
+            "p90": 18,
+            "p95": 16,
+            "p99": 9
           }
         },
         {
@@ -13947,11 +14094,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 24,
-            "p75": 19,
-            "p90": 16,
-            "p95": 15,
-            "p99": 12
+            "p50": 26,
+            "p75": 22,
+            "p90": 19,
+            "p95": 15.35,
+            "p99": 12.07
           }
         },
         {
@@ -13967,14 +14114,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "043eb28f-fc28-4b0d-9800-b249fcfcfbf9",
-          "cacheHitRate": 0.5145421888346452,
+          "cacheHitRate": 0.7422353553996726,
           "streamCancellation": true,
           "throughput": {
             "p50": 40,
             "p75": 33,
-            "p90": 27,
-            "p95": 23,
-            "p99": 15
+            "p90": 28,
+            "p95": 24,
+            "p99": 18
           }
         },
         {
@@ -13990,14 +14137,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "private",
           "endpointId": "9e9cb601-dc7d-4529-b7f9-5a410ee07363",
-          "cacheHitRate": 0.4436827897379498,
+          "cacheHitRate": 0.056730527869234125,
           "streamCancellation": true,
           "throughput": {
-            "p50": 22,
-            "p75": 19,
-            "p90": 16,
+            "p50": 26,
+            "p75": 21,
+            "p90": 17,
             "p95": 15,
-            "p99": 12
+            "p99": 10
           }
         }
       ]
@@ -14005,8 +14152,8 @@ window.OPEN_MODEL_DATA = {
     {
       "id": "tencent/hy4-preview",
       "name": "Hy4 preview",
-      "rank": 47,
-      "volume": "45.4B",
+      "rank": 48,
+      "volume": "44.8B",
       "endpoints": [
         {
           "provider": "SiliconFlow",
@@ -14021,14 +14168,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "4ebb1303-aefa-4362-ba3c-25ff7e8093a3",
-          "cacheHitRate": 0.9688285123103669,
+          "cacheHitRate": 0.9505959131156334,
           "streamCancellation": false,
           "throughput": {
-            "p50": 61,
-            "p75": 53.5,
-            "p90": 41.8,
-            "p95": 38.7,
-            "p99": 32.32
+            "p50": 56,
+            "p75": 39,
+            "p90": 22,
+            "p95": 16,
+            "p99": 5.91
           }
         },
         {
@@ -14044,14 +14191,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "ad2a4093-3d2a-41d9-adf1-8b499ac8445d",
-          "cacheHitRate": 0.955954528462294,
+          "cacheHitRate": 0.8814697869351003,
           "streamCancellation": false,
           "throughput": {
-            "p50": 35,
-            "p75": 27,
-            "p90": 21,
-            "p95": 14.7,
-            "p99": 4.88
+            "p50": 54,
+            "p75": 31.5,
+            "p90": 24.6,
+            "p95": 19,
+            "p99": 17
           },
           "schedule": [
             {
@@ -14087,45 +14234,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp4",
           "privacy": "private",
           "endpointId": "1c7c7972-2dff-4e2d-b784-81236dab6007",
-          "cacheHitRate": 0.9332726822375423,
+          "cacheHitRate": 0.9009296251115319,
           "streamCancellation": true,
           "throughput": {
-            "p50": 65,
-            "p75": 54,
-            "p90": 46,
-            "p95": 35.75,
-            "p99": 28.5
-          }
-        }
-      ]
-    },
-    {
-      "id": "inclusionai/ling-3.1-flash",
-      "name": "Ling 3.1 Flash",
-      "rank": 48,
-      "volume": "44.1B",
-      "endpoints": [
-        {
-          "provider": "Ant Digital",
-          "tag": "antdigital/fp8",
-          "tier": null,
-          "rates": [
-            0.075,
-            0.015,
-            0.225
-          ],
-          "status": 0,
-          "quantization": "fp8",
-          "privacy": "logs",
-          "endpointId": "51effe82-cb2a-45b4-9955-4321e6b0e37e",
-          "cacheHitRate": 0.9026350833860711,
-          "streamCancellation": false,
-          "throughput": {
-            "p50": 75.5,
-            "p75": 54,
-            "p90": 41,
-            "p95": 33.75,
-            "p99": 20.75
+            "p50": 53.5,
+            "p75": 45,
+            "p90": 31.5,
+            "p95": 26,
+            "p99": 19
           }
         }
       ]
@@ -14134,16 +14250,16 @@ window.OPEN_MODEL_DATA = {
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen3.5-9B",
       "rank": 49,
-      "volume": "41B",
+      "volume": "42.3B",
       "endpoints": [
         {
           "provider": "PrimeIntellect",
           "tag": "primeintellect/flex",
           "tier": "flex",
           "rates": [
-            0.038,
-            0.035,
-            0.057
+            0.0425,
+            0.03825,
+            0.0625
           ],
           "status": 0,
           "quantization": "bf16",
@@ -14151,6 +14267,29 @@ window.OPEN_MODEL_DATA = {
           "endpointId": "ce2f31de-296c-48f7-bb11-cd4cf51abc12",
           "cacheHitRate": 0,
           "streamCancellation": false
+        },
+        {
+          "provider": "Darkbloom",
+          "tag": "darkbloom/fp4",
+          "tier": null,
+          "rates": [
+            0.07644,
+            0.04,
+            0.11172
+          ],
+          "status": 0,
+          "quantization": "fp4",
+          "privacy": "logs",
+          "endpointId": "a805a3bd-3eec-4311-b47c-d3d75bbff5c3",
+          "cacheHitRate": 0.7739167284228676,
+          "streamCancellation": false,
+          "throughput": {
+            "p50": 75.5,
+            "p75": 65,
+            "p90": 51.5,
+            "p95": 44.75,
+            "p99": 29.4
+          }
         },
         {
           "provider": "DeepInfra",
@@ -14166,29 +14305,13 @@ window.OPEN_MODEL_DATA = {
           "privacy": "private",
           "endpointId": "a764e0ee-804a-42cf-960e-5b0bb0b43edc",
           "cacheHitRate": 0,
-          "streamCancellation": true
-        },
-        {
-          "provider": "Darkbloom",
-          "tag": "darkbloom/fp4",
-          "tier": null,
-          "rates": [
-            0.08,
-            0.04,
-            0.13
-          ],
-          "status": 0,
-          "quantization": "fp4",
-          "privacy": "logs",
-          "endpointId": "a805a3bd-3eec-4311-b47c-d3d75bbff5c3",
-          "cacheHitRate": 0.3785155121520692,
-          "streamCancellation": false,
+          "streamCancellation": true,
           "throughput": {
-            "p50": 63.5,
-            "p75": 56.75,
-            "p90": 47,
-            "p95": 35.95,
-            "p99": 14
+            "p50": 30.5,
+            "p75": 22,
+            "p90": 13.5,
+            "p95": 12,
+            "p99": 10.3
           }
         },
         {
@@ -14204,14 +14327,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "8c3fbe50-de8a-43eb-a1f0-3621a4202f03",
-          "cacheHitRate": 0.7603845595014952,
+          "cacheHitRate": 0.46563491762356746,
           "streamCancellation": false,
           "throughput": {
-            "p50": 91,
-            "p75": 53,
+            "p50": 123,
+            "p75": 65,
             "p90": 31,
-            "p95": 21,
-            "p99": 11.06
+            "p95": 16,
+            "p99": 4
           }
         },
         {
@@ -14227,13 +14350,13 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "9de3d9d3-be5f-402f-8bb0-fb5de1bf0f91",
-          "cacheHitRate": 0.019751707782317267,
+          "cacheHitRate": 0.002897925220358479,
           "streamCancellation": false,
           "throughput": {
-            "p50": 38,
-            "p75": 27,
-            "p90": 20,
-            "p95": 17,
+            "p50": 27,
+            "p75": 23,
+            "p90": 18,
+            "p95": 16,
             "p99": 11
           }
         },
@@ -14253,11 +14376,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 49,
-            "p75": 42,
-            "p90": 35,
-            "p95": 30,
-            "p99": 23
+            "p50": 36,
+            "p75": 24,
+            "p90": 20,
+            "p95": 18,
+            "p99": 16
           }
         },
         {
@@ -14273,14 +14396,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "02b618a1-b3fa-4b5c-8626-45c0e7c157d0",
-          "cacheHitRate": 0.19640697725375222,
+          "cacheHitRate": 0.2399232625933358,
           "streamCancellation": true,
           "throughput": {
-            "p50": 96,
-            "p75": 71,
-            "p90": 55,
-            "p95": 29.9,
-            "p99": 21
+            "p50": 98,
+            "p75": 74,
+            "p90": 40.6,
+            "p95": 29,
+            "p99": 16.56
           }
         },
         {
@@ -14299,11 +14422,11 @@ window.OPEN_MODEL_DATA = {
           "cacheHitRate": 0,
           "streamCancellation": true,
           "throughput": {
-            "p50": 51,
-            "p75": 45,
-            "p90": 39,
-            "p95": 36,
-            "p99": 30.44
+            "p50": 23,
+            "p75": 18,
+            "p90": 17,
+            "p95": 16,
+            "p99": 13
           }
         },
         {
@@ -14319,14 +14442,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "bf16",
           "privacy": "private",
           "endpointId": "29f2862a-3445-48c8-97e1-745f14358d93",
-          "cacheHitRate": 0.04549289291871316,
+          "cacheHitRate": 0.20806400570480307,
           "streamCancellation": false,
           "throughput": {
-            "p50": 123,
-            "p75": 112,
-            "p90": 95,
-            "p95": 82.25,
-            "p99": 47.12
+            "p50": 172,
+            "p75": 114.5,
+            "p90": 55.6,
+            "p95": 28,
+            "p99": 4
           }
         },
         {
@@ -14342,14 +14465,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "00d506d9-a5e9-4382-a2b9-d54732365594",
-          "cacheHitRate": 0.8109095066746744,
+          "cacheHitRate": 0.6944410419401095,
           "streamCancellation": true,
           "throughput": {
-            "p50": 115,
-            "p75": 98,
-            "p90": 79,
-            "p95": 74,
-            "p99": 64.04
+            "p50": 121,
+            "p75": 102,
+            "p90": 87,
+            "p95": 78,
+            "p99": 35
           }
         }
       ]
@@ -14358,7 +14481,7 @@ window.OPEN_MODEL_DATA = {
       "id": "z-ai/glm-5",
       "name": "GLM 5",
       "rank": 50,
-      "volume": "39.6B",
+      "volume": "40.2B",
       "endpoints": [
         {
           "provider": "StreamLake",
@@ -14373,14 +14496,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "d109ea64-6b71-42ab-9ab6-fe31d5f233e3",
-          "cacheHitRate": 0.4894390291219285,
+          "cacheHitRate": 0.47841890639993023,
           "streamCancellation": true,
           "throughput": {
-            "p50": 43,
-            "p75": 35,
-            "p90": 29,
-            "p95": 26,
-            "p99": 18
+            "p50": 53,
+            "p75": 43,
+            "p90": 37,
+            "p95": 31,
+            "p99": 22.01
           }
         },
         {
@@ -14396,14 +14519,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "5511be67-bb6c-441b-8271-3037b1582491",
-          "cacheHitRate": 0.5408409617474792,
+          "cacheHitRate": 0.6245088052317567,
           "streamCancellation": true,
           "throughput": {
-            "p50": 51,
-            "p75": 47,
-            "p90": 44,
-            "p95": 42,
-            "p99": 39
+            "p50": 44,
+            "p75": 40,
+            "p90": 35.5,
+            "p95": 32.75,
+            "p99": 21
           }
         },
         {
@@ -14419,14 +14542,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "c173ea30-3dc0-4957-850e-f2df8c031f10",
-          "cacheHitRate": 0.6657166098441609,
+          "cacheHitRate": 0.7784445704894837,
           "streamCancellation": false,
           "throughput": {
-            "p50": 61,
-            "p75": 56,
-            "p90": 50,
-            "p95": 44.3,
-            "p99": 34.18
+            "p50": 60,
+            "p75": 52,
+            "p90": 46,
+            "p95": 42.15,
+            "p99": 32.63
           }
         },
         {
@@ -14442,14 +14565,14 @@ window.OPEN_MODEL_DATA = {
           "quantization": "unknown",
           "privacy": "private",
           "endpointId": "a53482cb-6c2a-4c86-a427-5a8ffcf59fb8",
-          "cacheHitRate": 0.7655098847601522,
+          "cacheHitRate": 0.3651792238477574,
           "streamCancellation": false,
           "throughput": {
-            "p50": 73,
-            "p75": 52,
-            "p90": 31,
-            "p95": 21,
-            "p99": 9
+            "p50": 117,
+            "p75": 103,
+            "p90": 86,
+            "p95": 70.7,
+            "p99": 52.98
           }
         },
         {
@@ -14465,18 +14588,18 @@ window.OPEN_MODEL_DATA = {
           "quantization": "fp8",
           "privacy": "logs",
           "endpointId": "85146950-32c1-410b-9b81-4467d938fd16",
-          "cacheHitRate": 0.8999669258117899,
+          "cacheHitRate": 0.8850943174051003,
           "streamCancellation": true,
           "throughput": {
-            "p50": 46,
-            "p75": 41,
-            "p90": 36,
-            "p95": 31.15,
-            "p99": 23.23
+            "p50": 61,
+            "p75": 53,
+            "p90": 47,
+            "p95": 42.1,
+            "p99": 29.22
           }
         }
       ]
     }
   ],
-  "refreshedAt": "2026-11-29T04:16:33.428Z"
+  "refreshedAt": "2026-11-30T10:44:49.385Z"
 };
