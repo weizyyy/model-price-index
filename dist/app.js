@@ -18,7 +18,7 @@
       sharedCacheHint: 'The chart and formulas explore a shared cache ratio.',
       includeTiers: 'Include non-standard endpoints', streamCancellation: 'Stream cancellation', pricingPeriod: 'Pricing period', utcOffset: 'UTC offset', daily: 'Every day', dayRange: (a, b) => `${a}–${b}`,
       weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], inputError: 'Enter a non-negative output ratio and a cache ratio between 0% and 100%.', outputError: 'Enter a non-negative output ratio.',
-      quantization: 'Quantization', quantAny: 'Any', quant8: '8-bit', quant4: '4-bit', quantNot4: 'Exclude 4-bit', quantOther: 'Exclude 8-bit and 4-bit', quantUnknown: 'Not listed',
+      quantization: 'Quantization', quantAny: 'Any', quant8: '8-bit', quant4: '4-bit', quantNot4: 'Exclude 4-bit', quantOther: 'Exclude 8-bit and 4-bit', quantUnknown: 'Not listed', quantUnknownShort: 'N/L',
       dataPolicy: 'Data policy', policyPrivate: 'No prompt retention or training.', policyLogs: 'May retain prompts. Does not train on prompts.', policyTrain: 'May use prompts for training.',
       policySafety: 'May retain prompts and responses for abuse prevention. Does not use them for training.', policyUnreported: 'Unreported',
       throughput: 'Throughput', throughputPercentile: 'Throughput percentile', throughputMinimum: 'Throughput must exceed this many output tokens per second', throughputAny: 'No minimum',
@@ -59,7 +59,7 @@
       sharedCacheHint: '下方图表和公式使用统一的缓存占比，供情景比较。',
       includeTiers: '包含非标准服务档位', streamCancellation: '中断流式传输', pricingPeriod: '报价时段', utcOffset: 'UTC 偏移', daily: '每天', dayRange: (a, b) => `${a}至${b}`,
       weekdays: ['周日', '周一', '周二', '周三', '周四', '周五', '周六'], inputError: '请输入非负的输出比例和 0% 至 100% 的缓存比例。', outputError: '请输入非负的输出比例。',
-      quantization: '量化精度', quantAny: '不限', quant8: '8 位', quant4: '4 位', quantNot4: '排除 4 位', quantOther: '排除 8 位和 4 位', quantUnknown: '未注明',
+      quantization: '量化精度', quantAny: '不限', quant8: '8 位', quant4: '4 位', quantNot4: '排除 4 位', quantOther: '排除 8 位和 4 位', quantUnknown: '未注明', quantUnknownShort: '未注明',
       dataPolicy: '数据政策', policyPrivate: '不留存提示词，也不用于训练。', policyLogs: '可能留存提示词，但不用于训练。', policyTrain: '可能使用提示词训练。',
       policySafety: '可能为防止滥用而留存提示词和回复，留存内容不用于训练。', policyUnreported: '未标注',
       throughput: '吞吐量', throughputPercentile: '吞吐量百分位', throughputMinimum: '每秒输出 token 数必须高于此值', throughputAny: '不限',
@@ -165,6 +165,9 @@
   const quantization = byId('quantization');
   const policyFilter = byId('policy-filter');
   const policyOptions = [...policyFilter.querySelectorAll('input')];
+  const policyIcons = new Map([...policyFilter.querySelectorAll('label[data-policy]')].map((label) => [
+    label.dataset.policy, { name: label.querySelector('span').textContent, icon: label.querySelector('svg') },
+  ]));
   const throughputPercentile = byId('throughput-percentile');
   const throughputMinimum = byId('throughput-minimum');
   const themeButtons = [...document.querySelectorAll('button[data-theme-choice]')];
@@ -375,7 +378,7 @@
     const speedFilter = valid && Number.isFinite(minimum) ? { percentile, minimum } : null;
     throughputMinimum.setAttribute('aria-invalid', String(!valid));
     byId('throughput-error').hidden = valid;
-    byId('throughput-column').textContent = `${t('throughput')} (${percentile.toUpperCase()})`;
+    byId('throughput-column').textContent = `(${percentile.toUpperCase()})`;
     eligible = pricing.eligibleEndpoints(activeModel, tiers.checked, quantization.value, policies, speedFilter, streamCancellation.checked);
     periods = pricing.periodsFor(eligible);
     const time = selections.get(activeModel.id) ?? new Date();
@@ -611,11 +614,10 @@
       byId('rate-rows').replaceChildren(row);
       return;
     }
-    const policyNames = { private: 'Private', logs: 'Logs', train: 'Trains', safety: 'Safety Retention', unreported: t('policyUnreported') };
     const sortValue = {
       endpoint: ({ quote }) => pricing.name(quote),
       quantization: ({ quote }) => quote.quantization && quote.quantization !== 'unknown' ? quote.quantization.replace(/^(\D+)(\d+)$/, '$2 $1') : null,
-      policy: ({ quote }) => quote.privacy && quote.privacy !== 'unreported' ? policyNames[quote.privacy] : null,
+      policy: ({ quote }) => policyIcons.get(quote.privacy)?.name ?? null,
       throughput: ({ quote }) => quote.throughput?.[throughputPercentile.value],
       cacheHitRate: ({ quote }) => quote.cacheHitRate,
       input: ({ quote }) => quote.input,
@@ -643,14 +645,25 @@
       }
       endpoint.append(title, renderEndpointTag(quote.tag));
       if (quote.write !== undefined) endpoint.append(el('small', null, t('write')(usd.format(quote.write))));
-      const reported = quote.quantization && quote.quantization !== 'unknown' ? quote.quantization.toUpperCase() : t('quantUnknown');
-      const privacy = quote.privacy ?? 'unreported';
-      const badge = el('span', 'policy-badge', policyNames[privacy]);
-      badge.dataset.policy = privacy;
-      const policy = el('td');
+      const quantization = el('td', 'rate-centered');
+      if (quote.quantization && quote.quantization !== 'unknown') {
+        quantization.textContent = quote.quantization.toUpperCase();
+      } else {
+        const abbreviation = el('abbr', 'rate-abbreviation', t('quantUnknownShort'));
+        abbreviation.title = t('quantUnknown');
+        quantization.append(abbreviation);
+      }
+      const privacy = policyIcons.get(quote.privacy);
+      const badge = el('span', 'rate-policy');
+      badge.title = privacy?.name ?? t('policyUnreported');
+      badge.setAttribute('role', 'img');
+      badge.setAttribute('aria-label', badge.title);
+      badge.append(privacy ? privacy.icon.cloneNode(true) : '—');
+      const policy = el('td', 'rate-centered');
       policy.append(badge);
-      const columns = [speedText(quote), cacheRateText(quote), usd.format(quote.input), quote.hasCachePrice ? usd.format(quote.cached) : '—', usd.format(quote.output), total === null ? '—' : usd.format(total)];
-      row.append(endpoint, el('td', null, reported), policy, ...columns.map((label) => el('td', null, label)));
+      const estimated = el('td', null, total === null ? '—' : usd.format(total));
+      const columns = [speedText(quote), cacheRateText(quote), usd.format(quote.input), quote.hasCachePrice ? usd.format(quote.cached) : '—', usd.format(quote.output)];
+      row.append(endpoint, estimated, quantization, policy, ...columns.map((label) => el('td', null, label)));
       return row;
     }));
   }

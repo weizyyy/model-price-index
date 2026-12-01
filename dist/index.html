@@ -109,10 +109,10 @@
           <fieldset class="policy-filter" id="policy-filter">
             <legend data-i="dataPolicy">Data policy</legend>
             <div class="policy-options">
-              <label class="tick policy-badge" data-policy="private"><input type="checkbox" value="private"><span>Private</span></label>
-              <label class="tick policy-badge" data-policy="logs"><input type="checkbox" value="logs"><span>Logs</span></label>
-              <label class="tick policy-badge" data-policy="train"><input type="checkbox" value="train"><span>Trains</span></label>
-              <label class="tick policy-badge" data-policy="safety"><input type="checkbox" value="safety"><span>Safety Retention</span></label>
+              <label class="tick policy-badge" data-policy="private"><input type="checkbox" value="private"><span>Private</span><svg class="policy-icon" data-policy="private" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#policy-shield-check"/></svg></label>
+              <label class="tick policy-badge" data-policy="logs"><input type="checkbox" value="logs"><span>Logs</span><svg class="policy-icon" data-policy="logs" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#policy-shield-alert"/></svg></label>
+              <label class="tick policy-badge" data-policy="train"><input type="checkbox" value="train"><span>Trains</span><svg class="policy-icon" data-policy="train" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#policy-shield-alert"/></svg></label>
+              <label class="tick policy-badge" data-policy="safety"><input type="checkbox" value="safety"><span>Safety Retention</span><svg class="policy-icon" data-policy="safety" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#policy-shield-check"/></svg></label>
             </div>
           </fieldset>
           <fieldset class="throughput-filter">
@@ -213,14 +213,14 @@
               <table>
                 <thead><tr>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="endpoint"><span data-i="provider">Endpoint</span><i aria-hidden="true"></i></button></th>
-                  <th scope="col"><button type="button" class="rate-sort" data-sort="quantization"><span data-i="quantization">Quantization</span><i aria-hidden="true"></i></button></th>
-                  <th scope="col"><button type="button" class="rate-sort" data-sort="policy"><span data-i="dataPolicy">Data policy</span><i aria-hidden="true"></i></button></th>
-                  <th scope="col"><button type="button" class="rate-sort" data-sort="throughput"><span id="throughput-column">Throughput (P50)</span><i aria-hidden="true"></i></button></th>
+                  <th scope="col" aria-sort="ascending"><button type="button" class="rate-sort" data-sort="estimated"><span data-i="estimated">Est. cost</span><i aria-hidden="true"></i></button></th>
+                  <th scope="col" class="rate-compact rate-centered"><button type="button" class="rate-sort" data-sort="quantization"><span data-i="quantization">Quantization</span><i aria-hidden="true"></i></button></th>
+                  <th scope="col" class="rate-compact rate-centered"><button type="button" class="rate-sort" data-sort="policy"><span data-i="dataPolicy">Data policy</span><i aria-hidden="true"></i></button></th>
+                  <th scope="col" class="rate-compact"><button type="button" class="rate-sort" data-sort="throughput"><span class="rate-throughput-heading"><span data-i="throughput">Throughput</span> <span id="throughput-column">(P50)</span></span><i aria-hidden="true"></i></button></th>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="cacheHitRate"><span data-i="cacheHitRate">Cache hit rate</span><i aria-hidden="true"></i></button></th>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="input"><span data-i="input">Input</span><i aria-hidden="true"></i></button></th>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="cached"><span data-i="cacheRead">Cache read</span><i aria-hidden="true"></i></button></th>
                   <th scope="col"><button type="button" class="rate-sort" data-sort="output"><span data-i="outputRate">Output</span><i aria-hidden="true"></i></button></th>
-                  <th scope="col" aria-sort="ascending"><button type="button" class="rate-sort" data-sort="estimated"><span data-i="estimated">Est. cost</span><i aria-hidden="true"></i></button></th>
                 </tr></thead>
                 <tbody id="rate-rows"></tbody>
               </table>
@@ -246,6 +246,32 @@
       </div>
     </footer>
   </main>
+  <!--
+    The shield-check and shield-alert paths are from Lucide (https://lucide.dev).
+    ISC License
+
+    Copyright (c) 2026 Lucide Icons and Contributors
+
+    Permission to use, copy, modify, and/or distribute this software for any
+    purpose with or without fee is hereby granted, provided that the above
+    copyright notice and this permission notice appear in all copies.
+    THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+    WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+    MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+    ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+    WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+    ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+    OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  -->
+  <svg class="icon-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+    <path id="policy-shield" d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+    <symbol id="policy-shield-check" viewBox="0 0 24 24">
+      <use href="#policy-shield"/><path d="m9 12 2 2 4-4"/>
+    </symbol>
+    <symbol id="policy-shield-alert" viewBox="0 0 24 24">
+      <use href="#policy-shield"/><path d="M12 8v4"/><path d="M12 16h.01"/>
+    </symbol>
+  </svg>
   <p id="endpoint-copy-status" class="sr-only" role="status"></p>
   <template id="endpoint-details-link">
     <a class="endpoint-link" target="_blank" rel="noopener">
