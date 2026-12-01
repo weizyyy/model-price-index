@@ -8,13 +8,16 @@ const datePattern = /^\d{4}-\d{2}-\d{2}$/;
 const endpointIdPattern = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 
 async function readSnapshot() {
-  let script;
   try {
-    script = (await readFile(destination, 'utf8')).trimEnd();
+    return parseSnapshot(await readFile(destination, 'utf8'));
   } catch (error) {
     if (error.code === 'ENOENT') return null;
     throw error;
   }
+}
+
+function parseSnapshot(source) {
+  const script = source.trimEnd();
   if (!script.startsWith(scriptPrefix) || !script.endsWith(';')) {
     throw new Error('Unexpected format in dist/models.js.');
   }
@@ -48,9 +51,16 @@ function verify(snapshot) {
 
 async function update() {
   const flags = process.argv.slice(2);
-  if (flags.length && (flags.length !== 1 || flags[0] !== '--check')) throw new Error('Usage: node scripts/refresh.mjs [--check]');
+  if (flags.length === 1 && flags[0] === '--check') return JSON.stringify(verify(await readSnapshot()));
+  if (flags.length === 2 && flags[0] === '--check-published') {
+    const url = new URL(flags[1]);
+    url.searchParams.set('refresh-check', Date.now());
+    const response = await fetch(url, { signal: AbortSignal.timeout(15_000) });
+    if (!response.ok) throw new Error(`Could not read the public snapshot (HTTP ${response.status}).`);
+    return verify(parseSnapshot(await response.text())).refreshedAt;
+  }
+  if (flags.length) throw new Error('Usage: node scripts/refresh.mjs [--check | --check-published URL]');
   const previous = await readSnapshot();
-  if (flags.length) return verify(previous);
   const snapshot = await collectSnapshot(previous?.weekThrough);
   const summary = verify(snapshot);
   const script = `${scriptPrefix}${JSON.stringify(snapshot, null, 2)};\n`;
@@ -60,11 +70,11 @@ async function update() {
   } finally {
     await rm(pending, { force: true });
   }
-  return summary;
+  return JSON.stringify(summary);
 }
 
 try {
-  console.log(JSON.stringify(await update()));
+  console.log(await update());
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;

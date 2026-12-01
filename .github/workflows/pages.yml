@@ -1,12 +1,31 @@
 name: Refresh model prices and publish Pages
+run-name: ${{ github.event_name == 'schedule' && format('Scheduled refresh ({0} UTC)', github.event.schedule) || inputs.scheduled_at && format('Cloudflare refresh ({0})', inputs.scheduled_at) || github.event_name == 'workflow_dispatch' && (inputs.if_stale && 'Refresh if the published data is stale' || 'Manual refresh') || '' }}
 
 on:
   push:
     branches: [main]
   schedule:
     - cron: '0 2 * * *'
+      timezone: 'Etc/UTC'
+    - cron: '7 2 * * *'
+      timezone: 'Etc/UTC'
     - cron: '17 2 * * *'
+      timezone: 'Etc/UTC'
+    - cron: '37 3 * * *'
+      timezone: 'Etc/UTC'
+    - cron: '37 6 * * *'
+      timezone: 'Etc/UTC'
+    - cron: '13 12 * * *'
+      timezone: 'Etc/UTC'
   workflow_dispatch:
+    inputs:
+      if_stale:
+        description: 'Refresh only if the public site has no update since the most recent 02:00 UTC'
+        type: boolean
+        default: false
+      scheduled_at:
+        description: 'Cloudflare scheduled time for automated runs (UTC)'
+        type: string
 
 concurrency:
   group: github-pages
@@ -17,38 +36,41 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
-      actions: read
       contents: write
     outputs:
       already_published: ${{ steps.freshness.outputs.published }}
     steps:
-      - name: Check for a successful refresh today
-        id: freshness
-        if: github.event_name == 'schedule'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          since="$(date -u +%F)T02:00:00Z"
-          if ! published="$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/runs" \
-            -f "branch=$GITHUB_REF_NAME" -f status=success -f "created=>=$since" -F per_page=100 \
-            --jq 'any(.workflow_runs[]; .event == "schedule" or .event == "workflow_dispatch")')"; then
-            echo '::warning::Could not verify a prior refresh. Proceeding with the update.'
-            published=false
-          fi
-          if [[ "$published" == 'true' ]]; then
-            echo 'A refresh has already been deployed today.'
-          fi
-          printf 'published=%s\n' "$published" >> "$GITHUB_OUTPUT"
       - name: Check out main
-        if: steps.freshness.outputs.published != 'true'
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: main
       - name: Set up Node.js
-        if: steps.freshness.outputs.published != 'true'
         uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '24'
+      - name: Check freshness of the public snapshot
+        id: freshness
+        if: github.event_name == 'schedule' || inputs.if_stale == true || inputs.scheduled_at != ''
+        env:
+          CRON_EXPRESSION: ${{ github.event.schedule }}
+        run: |
+          now=$(date -u +%s)
+          day=$(date -u --date="@$((now - 7200))" +%F)
+          cutoff=$(date -u --date="${day}T02:00:00Z" +%s)
+          echo "Event: $GITHUB_EVENT_NAME${CRON_EXPRESSION:+ ($CRON_EXPRESSION Etc/UTC)}"
+          echo "Checking at $(date -u --date="@$now" --iso-8601=seconds), cutoff ${day}T02:00:00Z."
+          published=false
+          if refreshed=$(node scripts/refresh.mjs --check-published https://weizyyy.github.io/model-price-index/models.js) &&
+            refreshed_at=$(date -u --date="$refreshed" +%s); then
+            echo "Public snapshot refreshed at $refreshed."
+            if (( refreshed_at >= cutoff && refreshed_at <= now )); then
+              published=true
+              echo 'The public snapshot already covers this update window.'
+            fi
+          else
+            echo '::warning::Could not verify the public snapshot. Proceeding with the refresh.'
+          fi
+          printf 'published=%s\n' "$published" >> "$GITHUB_OUTPUT"
       - name: Fetch OpenRouter data
         if: github.event_name != 'push' && steps.freshness.outputs.published != 'true'
         run: node scripts/refresh.mjs
