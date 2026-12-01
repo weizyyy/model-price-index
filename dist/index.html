@@ -81,7 +81,14 @@
             <div class="ratio">
               <div class="ratio-top"><label for="cache" data-i="cache">Cached / total input</label><div class="number-unit"><input id="cache" type="number" min="0" max="100" step="any" value="95" inputmode="decimal" aria-label="Cached / total input (%)" data-aria="cachePct"><span aria-hidden="true">%</span></div></div>
               <input id="cache-range" type="range" min="0" max="100" step="0.1" value="95" aria-label="Cached / total input (%)" data-aria="cachePct">
-              <label class="tick cache-mode"><input id="providers-data" type="checkbox"><span data-i="providersData">Providers Data</span></label>
+              <div class="cache-options">
+                <label class="tick"><input id="providers-data" type="checkbox"><span data-i="providersData">Providers Data</span></label>
+                <label class="cache-tolerance">
+                  <span data-i="cacheTolerance">Warning threshold</span>
+                  <span class="number-unit"><input id="cache-tolerance" type="number" min="0" max="100" step="any" value="5" required inputmode="decimal" aria-label="Cache warning threshold (percentage points)" data-aria="cacheToleranceLabel" aria-describedby="cache-tolerance-error"><span aria-hidden="true" data-i="cacheToleranceUnit">pp</span></span>
+                </label>
+              </div>
+              <p class="input-error" id="cache-tolerance-error" role="alert" data-i="cacheToleranceError" hidden>Enter a threshold from 0 to 100 percentage points.</p>
             </div>
           </div>
           <div class="settings">
@@ -141,7 +148,7 @@
           <p id="no-eligible" class="no-eligible" role="status" data-i="noEligible" hidden>No eligible endpoints match these filters.</p>
           <p id="input-error" class="input-error" role="alert" data-i="inputError" hidden>Enter a non-negative output ratio and a cache ratio between 0% and 100%.</p>
           <div class="cache-notice" id="cache-notice" hidden>
-            <p id="cache-warning" role="status">Some endpoints may fall short of your target. Their observed cache hit rates are more than 3 percentage points below it.</p>
+            <p id="cache-warning" role="status"></p>
             <label class="tick"><input id="exclude-cache-shortfall" type="checkbox"><span data-i="excludeCacheShortfall">Exclude endpoints below the cache threshold</span></label>
           </div>
           <div class="result" id="result" aria-live="polite">

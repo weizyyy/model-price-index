@@ -8,8 +8,10 @@
       models: 'Open-weight models', search: 'Find a model', noModels: 'No models match your search.', modelSource: 'Source prices', workload: 'Workload',
       output: 'Output / total input', cache: 'Cached / total input', outputPct: 'Output / total input (%)', cachePct: 'Cached / total input (%)',
       cacheHitRate: 'Cache hit rate', providersData: 'Providers Data',
-      cacheWarning: 'Some endpoints may fall short of your target. Their observed cache hit rates are more than 3 percentage points below it.',
-      cacheExcluded: 'Endpoints with observed cache hit rates more than 3 percentage points below your target have been excluded.',
+      cacheTolerance: 'Warning threshold', cacheToleranceLabel: 'Cache warning threshold (percentage points)', cacheToleranceUnit: 'pp',
+      cacheToleranceError: 'Enter a threshold from 0 to 100 percentage points.',
+      cacheWarning: (value, unit) => `Some endpoints may fall short of your target. Their observed cache hit rates are more than ${value} ${unit} below it.`,
+      cacheExcluded: (value, unit) => `Endpoints with observed cache hit rates more than ${value} ${unit} below your target have been excluded.`,
       excludeCacheShortfall: 'Exclude endpoints below the cache threshold',
       noCacheData: 'No eligible endpoints have a reported cache hit rate.',
       noCacheMatches: 'No eligible endpoints remain after the cache hit rate exclusion.',
@@ -47,8 +49,10 @@
       models: '开放权重模型', search: '查找模型', noModels: '没有匹配的模型。', modelSource: '报价来源', workload: '用量参数',
       output: '输出 / 总输入', cache: '缓存读取 / 总输入', outputPct: '输出 / 总输入（%）', cachePct: '缓存读取 / 总输入（%）',
       cacheHitRate: '缓存命中率', providersData: '提供商数据',
-      cacheWarning: '部分端点可能达不到目标。采集到的缓存命中率比你设定的值低超过 3 个百分点。',
-      cacheExcluded: '已排除实测缓存命中率比目标低超过 3 个百分点的端点。',
+      cacheTolerance: '预警阈值', cacheToleranceLabel: '缓存命中率预警阈值（百分点）', cacheToleranceUnit: '百分点',
+      cacheToleranceError: '请输入 0 至 100 之间的百分点数值。',
+      cacheWarning: (value) => `部分端点可能达不到目标。采集到的缓存命中率比你设定的值低超过 ${value} 个百分点。`,
+      cacheExcluded: (value) => `已排除实测缓存命中率比目标低超过 ${value} 个百分点的端点。`,
       excludeCacheShortfall: '排除缓存命中率未达标的端点',
       noCacheData: '符合筛选条件的端点暂无缓存命中率数据。',
       noCacheMatches: '排除缓存命中率未达标的端点后，没有可比较的报价。',
@@ -153,6 +157,8 @@
   const outputRange = byId('output-range');
   const cacheRange = byId('cache-range');
   const providersData = byId('providers-data');
+  const cacheTolerance = byId('cache-tolerance');
+  const cacheToleranceError = byId('cache-tolerance-error');
   const excludeCacheShortfall = byId('exclude-cache-shortfall');
   const tiers = byId('tiers');
   const streamCancellation = byId('stream-cancellation');
@@ -274,14 +280,15 @@
   for (const [select, value] of [[quantization, preferences.quantization], [throughputPercentile, preferences.percentile]]) {
     if ([...select.options].some((option) => option.value === value)) select.value = value;
   }
-  for (const [field, value] of [[output, preferences.output], [cache, preferences.cache], [throughputMinimum, preferences.minimum]]) {
+  for (const [field, value] of [[output, preferences.output], [cache, preferences.cache], [cacheTolerance, preferences.cacheTolerance], [throughputMinimum, preferences.minimum]]) {
     if (Number.isFinite(value) && value >= Number(field.min) && (!field.max || value <= Number(field.max))) field.value = value;
   }
+  let cacheTolerancePoints = cacheTolerance.valueAsNumber;
   outputRange.value = output.value;
   cacheRange.value = cache.value;
   providersData.checked = preferences.providersData === true;
   excludeCacheShortfall.checked = preferences.excludeCacheShortfall === true;
-  cache.disabled = cacheRange.disabled = providersData.checked;
+  cache.disabled = cacheRange.disabled = cacheTolerance.disabled = providersData.checked;
 
   function renderList() {
     const search = modelSearch.value.toLocaleLowerCase().trim();
@@ -652,9 +659,10 @@
     const current = workload();
     const manual = !providersData.checked;
     const cacheShare = manual && cache.validity.valid ? cache.valueAsNumber / 100 : null;
+    const belowThreshold = new Set(periodQuotes.filter((quote) => pricing.cacheShortfall(quote, cacheShare, cacheTolerancePoints / 100)));
     const quotes = periodQuotes.filter((quote) => {
       if (!manual) return Number.isFinite(quote.cacheHitRate);
-      return !excludeCacheShortfall.checked || !pricing.cacheShortfall(quote, cacheShare);
+      return !excludeCacheShortfall.checked || !belowThreshold.has(quote);
     });
     const offers = quotes.map((quote) => ({ quote, total: current ? pricing.estimatedCost(quote, current.r, current.c) : null }));
     const ranked = pricing.endpointRanks(offers).slice(0, 3);
@@ -664,12 +672,13 @@
     endpointCount.textContent = String(offers.length);
     updateChartQuotes(quotes);
     const first = ranked[0];
-    const hasWarning = periodQuotes.some((quote) => pricing.cacheShortfall(quote, cacheShare));
+    const hasWarning = belowThreshold.size > 0;
     const showExclusion = periodQuotes.length && manual && (hasWarning || excludeCacheShortfall.checked);
     byId('cache-notice').hidden = !showExclusion;
     byId('cache-notice').classList.toggle('cache-alert', hasWarning);
     byId('cache-warning').hidden = !hasWarning;
-    byId('cache-warning').textContent = t(excludeCacheShortfall.checked ? 'cacheExcluded' : 'cacheWarning');
+    const thresholdUnit = cacheTolerancePoints === 1 ? 'percentage point' : 'percentage points';
+    byId('cache-warning').textContent = t(excludeCacheShortfall.checked ? 'cacheExcluded' : 'cacheWarning')(fmt(cacheTolerancePoints, 20), thresholdUnit);
     byId('input-error').textContent = t(providersData.checked ? 'outputError' : 'inputError');
     byId('input-error').hidden = !periodQuotes.length || Boolean(current);
     byId('no-eligible').hidden = Boolean(quotes.length);
@@ -680,10 +689,10 @@
     const outside = manual && current && calculation && current.r > calculation.max;
     byId('marker-key').hidden = !manual || !current || Boolean(outside);
     byId('axis-x').textContent = t(outside ? 'outside' : 'output');
-    renderAlternates(ranked, cacheShare);
+    renderAlternates(ranked, belowThreshold);
     if (first) {
       byId('winner-label').textContent = t(first.quotes.length > 1 ? 'tied' : 'cheapestEndpoint');
-      renderRankDetails('winner', first, cacheShare);
+      renderRankDetails('winner', first, belowThreshold);
       byId('cost').textContent = usd.format(first.total);
     }
     if (current && calculation) {
@@ -695,12 +704,12 @@
     draw();
   }
 
-  function renderAlternates(rank, c) {
+  function renderAlternates(rank, belowThreshold) {
     for (const [prefix, entry] of [['second', rank[1]], ['third', rank[2]]]) {
       const result = byId(`${prefix}-result`);
       result.hidden = !entry;
       if (!entry) continue;
-      renderRankDetails(prefix, entry, c);
+      renderRankDetails(prefix, entry, belowThreshold);
       byId(`${prefix}-cost`).textContent = usd.format(entry.total);
     }
   }
@@ -714,13 +723,13 @@
     return Number.isFinite(quote.cacheHitRate) ? observedPercent.format(quote.cacheHitRate) : '—';
   }
 
-  function renderRankDetails(prefix, entry, c) {
+  function renderRankDetails(prefix, entry, belowThreshold) {
     const quotes = entry.quotes.toSorted((a, b) => compareText(a.tag, b.tag));
     const isWinner = prefix === 'winner';
     const providers = byId(isWinner ? 'winner' : `${prefix}-provider`);
     providers.replaceChildren(...quotes.map((quote) => {
       const endpoint = el('div', 'rank-endpoint');
-      const title = renderEndpointName(quote, { winner: isWinner, shortfall: pricing.cacheShortfall(quote, c) });
+      const title = renderEndpointName(quote, { winner: isWinner, shortfall: belowThreshold.has(quote) });
       endpoint.append(title, renderEndpointTag(quote.tag));
       return endpoint;
     }));
@@ -792,9 +801,23 @@
     });
   }
   providersData.addEventListener('change', () => {
-    cache.disabled = cacheRange.disabled = providersData.checked;
+    cache.disabled = cacheRange.disabled = cacheTolerance.disabled = providersData.checked;
     remember('providersData', providersData.checked);
     updateResult();
+  });
+  cacheTolerance.addEventListener('input', () => {
+    const valid = cacheTolerance.validity.valid;
+    cacheTolerance.setAttribute('aria-invalid', String(!valid));
+    cacheToleranceError.hidden = valid;
+    if (!valid) return;
+    cacheTolerancePoints = cacheTolerance.valueAsNumber;
+    remember('cacheTolerance', cacheTolerancePoints);
+    updateResult();
+  });
+  cacheTolerance.addEventListener('blur', () => {
+    if (!cacheTolerance.validity.valid) cacheTolerance.value = cacheTolerancePoints;
+    cacheTolerance.removeAttribute('aria-invalid');
+    cacheToleranceError.hidden = true;
   });
   excludeCacheShortfall.addEventListener('change', () => {
     remember('excludeCacheShortfall', excludeCacheShortfall.checked);

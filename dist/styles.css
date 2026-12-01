@@ -105,7 +105,11 @@ a { color: inherit; text-underline-offset: .24em; }
 .number-unit input::-webkit-inner-spin-button, .number-unit input::-webkit-outer-spin-button { appearance: none; margin: 0; }
 input[type='range'] { display: block; width: 100%; margin: .5rem 0 .15rem; height: 1.2rem; accent-color: var(--green); cursor: pointer; }
 .ratio input[type='range']:disabled, .ratio .number-unit:has(input:disabled) { opacity: .52; cursor: default; }
-.cache-mode { color: var(--muted); font-size: .875rem; }
+.cache-options { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .2rem .7rem; color: var(--muted); font-size: .875rem; }
+.cache-tolerance { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .45rem; }
+.cache-tolerance input { width: 3.1rem; }
+.cache-tolerance:has(input:disabled) > span:first-child { opacity: .65; }
+.cache-tolerance .number-unit:has([aria-invalid='true']) { border-color: var(--error); }
 .settings { margin: .78rem 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 1rem; color: var(--muted); font-size: .875rem; }
 .endpoint-options { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
 .tick { display: flex; align-items: center; gap: .48rem; min-height: 1.75rem; cursor: pointer; }

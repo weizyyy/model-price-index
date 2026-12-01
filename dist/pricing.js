@@ -142,8 +142,8 @@ window.PriceIndex = (() => {
     return Number.isFinite(c) ? cost(quote, r, c) : null;
   }
 
-  function cacheShortfall(quote, c) {
-    return Number.isFinite(c) && Number.isFinite(quote.cacheHitRate) && c - quote.cacheHitRate > 0.03 + epsilon;
+  function cacheShortfall(quote, c, tolerance) {
+    return Number.isFinite(c) && Number.isFinite(quote.cacheHitRate) && c - quote.cacheHitRate > tolerance + epsilon;
   }
 
   function name(quote, byEndpoint = false) {
